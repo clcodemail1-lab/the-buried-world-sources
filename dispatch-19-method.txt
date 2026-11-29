@@ -1,0 +1,272 @@
+THE BURIED WORLD
+Dispatch 19 - Near the Terracotta Army, a Tomb Held Real Iron Armour
+How this film was made, and what the fact check changed
+
+
+WHY THIS PAPER
+
+Fridays on this channel carry a single find and a single thought. The find
+here is a heap of rusted iron scales from tomb M1, one of a line of large
+tombs inside the mausoleum complex of Qin Shihuang, China's First Emperor.
+The thought: the clay army beside the emperor wears armour shaped to look
+like leather, and the real armour found in the tomb next door was iron. The
+paper (Charlton et al. 2026, Antiquity) is open access under CC BY 4.0. It
+was chosen because it could be read in full, its figures could be shown,
+and it answers a question an earlier film on this channel left open:
+Dispatch 14, "Who Made The Terracotta Army?".
+
+
+WHAT WAS READ
+
+The paper (Charlton et al. 2026, Antiquity, published online 26 November
+2026, pp. 1-17) was read in full on 29 November 2026, together with its
+three supplementary files: methods (micro X-ray fluorescence, metallography,
+SEM-EDS), quotations from Qin legal texts, and supplementary tables S1 to
+S4 (chemistry of the scales, chemistry of the slag inclusions, the kinds of
+scale armour shown in clay and stone, and all known Chinese iron armour
+before 100 BCE). The works the paper cites were not read; where the film
+repeats something the authors take from them, it says so.
+
+
+WHAT THE FACT CHECK CHANGED
+
+1. ABOUT A THOUSAND, NOT EIGHT THOUSAND. Popular accounts give the clay army
+   as eight thousand soldiers. The paper gives about 1,000 warriors
+   excavated in Pit 1, with five times as many estimated to remain buried.
+   The film uses the paper's figure.
+
+2. "LIKELY THE EARLIEST", AND ONLY FOR A WHOLE CORSELET. The paper calls the
+   M1 corselet "likely" the earliest known Chinese example of a complete
+   iron scale-armour corselet, "bearing in mind some of the uncertainties of
+   reconstruction". The earliest definite iron scale armour from China is
+   older: a helmet from Yanxiadu. The film says "probably the earliest
+   complete iron body armour known from China" and names the helmet.
+
+3. THE YANXIADU DATE. The paper's text dates the Yanxiadu tomb to c. 475-220
+   BCE; its supplementary Table S4 gives 300-220 BCE. Both lie before the
+   empire of 221 BCE, so the film says "made before the empire" and gives no
+   year.
+
+4. ONE CORSELET IS AN ESTIMATE. The number of scales (800 to 1,200) and the
+   reading as a single corselet are the authors' estimates from a heavily
+   corroded heap. The film says "estimates" and "most likely one corselet".
+
+5. LACQUER ONLY "POSSIBLY". The black layer is "possibly lacquer"; its link
+   with chromium may come from the lacquer recipe or from the surrounding
+   soil, which the paper leaves "unresolved". The film says "it may be
+   lacquer" and leaves the chromium open. The red, in contrast, is measured:
+   mercury and sulphur, consistent with cinnabar, on nearly all sampled
+   scales.
+
+6. HOW THE IRON WAS MADE IS A "LIKELY" ROUTE. Refined (fined) cast iron is
+   the authors' preferred reading; they state that the small sample and the
+   quality of the data leave open another route (iron smelted directly in
+   the solid state). The film says so.
+
+7. THE "SYMBOLIC BRONZE" VIEW IS ONE OPINION. That the bronze weapons in the
+   mausoleum are symbolic rather than a true picture of late Qin equipment
+   is argued by some scholars (the paper cites Wagner 2022). The paper also
+   sets out the opposite evidence (an order to melt down weapons after
+   unification, read as a sign of widespread bronze) and three possible
+   readings of the M1 iron. The film presents all of that as open.
+
+8. A YEAR IN THE WORKSHOP IS AN IMAGINED FIGURE. The 168 to 224 days of
+   labour for a basic suit of armour are the authors' conversion of a Qin
+   legal penalty, using one modern equivalence (Yu 2010), and that suit was
+   "presumably" of leather. That an iron corselet "might easily require the
+   dedicated attention of a small workshop for a year or more" is introduced
+   by the authors with "it is not hard to imagine". The film says "the
+   authors imagine".
+
+9. THE LINE OF TOMBS LIES BEYOND THE OUTER WALL. A draft said the nine large
+   tombs run away from "the main enclosure". The paper places them
+   "stretching westwards beyond the outer enclosure". Corrected.
+
+10. "MANY" SEPARATE PIECES, NOT "SEVERAL". A draft said the heap holds too few
+    scales for several separate pieces of armour. The paper says
+    "insufficient to suggest many separate items". Corrected.
+
+11. NO TOMB OCCUPANT. Who was buried in tomb M1 is unknown; the authors list
+    a high-ranking general or official, or a member of the royal family, and
+    say the armour does not decide between them. The film shows no human
+    remains and no burial.
+
+
+FACT-CHECK TABLE
+
+Claim | Source | Checked | Result
+
+About 1,000 clay soldiers excavated in the largest pit; five times as many
+  thought to remain | Paper p. 8: "approximately 1000 warrior figures
+  excavated in Pit 1 ... with five times as many estimated to remain
+  buried" | 29.11.2026 | confirmed; see change 1
+Almost all wear armour; the clay scales look like leather | Paper p. 10:
+  "The brown, unpigmented colour of most scales suggests imitation of
+  leather or rawhide"; Table S3 (armour on all listed figure types) |
+  29.11.2026 | confirmed
+Clay army usually read as a picture of the real army | Paper p. 13: debate
+  whether the mausoleum's equipment is "a true reflection" of Qin military
+  equipment (Wagner 2022) | 29.11.2026 | framed as the usual reading
+The clay army hardly ever shows iron | Paper p. 10: only grey, smaller
+  scales on some higher-ranking figures "may suggest" iron; Table S3:
+  "composite leather and iron" for some officers | 29.11.2026 | confirmed
+  ("hardly ever")
+Tomb on the other side of the mound from the warrior pits | Paper Fig. 1b:
+  tomb M1 west of the mound, Pits 1-3 east | 29.11.2026 | confirmed
+800 to 1,200 scales, rusted together, traces of red | Paper p. 2 (800-1200
+  estimated); p. 5 ("bright red colouration") | 29.11.2026 | confirmed
+Examined with X-rays and microscopes | Paper pp. 4-7: radiography, micro
+  X-ray fluorescence, optical microscopy, SEM-EDS | 29.11.2026 | confirmed
+Probably the earliest complete iron body armour known from China | Paper
+  p. 12: "likely to be the earliest known Chinese example of a complete
+  iron scale-armour corselet" | 29.11.2026 | confirmed; see change 2
+Qin Shihuang united China in 221 BC | Paper p. 1 ("first Emperor of a
+  unified China"); p. 13 (Warring States 475-221 BCE); Fig. 1a (Qin empire
+  c. 221 BCE) | 29.11.2026 | confirmed
+Complex built c. 248-208 BC | Paper p. 2: "construction (248-208 BCE)" |
+  29.11.2026 | confirmed
+Complex near Xi'an | Paper keywords (Shaanxi); Fig. 1; the mausoleum lies
+  in Lintong district of Xi'an (general knowledge, not from the paper) |
+  29.11.2026 | confirmed
+About 56 km2; more than 500 accessory pits or tombs | Paper p. 1 |
+  29.11.2026 | confirmed
+Built in the Iron Age; large-scale iron production in Qin society | Paper
+  p. 2 | 29.11.2026 | confirmed
+Tens of thousands of bronze weapons, relatively few of iron | Paper pp. 1-2
+  ("relatively few iron weapons") | 29.11.2026 | confirmed; a draft said
+  "very few", corrected and re-voiced
+Nine large tombs westwards beyond the outer wall; M1 the third; excavated
+  2013-2023 | Paper p. 2 | 29.11.2026 | confirmed; see change 9
+Main chamber 1,900 m2, 15.6 m below ground; two passageways | Paper p. 2 |
+  29.11.2026 | confirmed ("more than fifteen metres")
+Outer and inner coffin, large four-wheeled wooden carriage, prestige
+  objects; three smaller pits with chariots and horses | Paper p. 2 |
+  29.11.2026 | confirmed
+Wealthiest and best-preserved Qin tomb yet excavated | Paper p. 2 |
+  29.11.2026 | confirmed (quoted as the excavators' view)
+Occupant unknown | Paper p. 2 | 29.11.2026 | confirmed; see change 11
+South side of the main chamber; probably fell from a shelf when the ceiling
+  collapsed | Paper p. 2: "thought to have fallen from a shelf" |
+  29.11.2026 | confirmed
+Heap about 40 x 30 x 10 cm; at least 200 larger fragments, tiny pieces,
+  iron powder | Paper p. 2 | 29.11.2026 | confirmed
+Much of the iron rusted away | Paper p. 2: "Heavy corrosion and high
+  fragmentation ... considerable taphonomic loss" | 29.11.2026 | confirmed
+Chinese iron helmets have around 80 or 90 scales; helmet-shaped scales
+  missing; too few for many separate items | Paper p. 2 | 29.11.2026 |
+  confirmed; see change 10
+Most likely one corselet | Paper p. 2: "several factors suggest that they
+  derive from a single corselet"; p. 12 | 29.11.2026 | confirmed; see
+  change 4
+About 6 g a scale, with lacing about 10 kg | Paper p. 4 | 29.11.2026 |
+  confirmed as the authors' estimate. Note: 6 g x 800-1,200 scales gives
+  4.8-7.2 kg; the paper's 10 kg includes the lacing and does not show its
+  calculation. The diagram therefore shows no multiplication and labels the
+  10 kg as the authors' estimate
+In the range of medieval mail; about twice a leather-scale corselet (4-5
+  kg) | Paper p. 4: "compares well with medieval chain and plate armour";
+  leather 4-5 kg | 29.11.2026 | confirmed
+81 scales selected; small holes visible | Paper p. 4 | 29.11.2026 |
+  confirmed
+Radiography showed the hole pattern; three types | Paper p. 4 |
+  29.11.2026 | confirmed
+Main type sub-rectangular, slightly convex, 33 x 29 x 1.5 mm, about 5 g, ten
+  holes along three sides | Paper p. 4 | 29.11.2026 | confirmed
+Second type about 8 g, eleven holes; third fish-scale, narrower and longer |
+  Paper pp. 4-5 ("smaller, more elongated fragments suggest a third,
+  fish-scale type") | 29.11.2026 | confirmed
+Bright red visible to the naked eye on some; smooth black layer flaking off
+  many | Paper p. 5 | 29.11.2026 | confirmed
+Nine scales mapped by micro X-ray fluorescence | Paper p. 5; OSM 1 (Bruker
+  M4 Tornado) | 29.11.2026 | confirmed
+Mercury and sulphur where the red is: cinnabar, on nearly all sampled
+  scales | Paper pp. 5-6: "consistent with cinnabar (mercury sulphide),
+  traces of which are found on the surfaces of nearly all sampled scales" |
+  29.11.2026 | confirmed
+Black layer goes with chromium, as with the lacquer of the terracotta
+  warriors; origin of the chromium unresolved | Paper p. 6 | 29.11.2026 |
+  confirmed; see change 5
+Five scales cut, polished, etched; optical and electron microscopes | Paper
+  p. 6; OSM 1 (Nital etch, Leica DM400, Tescan Vega 3) | 29.11.2026 |
+  confirmed
+Islands of metal survive; steel with little carbon (0.1-0.4 wt%); fine
+  grains (10-20 micrometres) from intensive forging; thin sheets | Paper
+  pp. 6, 13 ("a mild steel forged into thin sheets") | 29.11.2026 |
+  confirmed
+Likeliest source refined (fined) cast iron; consistent with Qin
+  ironworking | Paper pp. 8, 13 | 29.11.2026 | confirmed
+Sample small, data of limited quality, another route not ruled out | Paper
+  p. 8: "the small sample size and problems with data quality ... leave
+  open the possibility of an additional pathway"; OSM 1 | 29.11.2026 |
+  confirmed; see change 6
+Armour among the last details added by hand, then lacquer and paint | Paper
+  pp. 8, 10 | 29.11.2026 | confirmed
+Higher rank: more scales, more colour; patterned borders | Paper p. 10;
+  Fig. 6c ("complex polychrome border found on a general's armour") |
+  29.11.2026 | confirmed
+Pit K9801 inside the outer wall, south-east of the mound | Paper Fig. 1b
+  ("Stone Armour pit") | 29.11.2026 | confirmed
+K9801 about 1.3 ha, second largest accessory pit; about 1 per cent
+  excavated; 87 corselets, 43 helmets, all stone; laced with flattened
+  copper wire | Paper p. 10 | 29.11.2026 | confirmed
+Stone scales smaller than clay, close to M1 scales; clay imitates leather,
+  stone imitates iron | Paper p. 10 ("implying that while the clay scales
+  may imitate leather armour, the stone scales emulate iron armour") |
+  29.11.2026 | confirmed ("seems")
+Bamboo slips from a tomb at Shuihudi; Qin legal texts; an overseer fined one
+  suit of armour for hides spoiled by insects or poor lacquer produce |
+  Paper p. 10; OSM 3 (Hulsewe 1985, C10 and C13) | 29.11.2026 | confirmed
+A basic suit, probably leather, about 170-220 days of labour by one modern
+  conversion | Paper p. 11: "168-224 days labour" (Yu 2010) | 29.11.2026 |
+  confirmed; see change 8
+Iron corselet: more and smaller scales, more holes, finer lacing; a small
+  workshop for a year or more | Paper p. 11 ("it is not hard to imagine")
+  | 29.11.2026 | confirmed as the authors' estimate; see change 8
+Earliest definite iron scale armour from China: a helmet of 89 scales from
+  Yanxiadu, north-east China, before the empire | Paper p. 12; Table S4 |
+  29.11.2026 | confirmed; see change 3
+M1 corselet likely the earliest known complete one in China | Paper p. 12 |
+  29.11.2026 | confirmed; see change 2
+Iron swords in tomb M1; leather-like armour and bronze in the clay army |
+  Paper p. 13 | 29.11.2026 | confirmed
+Three readings: exceptional elite item, new item, true reflection | Paper
+  p. 13 | 29.11.2026 | confirmed
+Old reign dates on inscribed Pit 1 weapons; old arsenal stock; some
+  scholars: symbolic | Paper p. 13 (Li 2020; Wagner 2022) | 29.11.2026 |
+  confirmed; see change 7
+Order to melt down weapons after unification, read as widespread bronze |
+  Paper p. 13 (Qian 1993) | 29.11.2026 | confirmed
+The study does not settle it | Paper p. 13 ("debates ... will no doubt
+  continue") | 29.11.2026 | confirmed
+Occupant important enough for the emperor's complex; general, official or
+  royal; armour does not decide | Paper pp. 2, 12 | 29.11.2026 | confirmed
+A workshop that could forge steel into about a thousand thin plates, pierce
+  them, colour them red and lace them into a garment | Paper pp. 4-6, 12-13
+  (perforated scales, cinnabar, lacing "likely ... fine thread or wire") |
+  29.11.2026 | confirmed as the film's summary
+
+
+DOIS, RESOLVED AGAINST CROSSREF ON 29.11.2026
+
+10.15184/aqy.2026.10478  journal-article, Antiquity, pp. 1-17, Charlton,
+  Shao, Bevan, Li, Jiang, Du, Feng, Xia, Yang, Li, Wang. published-online
+  2026-11-26, created 2026-11-26, no print issue yet. License CC BY 4.0.
+
+
+WHAT THE FILM SHOWS
+
+Eighteen shots are real photographs and carry no AI label. Ten are figures
+from the paper itself (CC BY 4.0, with the article): the tomb from above, the
+deposit, the scales in a sediment block, the scales and their radiographs,
+the element maps, the electron micrographs, the stone armour from pit K9801
+and the painted border of a general's armour. Eight are photographs of the
+Terracotta Army from Wikimedia Commons, released into the public domain
+(CC0) by Shen Chengxin and Gary Lee Todd. Every other photograph-like shot is
+generated and labelled on screen; it shows a scene or an object of the TYPE
+described, not a published find. The generated corselets and workshops are
+reconstructions, not the M1 armour. Maps, timelines and charts are drawn in
+code from the paper's text and tables; the plan of the mausoleum and the
+three scale types are redrawn after its figures 1b and 2d.
+
+
+Corrections are welcome and will be made out loud.

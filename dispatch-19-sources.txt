@@ -1,0 +1,170 @@
+THE BURIED WORLD
+Dispatch 19 - Near the Terracotta Army, a Tomb Held Real Iron Armour
+
+SOURCES AND LIMITS
+
+One publication carries this film, and it was read in full together with its
+three supplementary files: a study in Antiquity, published online on 26
+November 2026 and open access under CC BY 4.0, of a heap of iron armour
+scales from tomb M1 in the mausoleum complex of Qin Shihuang, China's First
+Emperor. The works it cites were not read; where the film repeats something
+the authors take from them, the film says so. The companion file
+dispatch-19-method.txt holds the complete fact-check table.
+
+
+THE PUBLICATION
+
+1. Charlton, M., Shao, W., Bevan, A., Li, G., Jiang, W., Du, W., Feng, K.,
+  Xia, Y., Yang, Y., Li, X. and Wang, W. (2026). Iron scale armour from the
+  mausoleum of China's First Emperor and its wider context. Antiquity,
+  published online 26 November 2026, pp. 1-17, with supplementary material
+  (methods; quotations from Qin legal texts; tables S1-S4). Crossref:
+  published-online and created 26 November 2026; no print issue yet.
+  CC BY 4.0. doi:10.15184/aqy.2026.10478
+  -- Source of: the mausoleum (date, area, number of pits and tombs, bronze
+  against iron), tomb M1 (position, excavation years, chamber, contents,
+  occupant unknown), the armour deposit and its estimate of 800-1,200 scales,
+  the weight, the three scale types, the cinnabar and the possible lacquer,
+  the metallography and its limits, the clay and stone armour of the warrior
+  pits and pit K9801, the Qin legal texts and the labour estimate, the earlier
+  and later Chinese iron armour (table S4), the three readings and the debate
+  about bronze in the mausoleum, and every limit the film states.
+
+
+THE PHOTOGRAPHS
+
+Ten figures from the paper (1), licensed CC BY 4.0 with the article, shown
+framed on the channel's dark ground and enlarged; letters and scale bars of
+the figure panels are cut away, the images themselves are unchanged:
+  - fig. 1c: tomb M1 from above (figure by Wenxiao Jiang, Xiuzhen Li & Andrew Bevan)
+  - fig. 1d: the deposit on the floor of the main chamber (same)
+  - fig. 1e: armour scales in a sediment block (same)
+  - fig. 2a: iron armour scales, two crops (figure by Wenxiao Jiang, Weifeng Wang & Andrew Bevan)
+  - fig. 2b: radiographs of the same scales (same)
+  - fig. 3: element maps of mercury and sulphur, crop (figure by Weisha Du & Michael Charlton)
+  - fig. 4: electron micrographs of the iron (figure by Michael Charlton & Weisha Du)
+  - fig. 6b: stone armour from pit K9801 (figure by Michael Charlton & Weisha Du)
+  - fig. 6c: polychrome border on a general's armour (same)
+
+Eight photographs of the Terracotta Army from Wikimedia Commons, all
+released into the public domain (CC0), cropped to the frame:
+  - Pit 1, 6 August 2024, files "Terracotta Army - Pit 1 20240806 05/07/12",
+    by Shen Chengxin (沈澄心)
+  - "Qin Terracotta Kneeling Archer", "Qin Terracotta Warrior, Pit 1 01",
+    "Qin Terracotta Warriors, Pit 1 01/05/12", by Gary Lee Todd
+  https://commons.wikimedia.org/wiki/File:Terracotta_Army_-_Pit_1_20240806_05.jpg
+  https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Kneeling_Archer.jpg
+  (the other files under the same names on Wikimedia Commons)
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+PHOTOGRAPH     = real photograph, credited above, no AI label.
+RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
+DIAGRAM        = drawn in code from the paper's text and tables.
+
+[01]  0:00   PHOTOGRAPH      Pit 1 of the Terracotta Army (photograph, Commons CC0)
+[02]  0:07   PHOTOGRAPH      Clay armour on a terracotta warrior (photograph, Commons CC0)
+[03]  0:08   PHOTOGRAPH      The kneeling archer in clay armour (photograph, Commons CC0)
+[04]  0:16   DIAGRAM         The mausoleum: mound, warrior pits in the east, tomb M1 in the west (schematic after fig. 1b)
+[05]  0:26   PHOTOGRAPH      The deposit on the floor of tomb M1 (paper, fig. 1d)
+[06]  0:27   PHOTOGRAPH      Six iron armour scales (paper, fig. 2a)
+[07]  0:32   RECONSTRUCTION  Corroded iron scales with a trace of red - reconstruction
+[08]  0:35   RECONSTRUCTION  Examining a scale under a microscope, X-ray film beside it - reconstruction
+[09]  0:39   RECONSTRUCTION  A soldier in iron scale armour, seen from behind - reconstruction painting
+[10]  0:45   RECONSTRUCTION  A heap of iron scales in a block of earth - reconstruction
+[11]  0:50   PHOTOGRAPH      Pit 1, rows and trenches (photograph, Commons CC0)
+[12]  0:53   DIAGRAM         Timeline: construction from c. 248 BC, unification 221 BC
+[13]  0:58   DIAGRAM         Timeline: construction ends c. 208 BC
+[14]  1:06   RECONSTRUCTION  The emperor's mound near Xi'an today - reconstruction
+[15]  1:13   RECONSTRUCTION  An iron foundry of the Qin state - reconstruction painting
+[16]  1:20   RECONSTRUCTION  Bronze arrowheads and crossbow triggers in a display case - reconstruction
+[17]  1:27   DIAGRAM         Bronze: tens of thousands of weapons. Iron: very few
+[18]  1:30   DIAGRAM         The line of nine large tombs west of the outer wall (schematic)
+[19]  1:38   DIAGRAM         Tomb M1, the third of them, excavated 2013-2023 (schematic)
+[20]  1:47   PHOTOGRAPH      Tomb M1 from above (paper, fig. 1c)
+[21]  1:57   RECONSTRUCTION  The burial chamber as built: coffin, carriage, vessels - reconstruction painting
+[22]  2:08   RECONSTRUCTION  A large tomb excavation under a protective hall - reconstruction
+[23]  2:12   RECONSTRUCTION  An empty excavated pit at dusk - reconstruction
+[24]  2:15   DIAGRAM         The main chamber: the armour lay on the south side (schematic)
+[25]  2:18   RECONSTRUCTION  The armour on a shelf as the ceiling gives way - reconstruction painting
+[26]  2:23   DIAGRAM         The deposit: about 40 x 30 x 10 cm
+[27]  2:29   RECONSTRUCTION  Fragments and rust powder in a conservation tray - reconstruction
+[28]  2:34   RECONSTRUCTION  A conservator cleaning a block of earth with iron scales - reconstruction
+[29]  2:43   DIAGRAM         A helmet: 80-90 scales. This heap: an estimated 800-1,200
+[30]  2:48   DIAGRAM         No helmet-shaped scales: most likely one corselet
+[31]  2:55   RECONSTRUCTION  An iron scale corselet on a stand - reconstruction painting
+[32]  3:00   DIAGRAM         About 6 g a scale x about 1,000 + lacing = about 10 kg
+[33]  3:07   DIAGRAM         Leather-scale corselet 4-5 kg against about 10 kg
+[34]  3:14   RECONSTRUCTION  Loose scales laid out for study - reconstruction
+[35]  3:18   PHOTOGRAPH      Two scales with lacing holes (paper, fig. 2a, crop)
+[36]  3:23   PHOTOGRAPH      Radiographs of the scales (paper, fig. 2b)
+[37]  3:29   DIAGRAM         Scale type 1: 33 x 29 x 1.5 mm (drawn after fig. 2d)
+[38]  3:37   DIAGRAM         About 5 g, ten holes along three sides
+[39]  3:42   DIAGRAM         Scale type 2: about 8 g, eleven holes
+[40]  3:46   DIAGRAM         Scale type 3: fish-scale
+[41]  3:50   RECONSTRUCTION  A scale with a layer of red pigment - reconstruction
+[42]  3:54   RECONSTRUCTION  A black glossy layer flaking off a scale - reconstruction
+[43]  3:57   RECONSTRUCTION  A micro X-ray fluorescence scanner - reconstruction
+[44]  4:01   PHOTOGRAPH      Element maps: mercury and sulphur (paper, fig. 3, crop)
+[45]  4:09   RECONSTRUCTION  Black lacquer flakes on clay armour - reconstruction
+[46]  4:15   RECONSTRUCTION  Rust staining in loess earth - reconstruction
+[47]  4:23   RECONSTRUCTION  Polished sections and a microscope - reconstruction
+[48]  4:30   PHOTOGRAPH      Electron micrographs: uncorroded iron, ferrite, pearlite (paper, fig. 4)
+[49]  4:36   RECONSTRUCTION  A smith hammering a thin iron sheet - reconstruction painting
+[50]  4:41   DIAGRAM         How the iron was likely made: cast iron, fined, forged
+[51]  4:48   RECONSTRUCTION  An ironworking quarter of the Qin state - reconstruction painting
+[52]  4:51   DIAGRAM         Another route not ruled out; small sample
+[53]  5:02   PHOTOGRAPH      Heads of terracotta warriors (photograph, Commons CC0)
+[54]  5:04   PHOTOGRAPH      Pit 1 with unexcavated earth (photograph, Commons CC0)
+[55]  5:11   PHOTOGRAPH      Clay armour of a standing warrior (photograph, Commons CC0)
+[56]  5:23   PHOTOGRAPH      Polychrome border on a general's armour (paper, fig. 6c)
+[57]  5:30   DIAGRAM         Pit K9801, south-east of the mound (schematic)
+[58]  5:35   RECONSTRUCTION  Stone armour plates in an excavation trench - reconstruction
+[59]  5:42   DIAGRAM         Pit K9801: about 1.3 ha, about 1 per cent excavated
+[60]  5:45   PHOTOGRAPH      Stone armour laced with copper wire (paper, fig. 6b)
+[61]  5:55   DIAGRAM         Scale sizes: clay, stone, iron (from table S3 and the paper)
+[62]  6:02   DIAGRAM         Clay imitates leather? Stone imitates iron?
+[63]  6:07   RECONSTRUCTION  A bundle of bamboo strips - reconstruction
+[64]  6:11   DIAGRAM         Qin legal text on spoiled hides (trans. Hulsewe 1985)
+[65]  6:18   DIAGRAM         Qin legal text on a poor lacquer harvest (trans. Hulsewe 1985)
+[66]  6:23   RECONSTRUCTION  Labourers making leather armour - reconstruction painting
+[67]  6:26   DIAGRAM         One basic suit: 168-224 days of labour (modern conversion)
+[68]  6:35   RECONSTRUCTION  Lacing iron plates with cord - reconstruction
+[69]  6:39   RECONSTRUCTION  A smithy at night with stacks of finished plates - reconstruction painting
+[70]  6:45   DIAGRAM         Iron armour in China before 100 BC: the Yanxiadu helmet (table S4)
+[71]  6:56   DIAGRAM         The later Han corselets (table S4)
+[72]  6:59   DIAGRAM         Tomb M1: likely the earliest known complete iron corselet
+[73]  7:07   RECONSTRUCTION  A rusted iron sword in the earth - reconstruction
+[74]  7:14   DIAGRAM         Iron in tomb M1: three ways to read it
+[75]  7:18   DIAGRAM         An exceptional luxury, a new technology, or a true picture
+[76]  7:29   RECONSTRUCTION  A bronze blade with worn marks - reconstruction
+[77]  7:34   RECONSTRUCTION  An arsenal of bronze weapons - reconstruction painting
+[78]  7:41   RECONSTRUCTION  Melting down bronze weapons - reconstruction painting
+[79]  7:51   RECONSTRUCTION  A single iron scale - reconstruction
+[80]  7:56   RECONSTRUCTION  A ramp leading down into an excavated pit - reconstruction
+[81]  8:06   RECONSTRUCTION  Lacing a finished iron corselet - reconstruction painting
+[82]  8:17   PHOTOGRAPH      Faces of terracotta warriors (photograph, Commons CC0)
+[83]  8:21   PHOTOGRAPH      Iron scales in a sediment block (paper, fig. 1e)
+
+--------------------------------------------------------------------------
+HOW THIS FILM WAS MADE
+--------------------------------------------------------------------------
+
+The narration is synthetic speech. Apart from the eighteen credited
+photographs, every still is generated; none of the generated images
+reproduces a real find, a real site photograph, a figure from the paper or a
+real person. The generated armour, scales and workshops show the TYPE of
+thing described, not the published finds. The diagrams are drawn in code;
+the plan of the mausoleum and the drawings of the scale types follow the
+paper's figures 1b and 2d without copying them.
+
+The opening seconds are built to work without sound - the warrior pit first,
+then a caption naming the place and the period - and on-screen text is set
+large for viewers watching on a television.
+
+The film carries the EU marking for AI-generated content.
+
+Corrections and questions: the comment thread under the video.
