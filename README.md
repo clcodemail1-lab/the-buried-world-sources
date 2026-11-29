@@ -77,6 +77,7 @@ version cannot quietly become more certain than the original.
 | 16 | This Ethiopian Palace Could Have Stood 16 Floors High | [sources](dispatch-16-sources.txt) | [method](dispatch-16-method.txt) |
 | 17 | Anglo-Saxon Kings Had Silver. They Paid in Copper Anyway | [sources](dispatch-17-sources.txt) | [method](dispatch-17-method.txt) |
 | 18 | 125,000 Years Ago, Someone Knew the Poison Tree | [sources](dispatch-18-sources.txt) | [method](dispatch-18-method.txt) |
+| 19 | Near the Terracotta Army, a Tomb Held Real Iron Armour | [sources](dispatch-19-sources.txt) | [method](dispatch-19-method.txt) |
 
 ## Marking
 
