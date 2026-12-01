@@ -1,0 +1,307 @@
+THE BURIED WORLD
+Episode 21 - The Cart Ruts of Malta
+How this film was made, and what the fact check changed
+
+
+WHY THIS PAPER
+
+Malta's "cart ruts" - pairs of grooves worn into bare limestone - have been
+argued over for centuries: prehistoric or classical, wheels or sledges, worn
+or cut. In late 2026 the Journal of Archaeological Science: Reports
+published the largest survey of them so far, together with a critical
+review of every available piece of dating evidence (Joel Grima, University
+of Malta). It concludes that some ruts are conclusively Roman, that most
+are likely classical, and that a prehistoric date for any pair is not
+supported by solid evidence but cannot be excluded. The film follows that
+argument step by step, and keeps its open end open.
+
+
+WHAT WAS READ
+
+The published paper (Grima 2026, Journal of Archaeological Science:
+Reports 76, article 106134, December 2026 issue, doi:10.1016/
+j.jasrep.2026.106134; Crossref record created 17 October 2026; licence
+CC BY-NC-ND 4.0) could not be opened: the publisher's site requires a
+human-verification step that we did not attempt to bypass. Its abstract
+was read in full.
+
+The full text was read in the author's earlier version on SSRN ("The
+Chronology of the Maltese Cart Ruts: A Critical Evaluation of the
+Available Dating Evidence", posted 2 June 2026, 52 pages,
+doi:10.2139/ssrn.6853483; marked "not peer reviewed"), page by page on
+1 December 2026. Every statement used in the film is traced to a page and
+line of that version in our working notes.
+
+The two versions differ in their headline numbers. The published abstract
+counts 2,628 tracks on Malta and Gozo, from 155 sites recorded as 3D models
+and 88 digitised; the earlier version counts 2,456 tracks on Malta alone,
+from 145 and 77 sites. The film uses the published numbers. Figures from
+inside the paper (tomb distances, quarry counts, the modern tracks) come
+from the earlier version and are used only rounded ("about a third",
+"more than a hundred", "a few dozen"); they may differ slightly in print.
+
+The figures of the paper are licensed for non-commercial use only and are
+NOT shown in the film. Its maps, plans and statistics appear as our own
+simplified drawings, labelled as such. The older works the paper discusses
+(Abela 1647, Houel 1787, Barbaro 1794, Zammit 1928, Gracie 1954/1955,
+Mottershead et al. 2008, Furlani et al. 2013, Poehler 2017 and others) were
+not read in the original; the film uses them as the paper reports them.
+Context outside the paper (the nickname Clapham Junction, the names and
+roles of Abela, Houel and Zammit, the Aghlabids) was checked against
+encyclopaedia entries used only as signposts.
+
+
+WHAT THE FACT CHECK CHANGED
+
+1. THE NUMBERS: PUBLISHED, NOT DRAFT.
+   The draft of the script used the earlier version's 2,456 tracks and 145
+   sites. The published abstract gives 2,628 tracks on Malta AND Gozo and
+   155 sites. The film uses the published numbers and says "Malta and
+   Gozo". The earlier version's total of "280 known sites" does not add up
+   in its own text (222 plus 77 is 299) and is not used.
+
+2. "CLAPHAM JUNCTION" IS A NICKNAME, NOT A FINDING.
+   The paper does not use the name in its text (only as the title of a
+   book it cites). The film says visitors know the site by that nickname,
+   after the London railway station, and does not say who coined it - the
+   attribution we found is reported, not documented.
+
+3. GRACIE AND BARBARO: ONLY WHAT IS KNOWN.
+   The draft called H. S. Gracie "a British researcher" and Barbaro "an
+   engineer". Neither is stated in the paper and we could not confirm it.
+   The film now says "a researcher named H. S. Gracie" and "a man named
+   Barbaro". Houel is named in full (Jean-Pierre Houel, French painter and
+   engraver).
+
+4. THE FAILED CART TEST DID NOT "SETTLE" ANYTHING.
+   The draft said that for many the 1955 test "settled it". The paper only
+   reports that the test "proved unsatisfactory", and that the missing hoof
+   marks were read by some as a sign of other kinds of traction. The film
+   now says "to some, that was a sign".
+
+5. TA' QALI: THE TRENCHES.
+   The draft said field trenches ran up to the Roman road "from both
+   sides". The paper says they run up to it and stop half a metre short.
+   "From both sides" was removed.
+
+6. IL-QARES: THE DATE BELONGS TO THE FARM, NOT TO THE RUTS.
+   The draft attached "fourth century BC to first century AD" to the ruts.
+   In the paper that range describes the villa complex. The ruts there are
+   "scant traces" in a proposed reconstruction. The film now dates the farm
+   and says the ruts "seem to" meet in its yard.
+
+7. THE NEW SITES: FOUND, NOT ALL DURING BUILDING WORK.
+   The draft said around 87 new sites "turned up during building work".
+   The paper says about 87 sites were discovered since 2006 and that recent
+   excavations of ruts have been development-led. The film now says "many
+   during building work".
+
+8. THE ENDING: NO OPPONENT.
+   An earlier ending set the ruts against "the work of a lost people".
+   That answers a claim the film does not otherwise discuss. The ending now
+   describes only what the study shows: a crowded, farmed island and its
+   carts.
+
+9. GRACIE'S RUTS WEATHERED FOR "MANY CENTURIES".
+   The paper says the ruts Gracie tested had seen "millennia of karstic
+   erosion". Because the paper itself dates most ruts to the classical
+   period, the film avoids "millennia" and says "many centuries".
+
+
+FACT-CHECK TABLE
+Claim | Source | checked | result
+(G = Grima, SSRN version 2 June 2026, page/line; GA = Grima 2026,
+published abstract)
+
+2,628 tracks on Malta and Gozo | GA | 1.12.2026 | confirmed (correction 1)
+155 sites recorded as 3D models (structure from motion) | GA | 1.12.2026 |
+  confirmed
+"Largest survey of the cart ruts ever made" | GA ("the largest survey of
+  the Maltese cart ruts conducted to date") | 1.12.2026 | confirmed
+Pairs of grooves worn into bare rock; debated for centuries | GA; G p. 1
+  l. 11-12 | 1.12.2026 | confirmed
+Some run off cliff edges; one runs into the sea | G p. 24 l. 507-511
+  (three sites truncated by cliff collapse); p. 22 l. 443-445 | 1.12.2026
+  | confirmed
+Read as a sign of great age (sea, temples) | G p. 22 l. 439-443 (Lewis
+  1977, Trump 2008, Weston 2010); p. 15 l. 278-279 (Zammit 1928) |
+  1.12.2026 | confirmed
+No solid evidence for a prehistoric date; possibility not excluded | GA;
+  G p. 1 l. 21-22 | 1.12.2026 | confirmed
+Ruts worn 65 cm deep through the floor of a quarry (Ta' Dun Konz) | G p. 11
+  l. 238-242 | 1.12.2026 | confirmed
+"It answers part of that question" (some conclusively Roman, most likely
+  classical) | GA | 1.12.2026 | confirmed
+Misrah Ghar il-Kbir in Siggiewi, south-west Malta | G p. 11 l. 236-238;
+  encyclopaedia entry (signpost) | 1.12.2026 | confirmed
+Nickname Clapham Junction after the London railway station | encyclopaedia
+  entry (signpost) | 1.12.2026 | confirmed as nickname; coiner not named
+  (correction 2)
+Densest knot about 80 by 100 metres; densest concentration on Malta | G
+  Fig. 1 caption; p. 11 l. 237 | 1.12.2026 | confirmed
+Pairs run parallel, merge and cross at sharp angles | G p. 2 l. 47-49 |
+  1.12.2026 | confirmed
+Each groove made for a single wheel | G p. 4 l. 103-107 (diagnostic tracks
+  defined by wheel width) | 1.12.2026 | confirmed (wording)
+Spine of rock between the grooves | G p. 4 l. 97 | 1.12.2026 | confirmed
+Gauge measured at the bottom; ancient diagnostic tracks average about
+  1.36 m | G p. 4 l. 98-102; Tab. 2 (135.76 cm, n = 228) | 1.12.2026 |
+  confirmed (earlier version)
+Ruts elsewhere: Mediterranean, Azerbaijan, India; usually in towns or
+  well-dated contexts | G p. 2 l. 38-45 | 1.12.2026 | confirmed
+Malta: dense clusters, few parallels, despite its small size | G p. 2
+  l. 36-38 | 1.12.2026 | confirmed
+Best preserved in the bare west; east more built-up, sites likely lost |
+  G p. 2 l. 51-66 | 1.12.2026 | confirmed
+Abela 1647 described ruts near Rabat, towards a gate of the ancient town |
+  G p. 9 l. 186-192 | 1.12.2026 | confirmed
+Abela: Maltese historian, Giovanni Francesco Abela | encyclopaedia entry
+  (signpost) | 1.12.2026 | confirmed
+Houel 1787 separated ancient from contemporary ruts | G p. 6-7 l. 141-146
+  | 1.12.2026 | confirmed
+Houel: Jean-Pierre Houel, French painter | encyclopaedia entry (signpost)
+  | 1.12.2026 | confirmed (correction 3)
+Zammit 1928, Antiquity, "Prehistoric Cart-Tracks in Malta" | G p. 34
+  l. 822 | 1.12.2026 | confirmed
+Zammit: leading Maltese archaeologist (first Director of the National
+  Museum of Archaeology) | encyclopaedia entry (signpost) | 1.12.2026 |
+  confirmed
+Zammit's reasoning: proximity to temple remains; truncation by Punic or
+  Roman tombs | G p. 15 l. 278-279; p. 21 l. 399-401 | 1.12.2026 |
+  confirmed
+Dates proposed from the late Neolithic to the Middle Ages | G p. 7
+  l. 163-166 | 1.12.2026 | confirmed
+Wheels, sledges ("slide cars"), cut on purpose, stone transport | G p. 23
+  l. 468-470; p. 20 l. 389-391; p. 19 l. 368-371 | 1.12.2026 | confirmed
+Gracie 1955: test with a wheeled cart for the BBC ("Buried Treasure"),
+  unsatisfactory | G p. 23 l. 470-471; p. 31 l. 702-703 | 1.12.2026 |
+  confirmed (corrections 3, 4)
+Ruts are subtractive; nothing deposited to date | G p. 7 l. 170-171 |
+  1.12.2026 | confirmed
+Terminus ante quem easy, terminus post quem needs a dated surface (paved
+  street, quarry floor) | G p. 7 l. 172-176 | 1.12.2026 | confirmed
+A tomb cutting a rut: abandoned years, centuries or millennia before | G
+  p. 7 l. 177-179 | 1.12.2026 | confirmed
+Dating one pair says nothing about another | G p. 7 l. 169-170 |
+  1.12.2026 | confirmed
+Joel Grima, University of Malta, doctoral research | G p. 1 l. 3-4; p. 27
+  l. 575-578 | 1.12.2026 | confirmed
+Drone and handheld camera; 3D models; ruts traced on them | G p. 3 l. 70-73
+  | 1.12.2026 | confirmed
+More sites from excavation plans, satellite images, older records,
+  including destroyed sites | G p. 3 l. 74-79 | 1.12.2026 | confirmed
+A few dozen modern tracks; narrower gauge, sharper edges; along lanes
+  between walls; survey maps 1896-1927; ancient tracks under the walls |
+  G p. 7 l. 148-155; Tab. 2; Fig. 4 caption | 1.12.2026 | confirmed
+  (earlier version: 37 of 2,456)
+Domus Romana, Mdina: ruts in an ancient street between Roman buildings;
+  at least seven Roman road surfaces above; ruts in the bare-rock street
+  level; "Roman at the latest", unlikely pre-Phoenician | G p. 10
+  l. 198-210 | 1.12.2026 | confirmed
+Il-Qortin, inner Grand Harbour: destroyed; Barbaro 1794; Roman warehouse,
+  quay, ruts between; ruts worn into threshold slabs; Roman, in use into
+  the Byzantine period | G p. 10-11 l. 212-230 | 1.12.2026 | confirmed
+Ta' Dun Konz east of Misrah Ghar il-Kbir; quarry in a rock step; ruts
+  through the gap, 65 cm into the floor; quarries classical by consensus |
+  G p. 11 l. 236-244 | 1.12.2026 | confirmed
+Ta' Laroka: two quarry phases; one track worn into phase 1, cut by phase
+  2; phase 1 tentatively Roman, phase 2 late Roman or Byzantine; "most
+  explicit proof of dating" | G p. 12 l. 247-260 | 1.12.2026 | confirmed
+About 87 new rut sites since 2006, Superintendence of Cultural Heritage |
+  G p. 15 l. 283-286 | 1.12.2026 | confirmed (correction 7)
+Nigret: just outside Melite's walls (400 m); cobbled road; ruts under the
+  paving and in the cobbles; road Roman | G p. 16 l. 289-294 | 1.12.2026 |
+  confirmed
+Ta' Qali: classical road, at least three surfaces; ruts beneath filled
+  with gravel, seemingly to keep the road usable; trenches stop half a
+  metre short | G p. 16 l. 294-301 | 1.12.2026 | confirmed (correction 5)
+Il-Qares: farm with olive production, 4th century BC to 1st century AD;
+  traces of ruts meeting in an open yard | G p. 17 l. 314-320 | 1.12.2026
+  | confirmed (correction 6)
+Pattern: fields, farms, villas, town and harbours linked by tracks | G
+  p. 17 l. 324-335 | 1.12.2026 | confirmed
+At least seven cases of tombs cutting ruts; argued as prehistoric by
+  Zammit and others | G p. 21 l. 399-401 | 1.12.2026 | confirmed
+"Older than a tomb does not mean from an earlier age" | G p. 21 l. 401-402
+  (Bonanno 2005; Trump 2008) | 1.12.2026 | confirmed
+Roadside burial tradition; abandoned tracks beside used ones; cut tracks
+  always close to other tracks | G p. 21 l. 402-416 | 1.12.2026 |
+  confirmed
+Nearly 1,700 rock-cut burials tested against all tracks | G p. 3 l. 80-86
+  (1,690) | 1.12.2026 | confirmed (earlier version)
+Most common distance about 20 metres (mode 21 m); about a third within
+  50 m (34 %); far above chance (above the 95 % envelope of 999
+  simulations) | G p. 21 l. 417-427 | 1.12.2026 | confirmed (earlier
+  version, rounded)
+Caution: tombs strongly clustered; only surviving tracks counted | G p. 21-22
+  l. 427-431 | 1.12.2026 | confirmed
+More than a hundred quarry truncations (112); rarely worn into quarry
+  floors (17) | G p. 19 l. 361-363 | 1.12.2026 | confirmed (earlier
+  version, rounded)
+Stone transport: only one pair (Ta' Laroka) fits; quarries sited where
+  routes ran | G p. 20-21 l. 376-398 | 1.12.2026 | confirmed
+St George's Bay, Birzebbuga: a pair runs at least 30 cm below mean sea
+  level | G p. 22 l. 439-445 (Il-Bajja ta' San Gorg) | 1.12.2026 |
+  confirmed
+Sea level up about 1.3 m in 2,000 years; dry even in late Roman times | G
+  p. 22 l. 446-452 (Furlani et al. 2013) | 1.12.2026 | confirmed
+Shifting beach sediments at the mouth of the valley (Wied Dalam); track
+  could have turned inland | G p. 22 l. 452-457 | 1.12.2026 | confirmed
+Three sites with tracks cut by cliff collapse; slumping over 1 cm a year
+  in places; no date without dating the collapse | G p. 24 l. 507-522 |
+  1.12.2026 | confirmed
+Formation under thin soil in times of erosion; some studies late
+  Neolithic or Bronze Age; erosion continued into the classical period
+  and beyond | G p. 23-24 l. 491-505 | 1.12.2026 | confirmed
+Gracie tested weathered ruts abandoned because unusable | G p. 23
+  l. 470-472 | 1.12.2026 | confirmed (correction 9)
+Wet Maltese limestone can fail under a wooden cart of about 900 kg | G
+  p. 23 l. 479-481 (Mottershead et al. 2008) | 1.12.2026 | confirmed
+Roman wheels with metal tyres; Pompeii ruts in basalt within decades | G
+  p. 23 l. 472-478 (Poehler 2017) | 1.12.2026 | confirmed
+No cart rut dated by a scientific (radiometric) method; "not one has ever
+  been dated in a laboratory" (opening) | G p. 25 l. 548-550 | 1.12.2026 |
+  confirmed
+Many ruts excavated in development-led work; little post-excavation work
+  published; datable fill would give a minimum age | G p. 25 l. 550-555 |
+  1.12.2026 | confirmed
+Quarry dating by block size "admittedly tentative" | G p. 17 l. 344-347 |
+  1.12.2026 | confirmed
+Late Bronze Age: nucleated, defensible hilltop settlements around food
+  storage; growing Mediterranean contact; first tracks possibly then | G
+  p. 25 l. 532-536 | 1.12.2026 | confirmed (as the author's tentative
+  model)
+Phoenicians about 750 BC; population and land use grew; road network |
+  G p. 4 l. 112-118; p. 25 l. 536-539 | 1.12.2026 | confirmed
+Roman period from 218 BC; network likely peaked with the population | G
+  Tab. 1; p. 25 l. 539-540 | 1.12.2026 | confirmed
+Quarries and tombs along the roads | G p. 25 l. 540-543 | 1.12.2026 |
+  confirmed
+Aghlabid conquest 870 AD; likely depopulation; tracks abandoned | G p. 25
+  l. 543-546; Aghlabids ruled Ifriqiya (North Africa): encyclopaedia
+  entry (signpost) | 1.12.2026 | confirmed
+Knights from 1530; modern ruts along rural lanes | G p. 4 l. 108-111;
+  p. 25 l. 546-547 | 1.12.2026 | confirmed
+"For some of them, the answer is now clear: Roman, or close to it" | GA
+  ("some cart ruts are conclusively Roman in date") | 1.12.2026 |
+  confirmed
+
+
+WHAT THE FILM SHOWS
+
+Nineteen shots are real photographs or prints: photographs of Misrah Ghar
+il-Kbir ("Clapham Junction") by Ronny Siegel and of the Dingli Cliffs by
+C. T. Johansson, from Wikimedia Commons under CC BY 3.0, and an early modern
+print of underground places in Malta from the Rijksmuseum (CC0). Licences
+and authors were read from the Commons records on 1 December 2026; all are
+credited in the source list. No ShareAlike or non-commercial images are
+used. The study's own figures (CC BY-NC-ND) are not shown.
+
+Every other photograph-like shot is generated and labelled on screen as AI
+reconstruction. The generated quarries, roads, tombs and bays show places of
+the kind, not the named sites; the rock-cut tombs are empty shafts. The
+painted scenes (Abela, Houel, Zammit, the 1955 cart test, Roman carts,
+Phoenician ships, the Knights' lanes) are reconstructions of the kind, not
+portraits. The maps, plans, sections, the tomb-distance chart and all
+quotations are drawn in code; the chart is a simplified drawing after the
+study's preprint data, not a copy of its figure.

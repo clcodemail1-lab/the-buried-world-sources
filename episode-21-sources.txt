@@ -1,0 +1,225 @@
+THE BURIED WORLD
+Episode 21 - Who Wore These Tracks Into the Rock? Malta's Cart Ruts
+
+Full source list
+
+Last updated 1 December 2026
+
+
+SOURCES AND LIMITS
+
+One publication carries this film: a review of every available piece of
+dating evidence for Malta's cart ruts, together with the largest survey of
+them so far, published in the Journal of Archaeological Science: Reports in
+its December 2026 issue. The published version could not be opened (the
+publisher's site asks for a human-verification step we did not attempt to
+bypass); its abstract was read, and the full text was read in the author's
+earlier version on SSRN. Numbers in the film's headline come from the
+published abstract; details from inside the paper come from the earlier
+version and are used only rounded. The older works the study discusses were
+not read in the original; the film uses them as the study reports them.
+The companion file folge-21-method.txt (published as episode-21-method.txt)
+holds the complete fact-check table.
+
+
+THE PUBLICATIONS
+
+1. Grima, J. (2026). The chronology of the Maltese cart ruts: a critical
+  evaluation of the available dating evidence. Journal of Archaeological
+  Science: Reports 76, article 106134 (December 2026 issue). Licence
+  CC BY-NC-ND 4.0. doi:10.1016/j.jasrep.2026.106134
+  -- Source of: 2,628 tracks on Malta and Gozo, 155 sites recorded as 3D
+  models, the conclusion (some ruts conclusively Roman, most likely
+  classical, no solid evidence for a prehistoric date, which cannot be
+  excluded).
+
+2. Grima, J. (2026). The Chronology of the Maltese Cart Ruts: A Critical
+  Evaluation of the Available Dating Evidence. SSRN preprint, posted
+  2 June 2026, 52 pp. doi:10.2139/ssrn.6853483
+  -- Source of: everything else the film says about the ruts - the history
+  of the debate (Abela 1647, Houel 1787, Barbaro 1794, Zammit 1928, Gracie
+  1954/1955), the dating problem, the modern tracks, the cases at the Domus
+  Romana (Mdina), il-Qortin, Ta' Dun Konz and Ta' Laroka, the new sites
+  (Nigret, Ta' Qali, il-Qares), the tombs and quarries and their statistics,
+  the sea, the cliffs, the soil, the carts, Pompeii, and the tentative
+  history from the late Bronze Age to the Knights. The study's own sources
+  (Mottershead et al. 2008; Furlani et al. 2013; Poehler 2017 and others)
+  are cited in the film as the study reports them.
+
+3. Encyclopaedia entries, used only as signposts for names and roles:
+  Misrah Ghar il-Kbir (the nickname Clapham Junction); Giovanni Francesco
+  Abela; Jean-Pierre Houel; Themistocles Zammit; the Aghlabid dynasty.
+
+
+THE PHOTOGRAPHS
+
+Nineteen shots are real photographs or prints, credited here and marked as
+photographs in the list below. The figures of the study are licensed for
+non-commercial use only and are NOT shown; its plans and statistics appear
+as our own simplified drawings.
+
+From Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/):
+  - Shots 1, 4, 7, 8, 9, 10, 25, 26, 37, 40, 49, 76, 89, 104, 105, 107:
+    "Clapham Junction - Cart Ruts Malta", photographs by Ronny Siegel
+    (via Panoramio). Details, cropped to the frame.
+    https://commons.wikimedia.org/wiki/File:Clapham_Junction_-_Cart_Ruts_Malta_-_panoramio.jpg and the
+    numbered files (1) to (11) of the same series on Commons.
+  - Shots 11 and 15: "Dingli Cliffs", photographs by C. T. Johansson.
+    Details.
+    https://commons.wikimedia.org/wiki/File:Dingli_Cliffs-IMG_1565.jpg
+    https://commons.wikimedia.org/wiki/File:Dingli_Cliffs-IMG_1566.jpg
+
+Public domain (CC0), Rijksmuseum, Amsterdam:
+  - Shot 16: "Grotten in Malta / Onderaerse Gront op Malta / Lieux
+    souterrains a Malta", print from the series "Les Indes Orientales et
+    Occidentales et autres lieux" (object BI-1972-1043-45). Framed.
+
+
+WHAT THE FILM DOES NOT CLAIM
+
+- That all cart ruts are Roman. The study shows some are conclusively
+  Roman and argues that most are classical; for the rest the question is
+  open.
+- That the ruts cannot be prehistoric. The study finds no solid evidence for
+  a prehistoric date, and says that the possibility cannot be excluded.
+- That any cart rut has been dated by a scientific method. None has.
+- That the generated quarries, roads, tombs and bays show the named sites.
+  They show places of the kind.
+- That H. S. Gracie's test proved anything about the carts. It was carried
+  out on ruts long abandoned and weathered.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+PHOTOGRAPH     = real photograph or print, credited above, no AI label.
+RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
+DIAGRAM        = drawn in code from the study's text; schematic.
+
+[01]  0:00   PHOTOGRAPH      Cart ruts at Misrah Ghar il-Kbir (R. Siegel, CC BY 3.0)
+[02]  0:14   RECONSTRUCTION  Cart ruts running into the sea - reconstruction
+[03]  0:19   RECONSTRUCTION  A Maltese megalithic temple of the kind - reconstruction
+[04]  0:27   PHOTOGRAPH      Cart ruts close up (R. Siegel, CC BY 3.0)
+[05]  0:32   RECONSTRUCTION  Ruts worn through the floor of a quarry - reconstruction
+[06]  0:46   DIAGRAM         Title card of the study (Grima 2026)
+[07]  1:10   PHOTOGRAPH      Cart ruts at Misrah Ghar il-Kbir (R. Siegel, CC BY 3.0)
+[08]  1:20   PHOTOGRAPH      Clapham Junction, panorama detail (R. Siegel, CC BY 3.0)
+[09]  1:27   PHOTOGRAPH      Crossing pairs of ruts (R. Siegel, CC BY 3.0)
+[10]  1:37   PHOTOGRAPH      Cart ruts at Misrah Ghar il-Kbir (R. Siegel, CC BY 3.0)
+[11]  1:47   PHOTOGRAPH      Groove and spine, Dingli Cliffs (C. T. Johansson, CC BY 3.0)
+[12]  1:54   DIAGRAM         Diagram: a pair of ruts in section; gauge about 1.36 m
+[13]  2:03   DIAGRAM         Map: cart ruts around the Mediterranean, in Azerbaijan, in India
+[14]  2:14   RECONSTRUCTION  Plateau criss-crossed by ruts, from above - reconstruction
+[15]  2:22   PHOTOGRAPH      Ruts at the Dingli Cliffs (C. T. Johansson, CC BY 3.0)
+[16]  2:32   PHOTOGRAPH      Underground places in Malta, early modern print (Rijksmuseum, CC0)
+[17]  2:35   RECONSTRUCTION  A seventeenth-century scholar writing - reconstruction painting
+[18]  2:47   RECONSTRUCTION  A French painter sketching ruts, 1780s - reconstruction painting
+[19]  2:58   RECONSTRUCTION  An archaeologist measuring a rut, 1920s - reconstruction painting
+[20]  3:10   RECONSTRUCTION  A rock-cut tomb cutting a pair of ruts - reconstruction
+[21]  3:21   DIAGRAM         Timeline: dates proposed for the ruts
+[22]  3:30   RECONSTRUCTION  A slide car on bare rock - reconstruction painting (one of the old hypotheses)
+[23]  3:42   RECONSTRUCTION  A cart test filmed in 1955 - reconstruction painting
+[24]  3:50   RECONSTRUCTION  A cart wheel jammed in a deep rut - reconstruction
+[25]  3:56   PHOTOGRAPH      Bare limestone plateau (R. Siegel, CC BY 3.0)
+[26]  4:00   PHOTOGRAPH      An empty groove (R. Siegel, CC BY 3.0)
+[27]  4:08   DIAGRAM         Diagram: a wall over a rut - latest possible date
+[28]  4:18   DIAGRAM         Diagram: a rut in a dated surface - earliest possible date
+[29]  4:28   DIAGRAM         Diagram: a tomb cutting a rut - how long before?
+[30]  4:38   RECONSTRUCTION  Two pairs of ruts, shallow and deep - reconstruction
+[31]  4:45   RECONSTRUCTION  A drone above the ruts - reconstruction
+[32]  4:47   DIAGRAM         Author card (Joel Grima, University of Malta)
+[33]  4:56   RECONSTRUCTION  Photographing ruts in the field - reconstruction
+[34]  5:05   DIAGRAM         Counter: 155 sites recorded as 3D models
+[35]  5:14   RECONSTRUCTION  Excavation plans and aerial photographs on an archive table - reconstruction
+[36]  5:22   DIAGRAM         2,628 tracks on Malta and Gozo
+[37]  5:28   PHOTOGRAPH      Rock plateau with a modern power line (R. Siegel, CC BY 3.0)
+[38]  5:32   RECONSTRUCTION  A modern pair of ruts along a walled lane - reconstruction
+[39]  5:42   DIAGRAM         Diagram: modern track along the lane, ancient track under the wall
+[40]  5:54   PHOTOGRAPH      Cart ruts at Misrah Ghar il-Kbir (R. Siegel, CC BY 3.0)
+[41]  6:00   RECONSTRUCTION  A fortified hilltop town in Malta - reconstruction
+[42]  6:08   DIAGRAM         Plan (schematic): ruts in a street at the Domus Romana, Mdina
+[43]  6:15   DIAGRAM         Section: at least seven Roman road surfaces above the ruts
+[44]  6:25   DIAGRAM         Quote: Roman at the latest
+[45]  6:33   RECONSTRUCTION  An eighteenth-century man drawing a harbour site - reconstruction painting
+[46]  6:44   DIAGRAM         Diagram after Barbaro 1794: warehouse, quay and ruts at il-Qortin
+[47]  6:50   RECONSTRUCTION  Wheel grooves worn into a threshold slab - reconstruction
+[48]  7:01   RECONSTRUCTION  An ox cart at a harbour warehouse - reconstruction painting
+[49]  7:07   PHOTOGRAPH      Cart ruts at Misrah Ghar il-Kbir (R. Siegel, CC BY 3.0)
+[50]  7:12   RECONSTRUCTION  Ruts through the gap of a shallow quarry - reconstruction
+[51]  7:23   DIAGRAM         Diagram: classical quarry, ruts in its floor
+[52]  7:32   RECONSTRUCTION  A large ancient quarry - reconstruction
+[53]  7:37   DIAGRAM         Diagram (schematic): Ta' Laroka, two quarry phases and track T01
+[54]  7:42   DIAGRAM         Diagram: Ta' Laroka with the dates of both phases
+[55]  7:51   DIAGRAM         Quote: the most explicit proof of dating
+[56]  7:56   RECONSTRUCTION  A development-led excavation in a town - reconstruction
+[57]  7:58   DIAGRAM         Counter: about 87 new rut sites since 2006
+[58]  8:08   RECONSTRUCTION  An excavated cobbled road - reconstruction
+[59]  8:16   RECONSTRUCTION  Wheel grooves worn into cobbles - reconstruction
+[60]  8:22   RECONSTRUCTION  Road surfaces above gravel-filled ruts, in section - reconstruction
+[61]  8:32   RECONSTRUCTION  A rut filled with gravel - reconstruction
+[62]  8:36   DIAGRAM         Plan: field trenches stopping half a metre short of the road
+[63]  8:40   RECONSTRUCTION  Remains of an olive press - reconstruction
+[64]  8:50   RECONSTRUCTION  The countryside of Roman Malta - reconstruction painting
+[65]  8:57   RECONSTRUCTION  Rock-cut tombs beside a pair of ruts - reconstruction
+[66]  9:01   RECONSTRUCTION  A tomb cutting through a pair of ruts - reconstruction
+[67]  9:12   DIAGRAM         The study's argument: older than a tomb is not an earlier age
+[68]  9:16   RECONSTRUCTION  A Roman road with roadside tombs - reconstruction painting
+[69]  9:27   DIAGRAM         Diagram: cut tracks lie close to other tracks
+[70]  9:32   DIAGRAM         Counter: nearly 1,700 rock-cut burials
+[71]  9:40   DIAGRAM         Chart: distance from tombs to the nearest track (simplified, preprint data)
+[72]  9:48   DIAGRAM         Chart with the random-placement band and the study's caution
+[73]  9:58   DIAGRAM         Counter: quarries cutting ruts, ruts worn into quarry floors
+[74]  10:07  RECONSTRUCTION  Loading a block in a Roman quarry - reconstruction painting
+[75]  10:17  RECONSTRUCTION  A quarry opened beside a road - reconstruction painting
+[76]  10:23  PHOTOGRAPH      Cart ruts at Misrah Ghar il-Kbir (R. Siegel, CC BY 3.0)
+[77]  10:27  RECONSTRUCTION  Ruts running into a bay - reconstruction
+[78]  10:37  DIAGRAM         Diagram: sea level and the submerged ruts
+[79]  10:44  DIAGRAM         Diagram: late Roman sea level - the ruts on dry land
+[80]  10:48  RECONSTRUCTION  A beach at the mouth of a valley - reconstruction
+[81]  10:58  RECONSTRUCTION  Ruts ending at a broken cliff edge - reconstruction
+[82]  11:04  RECONSTRUCTION  A slumping limestone cliff - reconstruction
+[83]  11:13  DIAGRAM         Diagram: no date for the collapse, no date for the track
+[84]  11:19  RECONSTRUCTION  Ruts emerging from thin soil - reconstruction
+[85]  11:31  RECONSTRUCTION  An eroded hillside with old terraces - reconstruction
+[86]  11:37  RECONSTRUCTION  Very deep, weathered ruts - reconstruction
+[87]  11:48  RECONSTRUCTION  Ruts after rain - reconstruction
+[88]  11:55  RECONSTRUCTION  A Roman street with ruts in volcanic paving, of the kind seen at Pompeii - reconstruction
+[89]  12:06  PHOTOGRAPH      Plateau (R. Siegel, CC BY 3.0)
+[90]  12:10  RECONSTRUCTION  A radiocarbon laboratory - reconstruction
+[91]  12:21  RECONSTRUCTION  Excavating the fill of a rut - reconstruction
+[92]  12:28  RECONSTRUCTION  Charcoal and a potsherd in soil - reconstruction
+[93]  12:35  RECONSTRUCTION  Quarry wall with blocks of different sizes - reconstruction
+[94]  12:42  DIAGRAM         Quote: the study's conclusion
+[95]  12:51  DIAGRAM         Timeline: a tentative history of the tracks
+[96]  12:56  RECONSTRUCTION  A Bronze Age hilltop village - reconstruction painting
+[97]  13:06  RECONSTRUCTION  A Bronze Age ox cart - reconstruction painting
+[98]  13:10  RECONSTRUCTION  Phoenician ships arriving - reconstruction painting
+[99]  13:20  RECONSTRUCTION  A road in Roman Malta - reconstruction painting
+[100]  13:26  RECONSTRUCTION  Quarry and tombs beside a Roman road - reconstruction painting
+[101]  13:30  RECONSTRUCTION  Ships off the coast of Malta - reconstruction painting
+[102]  13:41  RECONSTRUCTION  An empty plateau at dusk - reconstruction
+[103]  13:44  RECONSTRUCTION  A country lane in the time of the Knights - reconstruction painting
+[104]  13:54  PHOTOGRAPH      Cart ruts at Misrah Ghar il-Kbir (R. Siegel, CC BY 3.0)
+[105]  14:01  PHOTOGRAPH      Ruts and power line (R. Siegel, CC BY 3.0)
+[106]  14:05  RECONSTRUCTION  The Maltese countryside at evening - reconstruction
+[107]  14:12  PHOTOGRAPH      Cart ruts at Misrah Ghar il-Kbir (R. Siegel, CC BY 3.0), reprise of shot 1
+[108]  0:07   RECONSTRUCTION  A radiocarbon laboratory bench - reconstruction
+[109]  0:39   RECONSTRUCTION  Quarry edge and rut - reconstruction
+
+
+WHAT THE IMAGES ARE
+
+19 of the 109 shots are real photographs or prints, credited above.
+The 58 generated shots - plateaus, ruts, quarries, roads, tombs, bays and
+painted scenes - show places and things of the TYPE described, not a
+published image and not a particular site; the generated quarries are not
+Ta' Dun Konz or Ta' Laroka, the generated roads are not Nigret or Ta' Qali,
+the generated bay is not St George's Bay. They are marked as such on screen
+with the EU marking in the first fifteen seconds and on every such shot.
+
+The 32 diagrams are drawn in code from the study's text. The plans and
+charts are our own simplified drawings, not copies of the study's figures;
+the maps are schematic and say so.
+
+Corrections are welcome and will be made out loud.
