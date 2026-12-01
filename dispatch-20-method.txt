@@ -203,4 +203,21 @@ Jerusalem spoils "entirely possible"; Titus supplanting his father "much
 
 WHAT THE FILM SHOWS
 
-(completed after the image check)
+Thirty-four shots are real images: ten figures from the study itself (CC BY
+4.0; photographs by A. E. Cooley, scans and figures by the Warwick team,
+the Antalya letters after Lanckoronski 1892), three paintings of the
+Colosseum's interior by C. W. Eckersberg (public domain), photographs of
+the arena, the hypogeum and the Pantheon inscription from Wikimedia Commons
+(CC0; Wilfredor, Alf van Beem) and a photograph of a portrait bust of
+Domitian (Mark Landon, CC BY 4.0). The study's Figure 1 and Figure 6 are
+reproduced there by permission and are NOT shown. All are credited in the
+source list.
+
+Every other photograph-like shot is generated and labelled on screen as AI
+reconstruction: the bronze letters, the coin, the brick, the erased
+inscription and the painted scenes show things of the kind, not real
+objects. Three generated images were made a second time: the first
+showed a seven-branched lampstand (the film does not claim the Temple
+treasure), a legible Latin word, and a letter U that Roman inscriptions do
+not use. Alfoldy's proposed text and the new reading are typeset by us; his
+drawings are not reproduced. The diagrams are drawn in code.
