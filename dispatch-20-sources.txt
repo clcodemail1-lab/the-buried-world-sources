@@ -1,0 +1,197 @@
+THE BURIED WORLD
+Dispatch 20 - The Colosseum's Famous Inscription Was Only Ever Holes
+
+Full source list
+
+Last updated 1 December 2026
+
+
+SOURCES AND LIMITS
+
+One publication carries this film: a new laser scan and re-reading of the
+dowel holes of a lost bronze inscription in the Colosseum, published open
+access (CC BY 4.0) in the Journal of Roman Archaeology on 30 November 2026,
+and read in full with all its footnotes. The works it discusses - above all
+Geza Alfoldy's reading of 1995 - were not read in the original; the film
+uses them as the study reports them. The companion file
+dispatch-20-method.txt holds the complete fact-check table.
+
+
+THE PUBLICATION
+
+1. Cooley, A. E., Wilson, P. F., Donnelly, M. and Williams, M. A. (2026).
+  Resurrecting a "ghost inscription" from Rome's Flavian amphitheater.
+  Journal of Roman Archaeology, pp. 1-23 (online 30 November 2026).
+  Open access, CC BY 4.0. doi:10.1017/S1047759426100981
+  -- Source of: nearly every statement in the film - the discovery in 1813
+  and Carlo Fea's record, Eckersberg's paintings, the reuse of the beam and
+  the fifth-century inscription of Rufius Caecina Felix Lampadius, the
+  technique of bronze letters on pegs, the Pantheon, Antalya and Beirut
+  comparisons, Alfoldy's reading and its reception, the 2022 and 2025
+  scans and their results, the objections (Roman law, "new amphitheatre",
+  the A in line 3, "fieri iussit"), the new tentative reading naming
+  Domitian, the arena's wooden floor, the underground passages, the brick
+  stamps, the rhinoceros coins, the comparison with about 250 amphitheatres,
+  Domitian's water venue and the possible removal of his name.
+
+2. An encyclopaedia entry used only as a signpost: Domitian's reign from
+  AD 81.
+
+
+THE PICTURES
+
+Real images, credited here and marked as photographs in the list below:
+
+From the study itself (Cooley et al. 2026, CC BY 4.0):
+  - Fig. 2: the inscribed architrave on display (photograph A. E. Cooley).
+    Shots 1, 7, 16, 52, 78 and 83, framed; details.
+  - Fig. 3: dowel holes and prise marks (scan, M. Donnelly). Shots 5, 26, 81.
+  - Fig. 4: inscription on the Arch of Titus (photograph A. E. Cooley).
+    Shots 21, 24.
+  - Fig. 5: letters from the gateway at Antalya (Lanckoronski 1892; Ashmolean
+    Museum, photograph A. E. Cooley). Shot 25.
+  - Fig. 7, 8, 9, 10, 11, 12: hole depth, surface deviation, scans compared,
+    letter heights, recurring hole patterns, the tentative re-reading.
+    Shots 6, 37, 42, 43, 47, 48, 50, 58, 63, 82.
+  The study's Fig. 1 (reproduced there by permission) and Fig. 6 (Alfoldy's
+  drawings, by permission) are NOT shown.
+
+From Wikimedia Commons:
+  - Shots 13 and 79: Christoffer Wilhelm Eckersberg, views of the interior
+    of the Colosseum, 1813-1816 (Thorvaldsens Museum B405; Hirschsprung
+    Collection 109). Public domain (reproductions of public-domain paintings).
+    https://commons.wikimedia.org/wiki/File:Christoffer_Wilhelm_Eckersberg_-_Det_indre_af_Colosseum_i_Rom_-_B405.jpg
+    https://commons.wikimedia.org/wiki/File:Christoffer_Wilhelm_Eckersberg_-_View_of_the_interior_of_the_Colosseum_-_Google_Art_Project.jpg
+  - Shot 12: the same Hirschsprung painting, whole.
+  - Shots 2, 64, 68, 70, 76: the arena and the hypogeum, photographs by
+    Wilfredor, CC0.
+  - Shot 23: the Agrippa inscription on the Pantheon, photograph by
+    Wilfredor, CC0.
+  - Shots 18, 55: the interior of the Colosseum, photographs by Alf van Beem,
+    CC0.
+  - Shot 60: portrait bust of Domitian, Musei Capitolini MC 1156, photograph
+    by Mark Landon, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+
+WHAT THE FILM DOES NOT CLAIM
+
+- That the new reading naming Domitian is the original text. The authors
+  say it cannot be verified.
+- That the Colosseum was not paid for with spoils from Jerusalem. The
+  authors call that entirely possible.
+- That the bronze letters were removed after Domitian's death. That is the
+  authors' cautious suggestion.
+- That the generated images show real objects. The generated coin, brick,
+  letters and scenes are of the kind described.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+PHOTOGRAPH     = real photograph, painting or figure, credited above, no AI label.
+RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
+DIAGRAM        = drawn in code from the study's text; schematic.
+
+[01]  0:00   PHOTOGRAPH      The inscribed blocks on display (paper, fig. 2)
+[02]  0:04   PHOTOGRAPH      The arena and its tiers today (photograph, Commons CC0)
+[03]  0:10   RECONSTRUCTION  A Roman triumph with captured treasure - reconstruction painting
+[04]  0:14   DIAGRAM         Quote: '... as its inscription proclaimed' (Howell Chapman 2020)
+[05]  0:19   PHOTOGRAPH      Dowel holes in the scan (paper, fig. 3)
+[06]  0:24   PHOTOGRAPH      Scans compared (paper, fig. 9)
+[07]  0:32   PHOTOGRAPH      The blocks, detail (paper, fig. 2)
+[08]  0:35   RECONSTRUCTION  Workmen clearing the arena, 1813 - reconstruction painting
+[09]  0:45   DIAGRAM         Diagram: an architrave, the beam above a doorway
+[10]  0:50   RECONSTRUCTION  An official recording the find - reconstruction painting
+[11]  0:55   DIAGRAM         Plan (schematic): the main axis and the findspot
+[12]  1:01   PHOTOGRAPH      Eckersberg, view of the interior of the Colosseum, 1815-16 (public domain)
+[13]  1:06   PHOTOGRAPH      Eckersberg, the interior with the fallen blocks (public domain)
+[14]  1:13   RECONSTRUCTION  An entrance arch of the Colosseum - reconstruction
+[15]  1:17   RECONSTRUCTION  Smoke over the amphitheatre after a fire - reconstruction painting
+[16]  1:23   PHOTOGRAPH      The fifth-century inscription on the blocks (paper, fig. 2, detail)
+[17]  1:28   DIAGRAM         The inscription of Rufius Caecina Felix Lampadius, AD 425-450
+[18]  1:41   PHOTOGRAPH      Arena and tiers today (photograph, Commons CC0)
+[19]  1:46   RECONSTRUCTION  A gilded bronze letter on marble - reconstruction
+[20]  1:56   DIAGRAM         Diagram: the lost inscription, about 118 x 430 cm, three lines
+[21]  2:01   PHOTOGRAPH      Inscription on the Arch of Titus (paper, fig. 4)
+[22]  2:08   RECONSTRUCTION  A bronze letter with pegs - reconstruction
+[23]  2:14   PHOTOGRAPH      The Pantheon's inscription (photograph, Commons CC0)
+[24]  2:19   PHOTOGRAPH      Grooves of the letters, Arch of Titus (paper, fig. 4, detail)
+[25]  2:27   PHOTOGRAPH      Bronze letters from Antalya (paper, fig. 5)
+[26]  2:34   PHOTOGRAPH      A dowel hole and prise marks (paper, fig. 3, detail)
+[27]  2:38   RECONSTRUCTION  A peg hole with prise marks - reconstruction
+[28]  2:43   DIAGRAM         Diagram: two holes, eleven possible letters (Beirut)
+[29]  2:52   DIAGRAM         Geza Alfoldy, 1995
+[30]  3:00   DIAGRAM         The Flavian family: Vespasian, Titus, Domitian
+[31]  3:06   DIAGRAM         The Flavian family: Titus
+[32]  3:09   DIAGRAM         Alfoldy's proposed text, typeset by us
+[33]  3:17   RECONSTRUCTION  A triumphal procession - reconstruction painting
+[34]  3:23   DIAGRAM         Quote: Fergus Millar, 2005
+[35]  3:31   DIAGRAM         Diagram: letters shifted and squeezed (schematic)
+[36]  3:37   DIAGRAM         Diagram: two holes filled with plaster?
+[37]  3:40   PHOTOGRAPH      Where the readings disagree (paper, fig. 9, detail)
+[38]  3:49   DIAGRAM         Diagram: fieri iussit and testamento fieri iussit
+[39]  3:55   DIAGRAM         Diagram: rarely in building dedications
+[40]  3:58   DIAGRAM         Quote: 'purely hypothetical' (Alfoldy 1995)
+[41]  4:02   RECONSTRUCTION  An old book with a drawing of the stone - reconstruction
+[42]  4:06   PHOTOGRAPH      Letter heights in each line (paper, fig. 10)
+[43]  4:13   PHOTOGRAPH      The 2022 scan and Alfoldy's holes (paper, fig. 9, detail)
+[44]  4:18   DIAGRAM         The 2022 scan: 66 holes
+[45]  4:23   RECONSTRUCTION  Scanning a marble block - reconstruction
+[46]  4:29   RECONSTRUCTION  A blue-light scanner over marble - reconstruction
+[47]  4:37   PHOTOGRAPH      Local hole depth (paper, fig. 7)
+[48]  4:41   PHOTOGRAPH      How far the surface was cut back (paper, fig. 8)
+[49]  4:47   DIAGRAM         Diagram: perhaps half the holes lost
+[50]  4:51   PHOTOGRAPH      Recurring hole patterns (paper, fig. 11)
+[51]  4:58   DIAGRAM         50-70 letters, 2-4 pegs each
+[52]  5:03   PHOTOGRAPH      The blocks, detail (paper, fig. 2)
+[53]  5:08   DIAGRAM         Quote: Digest 50.10.2.2 (Ulpian)
+[54]  5:16   DIAGRAM         Quote: 'an extraordinarily hostile act'
+[55]  5:24   PHOTOGRAPH      The Colosseum's interior today (photograph, Commons CC0)
+[56]  5:31   DIAGRAM         Diagram: holes 51, 59, 60 - an A?
+[57]  5:35   DIAGRAM         Diagram: or part of an R?
+[58]  5:42   PHOTOGRAPH      The tentative re-reading on the holes (paper, fig. 12)
+[59]  5:50   DIAGRAM         The new reading: Domitian completed the arena
+[60]  5:55   PHOTOGRAPH      Bust of Domitian (photograph M. Landon, CC BY 4.0)
+[61]  5:59   DIAGRAM         The Flavian family: Domitian, from AD 81
+[62]  6:02   DIAGRAM         Quote: not verifiable
+[63]  6:10   PHOTOGRAPH      The re-reading, detail (paper, fig. 12)
+[64]  6:15   PHOTOGRAPH      The hypogeum from above (photograph, Commons CC0)
+[65]  6:18   DIAGRAM         Diagram: who built which level (Chronographer of 354)
+[66]  6:25   DIAGRAM         Diagram: Domitian's part
+[67]  6:31   RECONSTRUCTION  The stands on opening day - reconstruction painting
+[68]  6:36   PHOTOGRAPH      Arena floor and hypogeum (photograph, Commons CC0)
+[69]  6:41   RECONSTRUCTION  A flooded arena with small ships - reconstruction painting
+[70]  6:48   PHOTOGRAPH      Passages of the hypogeum (photograph, Commons CC0)
+[71]  6:57   RECONSTRUCTION  A stamped Roman brick - reconstruction
+[72]  7:03   RECONSTRUCTION  A coin with a rhinoceros - reconstruction
+[73]  7:09   RECONSTRUCTION  A rhinoceros in the arena - reconstruction painting
+[74]  7:15   DIAGRAM         About 20 of about 250 amphitheatres
+[75]  7:21   RECONSTRUCTION  A water basin for shows - reconstruction painting
+[76]  7:27   PHOTOGRAPH      The hypogeum, detail (photograph, Commons CC0)
+[77]  7:31   RECONSTRUCTION  An inscription with an erased line - reconstruction
+[78]  7:37   PHOTOGRAPH      The holes on the blocks (paper, fig. 2, detail)
+[79]  7:43   PHOTOGRAPH      Eckersberg, interior of the Colosseum, detail (public domain)
+[80]  7:52   DIAGRAM         Diagram: a son erasing his father's name?
+[81]  7:56   PHOTOGRAPH      Dowel holes (paper, fig. 3, detail)
+[82]  8:00   PHOTOGRAPH      Hole patterns, detail (paper, fig. 11)
+[83]  8:06   PHOTOGRAPH      The blocks again (paper, fig. 2)
+
+--------------------------------------------------------------------------
+HOW THIS FILM WAS MADE
+--------------------------------------------------------------------------
+
+The narration is synthetic speech. Apart from the credited photographs,
+paintings and figures, every still is generated; none of the generated
+images reproduces a real find, a real site photograph, a figure from the
+paper or a real person. The generated letters, coin, brick and scenes show
+the TYPE of thing described. The diagrams are drawn in code; Alfoldy's
+proposed text and the new reading are typeset by us, not copied from the
+study's drawings.
+
+The opening seconds are built to work without sound, and on-screen text is
+set large for viewers watching on a television.
+
+The film carries the EU marking for AI-generated content.
+
+Corrections and questions: the comment thread under the video.

@@ -1,0 +1,206 @@
+THE BURIED WORLD
+Dispatch 20 - The Colosseum's "ghost inscription"
+How this film was made, and what the fact check changed
+
+
+WHY THIS PAPER
+
+Two marble blocks in the Colosseum carry only the peg holes of a lost
+inscription in bronze letters. In 1995 the epigrapher Geza Alfoldy read
+them as a dedication by Titus, replacing his father Vespasian, for a "new
+amphitheatre" paid for from the spoils of war - the spoils of Jerusalem.
+That reading has since been repeated as fact. On 30 November 2026 a team
+from the University of Warwick published a new laser scan and a re-reading
+of the holes, open access in the Journal of Roman Archaeology. It argues
+that Alfoldy's text is not the only one possible and offers an alternative
+naming Domitian - and says plainly that its own version cannot be verified.
+The film follows that argument and keeps the question open.
+
+
+WHAT WAS READ
+
+The paper (Cooley, Wilson, Donnelly and Williams 2026, Journal of Roman
+Archaeology, online 30 November 2026, pp. 1-23,
+doi:10.1017/S1047759426100981; Crossref fields published-online and
+created both 30 November 2026; licence CC BY 4.0) was read in full as a PDF
+on 1 December 2026, including all footnotes. Alfoldy 1995 (Zeitschrift fur
+Papyrologie und Epigraphik) and the other works the paper cites were not
+read in the original; the film uses them as the paper reports them.
+Context outside the paper (Domitian's reign from AD 81) was checked against
+an encyclopaedia entry used only as a signpost.
+
+
+WHAT THE FACT CHECK CHANGED
+
+1. "JUST AS WELL" WAS TOO STRONG.
+   The draft said the new scan shows that the same holes "fit another
+   sentence just as well". The paper says its reading maps onto the
+   surviving holes and demonstrates that a different scenario "can
+   plausibly be created", but is not verifiable. The film now says the holes
+   "can carry another sentence".
+
+2. THE ESTIMATE OF 50-70 LETTERS IS ALFOLDY'S.
+   The draft credited the Warwick team with estimating fifty to seventy
+   letters held by two to four pegs each. In the paper this estimate is
+   cited from Alfoldy 1995; the scan supports his view that many holes have
+   vanished. The film now states the estimate without crediting the team.
+
+3. NO TEMPLE, NO DATE FOR THE WAR.
+   The draft said "the treasure taken from its Temple" and "Rome in the
+   seventies AD". The paper speaks only of the spoils seized during Titus's
+   capture of Jerusalem. Both phrases were removed.
+
+4. THE BEAM WAS REUSED, NOT "CUT DOWN".
+   The draft said the architrave was "cut down and reused". The paper says
+   it was repurposed as a pilaster and may have been reused as a door-jamb
+   after a fire in 217; it does not say it was cut down. The film now says
+   "perhaps after a fire in the year 217, it was reused as a door-post".
+
+5. "NO OTHER STONE AMPHITHEATRE STANDING", NOT "IN THE CITY".
+   The paper's point is that no other stone amphitheatre was extant to
+   compare it with. "In the city" was replaced by "standing".
+
+6. THE CLOSING FORMULA.
+   The draft said "fieri iussit" is found in wills, "not in emperors'
+   dedications". The paper says it is almost invariably part of the formula
+   "testamento fieri iussit" and that the claimed parallels for a building
+   dedication are weak. The film now says "rarely in the dedication of a
+   building".
+
+7. "AROUND 250" WAS THE WRONG NUMBER TO HEDGE.
+   The draft said "of around two hundred and fifty amphitheatres known
+   today, only about twenty". The paper says "around 20 of the 250
+   amphitheaters now known". The sentence was corrected and re-recorded
+   (found by the graphics check).
+
+8. THE HOOK STATES WHAT IS MISSING.
+   The first lines originally only described the holes. They now say what
+   the film is about: "not a single letter" survives.
+
+Order of work, stated openly: this script was checked against the paper
+while it was written, and this table was completed after the first voice
+recording. One line (correction 7) was re-recorded because of it.
+
+
+FACT-CHECK TABLE
+Claim | Source | checked | result
+(C = Cooley et al. 2026, page; fn = footnote)
+
+66 holes in two blocks of marble | C p. 7 (2022 scan, Sophia High Tech:
+  "Sixty-six holes were identified") | 1.12.2026 | confirmed
+Not a single letter survives (letters prised away, only dowel holes) | C
+  p. 3 | 1.12.2026 | confirmed
+Read for three decades (Alfoldy 1995) | C p. 6 | 1.12.2026 | confirmed
+Reading: paid for from the spoils of war (ex manubiis), Jerusalem | C p. 6
+  | 1.12.2026 | confirmed
+In history books; one scholar: "as its inscription proclaimed" | C p. 6-7
+  (Howell Chapman 2020; Boyle 2003; Millar 2005) | 1.12.2026 | confirmed
+Letters torn off centuries ago (before the 5th-century text) | C p. 3,
+  p. 20 fn 85 (date unknown) | 1.12.2026 | confirmed ("centuries ago" is
+  safe; exact date unknown)
+A new study with a laser scan; another sentence with a different emperor |
+  C p. 1 (abstract), p. 16 | 1.12.2026 | confirmed (correction 1)
+1813, Napoleonic work to uncover the arena; two large fragments of an
+  inscribed architrave of (Proconnesian) white marble | C p. 1 | 1.12.2026 |
+  confirmed
+Carlo Fea, Commissioner of Antiquities: main axis, fallen from its context,
+  not brought from elsewhere | C p. 1 | 1.12.2026 | confirmed
+Eckersberg, Danish painter, in Rome 1813-1816, paintings show the
+  fragments | C p. 1-2, fn 2-3 | 1.12.2026 | confirmed
+Architrave most likely for one of the two main entrances | C p. 2-3 |
+  1.12.2026 | confirmed
+Perhaps reused as a door-jamb after a fire in 217; 5th-century inscription
+  on it | C p. 3 | 1.12.2026 | confirmed (correction 4)
+5th-century text, 425-450, urban prefect Rufius Caecina Felix Lampadius:
+  arena, podium, seats | C p. 3 | 1.12.2026 | confirmed
+Older text: metal letters, most likely gilded bronze, fixed with dowels |
+  C p. 3 | 1.12.2026 | confirmed
+Size about 118 cm by 430 cm, three lines | C p. 6 | 1.12.2026 | confirmed
+Technique from Augustus (late 1st c. BC), on prominent buildings | C p. 3-4
+  | 1.12.2026 | confirmed
+Pantheon inscription with metal letters in situ; grooves preserve texts |
+  C p. 4 fn 12 | 1.12.2026 | confirmed
+Antalya: surviving letters with one or two lugs on the back | C p. 5 |
+  1.12.2026 | confirmed
+Here no grooves; only holes and prise marks | C p. 3, p. 5 | 1.12.2026 |
+  confirmed
+Beirut: two vertical holes could be any of 11 letters (B C D E F G I M P S
+  T) | C p. 5 | 1.12.2026 | confirmed
+Alfoldy 1995, distinguished epigrapher; reading became authoritative | C
+  p. 6 | 1.12.2026 | confirmed
+Vespasian first, then modified to credit Titus; "new amphitheatre"; ex
+  manubiis | C p. 6-7 | 1.12.2026 | confirmed
+Spoils seized during Titus's capture of Jerusalem | C p. 6 | 1.12.2026 |
+  confirmed (correction 3)
+Letters shifted and squeezed; two holes filled with plaster | C p. 10-11 |
+  1.12.2026 | confirmed
+Leading historians accepted it; 2005: "has not been challenged" | C p. 8
+  (Millar 1998, 2005) | 1.12.2026 | confirmed
+Alfoldy admitted holes not where needed, others missing | C p. 8 |
+  1.12.2026 | confirmed
+"fieri iussit" almost always in wills (testamento fieri iussit); weak
+  parallels for building dedications | C p. 13 | 1.12.2026 | confirmed
+  (correction 6)
+Last two words "purely hypothetical" | C p. 13 | 1.12.2026 | confirmed
+Drawings reproduced as evidence | C p. 12 | 1.12.2026 | confirmed
+Drawings show line 2 taller than line 3; the opposite is true | C p. 12
+  | 1.12.2026 | confirmed
+2022 scan (Sophia High Tech) mapped 66 holes; did not evaluate Alfoldy's
+  text | C p. 7-8 | 1.12.2026 | confirmed
+March 2025, two days, Warwick team | C p. 8 | 1.12.2026 | confirmed
+Blue-light laser scanner, 35 microns | C p. 8-9 | 1.12.2026 | confirmed
+Holes 1-12 mm deep; surface cut back, more in the centre | C p. 9 |
+  1.12.2026 | confirmed
+Perhaps as many as half of the original holes lost | C p. 9 | 1.12.2026 |
+  confirmed
+50-70 letters, 2-4 pegs each | C p. 9 (citing Alfoldy 1995, 207) |
+  1.12.2026 | confirmed (correction 2)
+Five recurring hole patterns; not necessarily the same letters | C p. 14 |
+  1.12.2026 | confirmed
+Roman law protected builders' names (Digest 50.10.2.2) | C p. 11 |
+  1.12.2026 | confirmed
+"an extraordinarily hostile act" | C p. 11 | 1.12.2026 | confirmed
+"New amphitheatre" odd: no other stone amphitheatre extant | C p. 12 |
+  1.12.2026 | confirmed (correction 5)
+Line 3: holes 51, 59, 60 - Alfoldy "only an A"; new study: perhaps an R |
+  C p. 13, p. 17 | 1.12.2026 | confirmed
+New reading uses every surviving hole and allows for missing ones | C
+  p. 16 | 1.12.2026 | confirmed
+"Emperor Domitian Augustus, son of the god Vespasian, completed the arena" |
+  C p. 16 | 1.12.2026 | confirmed
+Domitian Vespasian's son, Titus's brother | C p. 17-18 | 1.12.2026 |
+  confirmed
+Domitian ruled after Titus from AD 81 | encyclopaedia entry (signpost) |
+  1.12.2026 | confirmed
+Not claimed to be the original text; not verifiable | C p. 14, p. 16 |
+  1.12.2026 | confirmed
+Alfoldy's reading not the only one possible | C p. 1, p. 14, p. 20 |
+  1.12.2026 | confirmed
+Chronographer of 354: Vespasian three levels, Titus two, Domitian the top |
+  C p. 18 | 1.12.2026 | confirmed
+Titus: 100 days of inaugural games in AD 80 | C p. 18 | 1.12.2026 |
+  confirmed
+First arena floor of removable wood; flooding; Martial's naval battle | C
+  p. 19 | 1.12.2026 | confirmed
+Wooden floor soon replaced; passages, cages, winches, trap-doors | C p. 19
+  | 1.12.2026 | confirmed
+Domitianic brick stamps in the underground galleries; drainage dated to
+  Domitian | C p. 19 | 1.12.2026 | confirmed
+Quadrantes 83-85 with a two-horned rhinoceros, rare beast in the arena | C
+  p. 18 | 1.12.2026 | confirmed
+About 20 of the 250 known amphitheatres with similar devices | C p. 19 |
+  1.12.2026 | confirmed (correction 7)
+Separate venue for water shows near the Tiber, AD 89 | C p. 19 |
+  1.12.2026 | confirmed
+Inscriptions with Domitian's name destroyed after his assassination; this
+  one perhaps among them (conjecture) | C p. 20 | 1.12.2026 | confirmed
+  (stated as the authors' cautious suggestion)
+Jerusalem spoils "entirely possible"; Titus supplanting his father "much
+  less likely" | C p. 20 | 1.12.2026 | confirmed
+"a healthy respect for the uncertainty of the data" | C p. 14 | 1.12.2026
+  | confirmed
+
+
+WHAT THE FILM SHOWS
+
+(completed after the image check)
