@@ -1,0 +1,276 @@
+HOW THIS FILM WAS MADE — The Buried World, Episode 22
+"The Warship That Has Been Sinking for 400 Years" (working title) — VASA (1628)
+
+This film is about one object: the Swedish warship Vasa, which capsized in
+Stockholm harbour on 10 August 1628, was rediscovered in 1956, raised on
+24 April 1961, and is today the centrepiece of the Vasamuseet in Stockholm.
+
+Every image of the ship, the harbour, the divers and the conservation is an
+AI reconstruction, labelled on screen (EU marking, "AI RECONSTRUCTION").
+No third-party photographs or museum images are used. Maps and diagrams are
+drawn, not generated. The narration is checked claim by claim below.
+
+SOURCE HIERARCHY. The primary source is the Vasa Museum / Statens maritima
+museer (vasamuseet.se and its FAQ). Where a figure is not stated by the museum
+it is attributed to Wikipedia's "Vasa (ship)" article (densely cited to the
+museum's research leader Fred Hocker and the Statens maritima museer) or to the
+peer-reviewed literature. The one DOI spoken in the film is resolved against
+Crossref. Popular engineering/management retellings (e.g. Fairley's software
+case study, SimScale blog) are used only where flagged, never as the basis of a
+claim.
+
+Checked on 2026-12-03 (today). Rohrecherche: sechs Agentenläufe, Primärseiten
+und Crossref; Zusammenfassung im Produktions-Repo.
+
+====================================================================
+FACT TABLE — Claim | Source | Result
+====================================================================
+
+HOOK / OVERVIEW
+- Sank on 10 August 1628 after ~1,300 m on her maiden voyage.
+  Vasamuseet (Timeline; "1,300 metres and no farther") + Wikipedia (~1,300 m /
+  1,400 yd). BELEGT. 1,300 m is the museum's own figure.
+- Sank in a light breeze, no enemy, no storm.
+  Vasamuseet (Disaster): capsized under a gust on a calm maiden voyage. BELEGT.
+- 64 bronze guns.
+  Vasamuseet (Machine of War): "Vasa carried 64 cannons" (8 ports empty; main
+  armament 48 x 24-pounders). BELEGT. Film says "sixty-four bronze guns".
+- Afloat ~20 minutes on her first voyage.
+  Vasamuseet (Facts): "about 20 minutes". BELEGT.
+- "The most powerful warship in the Baltic" — the kingdom's new flagship, the
+  heaviest-armed ship of her day in the region. Vasamuseet (a statement ship,
+  exceptional armament). Characterisation, consistent with sources. BELEGT
+  (als Charakterisierung, nicht als Messwert).
+
+ACT 1 — THE SINKING
+- Crowd / foreign ambassadors watching the launch.
+  Wikipedia/Hocker; Vasamuseet (public, ceremonial departure). BELEGT.
+- Hoisted four sails, fired a salute from open gun-ports.
+  Wikipedia/Hocker: set four of ten sails; gun salute. BELEGT.
+- Two gusts: first heeled and she righted; second, stronger, forced the open
+  lower gun-ports under; water poured in.
+  Vasamuseet (Disaster) + Wikipedia. BELEGT. Leaving lower ports open called a
+  "fateful decision" by the museum.
+- Sank to 32 m, ~120 m from shore, masts above water.
+  Wikipedia (120 m from shore; 32 m depth) + Vasamuseet (32 m). BELEGT.
+- "About thirty people do not come back."
+  VORBEHALT: Vasamuseet gives a RANGE "around 30-50"; three contemporary
+  letters say 30/40/50; the museum's Disaster page says "all but 30 survived".
+  The film uses "about thirty", the lowest and most-cited figure. BELEGT mit
+  offengelegtem Vorbehalt.
+- 150-200 aboard (sailors + families + guests); ~300 soldiers not yet aboard.
+  Vasamuseet (FAQ art. 1282: "150-200 on board"; Disaster: 300 soldiers "never
+  to set foot on Vasa"). BELEGT. Full war complement ~445 (300 soldiers + ~145
+  sailors) is NOT claimed in the film (the "~500 men" figure is an overstatement
+  and is avoided).
+
+ACT 2 — WHAT SHE WAS
+- Sweden at war with Poland; King Gustav II Adolf wanted a navy.
+  Wikipedia/Hocker; standard history. BELEGT.
+- 1625 contract with Dutch master shipwright Henrik Hybertsson for new ships.
+  Vasamuseet (Timeline: contract Jan 1625) + Wikipedia (16 Jan 1625, with
+  Arendt de Groote; for four ships). BELEGT. Film says "a group of new
+  warships".
+- Hundreds of gilded sculptures (lions, emperors, sea gods); propaganda in oak.
+  Vasamuseet (Machine of War / sculpture collection). "Hundreds of sculptures"
+  is the defensible wording (the oft-cited "~500/700" figures are secondary).
+  BELEGT.
+- 64 guns on two full decks; few ships carried so much metal so high.
+  Vasamuseet (two gundecks; 48 x 24-pounders) + Wikipedia/Hocker. BELEGT.
+- Hybertsson fell ill, handed to Hein Jacobsson, died spring 1627.
+  Vasamuseet (Timeline) + Wikipedia/Hocker + Wikipedia "Henrik Hybertsson".
+  BELEGT.
+
+ACT 3 — THE MYTH AND THE LASER (der §2-Kern)
+- The popular story: mid-build, the king demanded a second gun deck and made
+  her top-heavy.
+  POPULAERE ERZAEHLUNG, im Film ausdruecklich als Erzaehlung markiert ("The
+  story goes like this", "a satisfying tale"). Verbreitet in Medium, IEEE
+  Software (Fairley 2003) u.a. NICHT als Tatsache behauptet.
+- 2007-2011: the museum mapped the whole ship with laser scanners, plank by
+  plank, and found no sign of a major mid-build redesign.
+  Wikipedia citing the museum's research (Hocker; laser documentation):
+  "no evidence that Vasa was substantially modified after the keel was laid".
+  BELEGT.
+- Jacobsson widened her by ~43 cm after taking over, too late to matter.
+  Wikipedia/Hocker ("1 foot 5 inches (43 cm)"). BELEGT.
+- The second gun deck was part of the plan from early on (king ordered the
+  heavy 24-pounders 5 Aug 1626, <5 months after start).
+  Wikipedia/Hocker. BELEGT.
+- Real fault: too much ship above water, too little below; centre of gravity
+  too high.
+  Vasamuseet (Disaster): "upperworks too tall and heavily built for the
+  relatively small amount of hull below the waterline"; "centre of gravity too
+  far above the water". BELEGT. (Film avoids the GM 0.3-0.6 m figure, which is a
+  secondary engineering-blog estimate, not peer-reviewed.)
+- In 1628 no stability tables/formulas existed; balance lived in the builder's
+  eye and experience (Dutch bottom-based method, no paper plans).
+  Wikipedia/Hocker. BELEGT. (Nuance: rules of proportion existed; a theoretical
+  STABILITY theory did not. Film says "no stability tables, no formulas".)
+
+ACT 3/4 — THE BALLAST TRAP
+- ~120 tonnes of ballast; more than twice needed; nowhere to put it, because
+  more ballast would sink the open lower gun-ports.
+  Fairley case study (the standard citation for the ballast numbers, drawn from
+  the 1628 inquiry and the reconstruction): ~120 t ballast, >2x needed, adding
+  it would submerge the lower gun-ports. SEKUNDAER, aber belastbar als
+  Standardzitat; im Film ohne die GM-Zahl. BELEGT mit Herkunftshinweis.
+
+ACT 4 — THE LURCH TEST
+- Shortly before sailing, captain Soefring Hansson staged a test; 30 men ran
+  back and forth across the upper deck; a watching admiral stopped it after
+  three runs, fearing she would capsize at the mooring; not repeated.
+  Vasamuseet (Inquest): "thirty men ran back and forth ... after just a few
+  trips ... heeling so badly ... demonstration was interrupted." Wikipedia:
+  "three trips", "the admiral stopped the test". Watching admiral = Vice Admiral
+  Klas Fleming (Vasamuseet). BELEGT. Film says "a watching admiral" (does not
+  assert the identification).
+
+ACT 5 — THE INQUEST
+- 5 September 1628, commission of 17 in the royal palace; officers, captain and
+  builders questioned.
+  Vasamuseet (Inquest): 17-member commission, 5 Sep 1628, Tre Kronor palace,
+  chaired by Karl Karlsson Gyllenhielm. BELEGT.
+- One builder answered "God alone knows"; builders insisted they built to the
+  king-approved design.
+  Vasamuseet (Timeline/Inquest) + Wikipedia (Arendt de Groote: "Only God
+  knows"). BELEGT.
+- No one punished or found guilty; blame settled on the dead Hybertsson.
+  Vasamuseet (Inquest): "no one was officially blamed or punished, and all of
+  those questioned were eventually promoted." Wikipedia: blame fell on the dead
+  Hybertsson. BELEGT.
+
+ACT 6 — 333 YEARS ON THE BOTTOM
+- Lay on her side for 333 years (1628-1961).
+  Arithmetic from the dates. BELEGT.
+- 1660s: divers in a bell recovered >50 bronze cannon; by rediscovery only 3 of
+  64 guns remained aboard.
+  Rijksdienst voor het Cultureel Erfgoed (NL): Treileben + Peckell, diving bell,
+  most guns raised 1664-65; "only three ... found in 1961". >50 salvaged is the
+  conservative wording (secondary "53" not used). BELEGT.
+- Then forgotten; exact spot lost. Standard history. BELEGT.
+- In warm salty seas the shipworm would have destroyed her; Stockholm's harbour
+  is brackish, barely salt; the shipworm cannot breed in water this fresh; the
+  bottom was oxygen-poor and polluted.
+  Vasamuseet (FAQ art. 4494: "sank whole and in brackish water"; "brackish
+  water does not have shipworm"; low oxygen, polluted water). Shipworm = Teredo
+  navalis (Wikipedia). Salinity threshold: Appelqvist et al. 2015, PLoS ONE
+  10(3):e0119217 (absent below ~8 PSU; Stockholm inner Baltic ~5-7 PSU).
+  BELEGT. VORBEHALT: scoped to the low-salinity inner Baltic / Stockholm, NOT
+  "the whole Baltic" (T. navalis has invaded the saltier southern Baltic). Film
+  says "the water in Stockholm's harbour".
+
+ACT 7 — THE RAISING
+- 1956: engineer Anders Franzen located her with a home-made coring probe (plug
+  of old oak).
+  Vasamuseet (FAQ art. 1283) + Wikipedia. BELEGT.
+- Divers spent years washing tunnels through the clay to pass steel cables.
+  Vasamuseet (FAQ 1283: "tunnels ... dug under the ship to get the wires in
+  place"). BELEGT. (The specific "six tunnels / two pontoons" is literature-
+  standard but not museum-confirmed; the film says "tunnels", no number.)
+- Late summer 1959: raised in 18 stages into shallower water.
+  Vasamuseet (FAQ 1283: "18 stages") + Wikipedia (Aug-Sep 1959, 32 m -> 16 m).
+  BELEGT.
+- Broke the surface a little after 09:00 on 24 April 1961, after 333 years.
+  Vasamuseet (FAQ 1283: "24th of April, 1961, a few minutes after 09:00").
+  BELEGT.
+- More than 40,000 objects recovered; sea-chests, clothes, tools, coins,
+  remains of meals.
+  Vasamuseet (The Excavation: >30,000 in the 1961 main excavation, "over 40,000"
+  including 1963-67 diving; "over 4,000 coins ... in chests and pockets").
+  BELEGT. (The "26,000" figure sometimes cited is unsupported by the museum.)
+- ~98% of the ship today is original timber.
+  Vasamuseet (FAQ art. 4494: "98 % of Vasa left"). BELEGT. (Refers to the
+  proportion of surviving/original material, not "98% chemically unaltered";
+  the "95%" variant is not the museum figure.)
+
+ACT 8 — PEG CONSERVATION
+- Waterlogged wood dried in air shrinks, splits, crumbles (cells collapse).
+  Standard conservation science; Vasamuseet. BELEGT.
+- Sprayed with polyethylene glycol (PEG) day and night for 17 years, 1962-1979,
+  to replace the water from the inside; first find this large treated this way.
+  Vasamuseet (Preservation timeline: PEG spraying, "17 years", "In 1979 the
+  sprays are stopped"; first large object conserved with PEG). BELEGT.
+- It worked; she dried, kept her shape; a museum was built around her.
+  Vasamuseet (conservation "complete" at the 1988 museum move). BELEGT. (Film
+  does not assert a hard drying-end date.)
+
+ACT 9 — THE ACID FROM WITHIN
+- Around 2000, pale sour stains; the wood turning acid from the inside.
+  Vasamuseet (preservation history) + Sandstroem et al. BELEGT.
+- 2002, Nature, team led by chemist Magnus Sandstroem traced its origin.
+  Sandstroem, Jalilehvand, Persson, Gelius, Frank, Hall-Roth, "Deterioration of
+  the seventeenth-century warship Vasa by internal formation of sulphuric acid",
+  Nature 415(6874):893-897, 2002. DOI 10.1038/415893a. Crossref (2026-12-03):
+  type journal-article, Nature, vol. 415 issue 6874, pp. 893-897,
+  published-print 2002-02. BELEGT (DOI aufgeloest, Felder stimmen).
+- Sulphur from the polluted, airless bottom soaked into the oak over the
+  centuries; lifted into air it slowly turns to sulphuric acid; the reaction is
+  driven by iron, the rust of ~5,000 iron bolts.
+  Nature 2002 / SSRL summary; Vasamuseet (preservation timeline: "almost all the
+  5000 iron fastenings ... corrode"). BELEGT.
+- The wood holds enough sulphur to make several tonnes of acid.
+  VORBEHALT / zwei belastbare Zahlen, im Film als "several tonnes" gebuendelt:
+  Nature 2002 = ">5,000 kg sulphuric acid IF fully oxidised" (Potenzial);
+  spaetere Sandstroem-Arbeiten = "~2 t Saeure aktuell + ~2 t noch oxidierbarer
+  Schwefel". "Several tonnes" deckt beide Lesarten. BELEGT.
+- How exactly the sulphur changes in the wood — microbes or plain chemistry —
+  is still argued over.
+  SSRL/Nature: "Whether this transformation is effectuated by sulfide-oxidizing
+  bacteria or is chemically controlled, is not yet clear." BELEGT — der Film
+  sagt genau diese Offenheit (§2).
+
+ACT 10 — THE SLOW SINKING
+- Still moving; settles ~1 mm/year under its own weight.
+  Vasamuseet (deformation monitoring: "approximately 1 mm per year", measured
+  twice yearly since 2000). BELEGT. VORBEHALT: ~1 mm/yr is the whole-ship
+  average; local rates up to ~2 mm/yr appear in the research literature.
+- Iron bolts being replaced with non-corroding ones; acid watched constantly.
+  Vasamuseet (conservation/monitoring). BELEGT.
+- Hundreds of sensors watch for movement.
+  Vasamuseet (deformation monitoring: ~400 fixed geodetic points). The vendor
+  figure of 182 load cells (Gantner) is not spoken; film says "hundreds of
+  sensors". BELEGT.
+- The 1960s cradle is no longer enough; a new steel skeleton, inside and out,
+  27 cradles joined beneath the keel, to carry her weight, slow movement and
+  gently straighten her.
+  Vasamuseet (Support Vasa: 27 steel cradles joined under the keel; internal +
+  external steel; straightening). BELEGT.
+- Meant to be finished in 2028, ~400 years after she sailed and sank.
+  Vasamuseet (Support Vasa: construction began April 2024, target 2028, the
+  400th anniversary). BELEGT.
+
+CLOSE
+- "Not a careless king ... an ambition that ran ahead of what anyone could yet
+  measure or calculate." Interpretation drawn directly from Act 3 (laser survey
+  + absence of stability theory). Deutung, durch den Film belegt.
+- "1,300 metres ... the entire voyage." Reprise of the hook figure. BELEGT.
+
+====================================================================
+KEY SOURCES
+====================================================================
+- Vasamuseet / Statens maritima museer: Disaster, Inquest, Timeline, Facts,
+  Machine of War, The Excavation, Skeletons, Support Vasa, Deformation
+  monitoring, Preservation timeline; FAQ arts. 1259, 1282, 1283, 4494.
+  https://www.vasamuseet.se/ ; https://faq.vasamuseet.se/
+- Sandstroem, M. et al. (2002), Nature 415:893-897, DOI 10.1038/415893a.
+- SLAC/SSRL technical summary of the Nature work:
+  https://www-ssrl.slac.stanford.edu/research/highlights_archive/vasa.html
+- Appelqvist, C. et al. (2015), PLoS ONE 10(3):e0119217,
+  DOI 10.1371/journal.pone.0119217 (Teredo navalis Baltic salinity limits).
+- Daly, A. (2013), CCA Report 13, UCD / Vasa Museum (dendro provenance);
+  Daly, A. (2021), Archaeonautica 21, DOI 10.5281/zenodo.5575312 (hull timber).
+- Wikipedia "Vasa (ship)" (densely cited to F. Hocker / Statens maritima
+  museer) — used for figures not stated on the museum pages.
+- Rijksdienst voor het Cultureel Erfgoed (NL): cannon salvage history.
+
+NOTES ON CONTESTED / AVOIDED CLAIMS
+- "King forced a mid-build redesign": popular, not supported by the laser
+  survey. Film presents it as a story and then tests it.
+- Death toll: a range (~30-50); film uses "about thirty".
+- GM / metacentric height 0.3-0.6 m: secondary estimate, NOT used.
+- Sulphur mechanism (microbial vs chemical): unresolved; film says so.
+- Acid tonnage: ">5,000 kg potential" vs "~2 t present now"; film says "several
+  tonnes".
+- Shipworm absence scoped to low-salinity Stockholm water, not the whole Baltic.
+- Settling ~1 mm/yr is the whole-ship average.

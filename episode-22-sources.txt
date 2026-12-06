@@ -1,0 +1,205 @@
+THE BURIED WORLD
+Episode 22 - The Warship That Has Been Sinking for 400 Years (Vasa)
+
+Full source list
+
+Last updated 4 December 2026
+
+
+SOURCES AND LIMITS
+
+This film is about one object: the Swedish warship Vasa, which capsized in
+Stockholm harbour on 10 August 1628, was rediscovered in 1956, raised on
+24 April 1961, and is today the centrepiece of the Vasamuseet in Stockholm.
+
+The primary source is the Vasa Museum / Statens maritima museer
+(vasamuseet.se and its FAQ): the disaster, the inquest, the raising, the
+excavation, the preservation history, the deformation monitoring and the
+"Support Vasa" project. Where a figure is not stated on the museum's pages it
+is taken from the Wikipedia article "Vasa (ship)", which is densely cited to
+the museum's research leader Fred Hocker and to Statens maritima museer; the
+laser documentation of every plank (2007-2011) and the 43 cm widening come
+from there. The one scientific paper spoken in the film - the 2002 Nature
+study on the sulphuric acid - is cited in full below and its DOI checked
+against Crossref. Popular engineering retellings of the "top-heavy" story are
+used only as examples of the myth, never as the basis of a claim. The
+companion file folge-22-method.txt (published as episode-22-method.txt) holds
+the complete fact-check table.
+
+
+THE PUBLICATIONS
+
+1. Sandstroem, M., Jalilehvand, F., Persson, I., Gelius, U., Frank, P. &
+  Hall-Roth, I. (2002). Deterioration of the seventeenth-century warship Vasa
+  by internal formation of sulphuric acid. Nature 415(6874), 893-897.
+  doi:10.1038/415893a. Crossref (checked 2026-12-03): journal article,
+  Nature, vol. 415 issue 6874, pp. 893-897, published-print 2002-02.
+  -- Source of: sulphur soaked into the oak from the polluted seabed; on
+  contact with air it slowly turns to sulphuric acid; the reaction is driven
+  by the rust of about 5,000 iron bolts; enough sulphur for several tonnes of
+  acid (">5,000 kg if fully oxidised"); whether the change is microbial or
+  purely chemical is "not yet clear" (also SLAC/SSRL summary of the work).
+
+2. Appelqvist, C. et al. (2015). PLoS ONE 10(3), e0119217.
+  doi:10.1371/journal.pone.0119217.
+  -- Source of: the salinity limit of the shipworm (Teredo navalis), absent
+  below about 8 PSU; Stockholm's inner-Baltic water is about 5-7 PSU and too
+  fresh for it. The film scopes this to Stockholm's harbour, not the whole
+  Baltic.
+
+3. Vasamuseet / Statens maritima museer, museum pages and FAQ (arts. 1259,
+  1282, 1283, 4494): the 20-minute maiden voyage, ~1,300 m sailed, 64 bronze
+  guns on two decks, ~120 m from shore and 32 m deep, about thirty dead,
+  150-200 aboard, the lurch test and the admiral, the commission of 17 on
+  5 September 1628, the shipworm-free brackish bottom, the 18-stage raising,
+  the >40,000 recovered objects, "98 % original timber", 17 years of PEG
+  spraying (1962-1979), settling about 1 mm a year, and the new steel support
+  of 27 cradles with a 2028 target.
+
+4. Wikipedia, "Vasa (ship)" (cited to F. Hocker / Statens maritima museer),
+  used for figures not stated on the museum pages: the laser documentation
+  2007-2011 and "no major mid-build redesign", the 43 cm widening by
+  Jacobsson, the 24-pounders ordered 5 August 1626, and the cannon salvage of
+  the 1660s (Rijksdienst voor het Cultureel Erfgoed, NL).
+
+
+THE IMAGES
+
+No shot in this film is a real photograph. Every image of the ship, the
+harbour, the divers and the conservation is an AI reconstruction, labelled on
+screen with the EU marking and "AI RECONSTRUCTION". Photographs of the Vasa
+and of the museum are not free to reuse (German section 72 copyright, the
+Reiss-Engelhorn ruling) and are not used. The maps and diagrams are drawn in
+code; they are our own simplified schematics.
+
+
+WHAT THE FILM DOES NOT CLAIM
+
+- That a meddling king forced a mid-build redesign. The film tells this as
+  the popular story and then tests it against the laser survey, which found no
+  sign of a major redesign after the keel was laid.
+- A death toll of exactly thirty. The museum gives a range (around 30-50);
+  the film uses "about thirty", the lowest and most-cited figure.
+- A metacentric height (GM) figure. The 0.3-0.6 m values are secondary
+  engineering estimates, not peer-reviewed, and are not used.
+- That the sulphur-to-acid mechanism is settled. Microbial or chemical is
+  unresolved, and the film says so.
+- That the whole Baltic is free of the shipworm. The claim is scoped to the
+  low-salinity inner Baltic at Stockholm.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
+DIAGRAM        = drawn in code from the sources; schematic.
+
+[01]  0:00   RECONSTRUCTION  The warship Vasa heeling onto her side on calm water - reconstruction
+[02]  0:13   RECONSTRUCTION  The warship Vasa under four sails on calm water - reconstruction
+[03]  0:24   RECONSTRUCTION  A king on a quay - the popular story - reconstruction painting
+[04]  0:32   RECONSTRUCTION  A conservator running a laser scanner along the hull - reconstruction
+[05]  0:38   RECONSTRUCTION  The preserved hull upright in the museum hall - reconstruction
+[06]  0:45   RECONSTRUCTION  The gilded lion figurehead and carved prow - reconstruction
+[07]  1:06   RECONSTRUCTION  The harbour of Stockholm, 1628 - reconstruction
+[08]  1:09   RECONSTRUCTION  A crowd watching the launch - reconstruction painting
+[09]  1:18   RECONSTRUCTION  Foreign ambassadors at the launch - reconstruction painting
+[10]  1:24   RECONSTRUCTION  The warship towed clear of the shore, sails rising - reconstruction
+[11]  1:31   RECONSTRUCTION  The warship heeling under the first gust - reconstruction
+[12]  1:37   RECONSTRUCTION  The warship forced further over by a stronger gust - reconstruction
+[13]  1:43   RECONSTRUCTION  An open lower gun-port dipping below the waterline - reconstruction
+[14]  1:50   RECONSTRUCTION  The warship rolling onto her side and sinking - reconstruction
+[15]  2:01   RECONSTRUCTION  Boats hurrying to the half-sunken ship - reconstruction painting
+[16]  2:09   RECONSTRUCTION  People on the tilting upper deck - reconstruction painting
+[17]  2:21   RECONSTRUCTION  The warship near completion in the shipyard - reconstruction
+[18]  2:26   RECONSTRUCTION  The king and his ambition - reconstruction painting
+[19]  2:35   RECONSTRUCTION  The 1625 contract with the Dutch shipwright - reconstruction painting
+[20]  2:44   RECONSTRUCTION  The towering carved and gilded stern - reconstruction
+[21]  2:56   RECONSTRUCTION  Gilded sculptures on the stern, the royal arms - reconstruction
+[22]  3:04   RECONSTRUCTION  A gun deck with bronze cannon - reconstruction
+[23]  3:15   RECONSTRUCTION  The dying shipwright hands over the work - reconstruction painting
+[24]  3:27   RECONSTRUCTION  The royal palace of Stockholm - reconstruction
+[25]  3:32   RECONSTRUCTION  The story: the king demands a second gun deck - reconstruction painting
+[26]  3:44   RECONSTRUCTION  The court and the doomed order - reconstruction painting
+[27]  3:53   RECONSTRUCTION  Conservators laser-scanning the hull - reconstruction
+[28]  4:05   RECONSTRUCTION  A three-dimensional scan of the hull on a screen - reconstruction
+[29]  4:12   RECONSTRUCTION  The mortise-and-tenon joinery of the oak hull, close - reconstruction
+[30]  4:18   DIAGRAM         Diagram: the hull widened by about 43 cm, too late
+[31]  4:29   DIAGRAM         Diagram: two gun decks, planned from the start
+[32]  4:38   DIAGRAM         Diagram: too much ship above the water, the centre of gravity too high
+[33]  4:48   RECONSTRUCTION  Stone ballast in the lower hold - reconstruction
+[34]  4:55   DIAGRAM         Diagram: about 120 t of ballast against the more than 240 t needed
+[35]  5:01   DIAGRAM         Diagram: the ballast trap - more stone sinks the open gun-ports
+[36]  5:09   RECONSTRUCTION  A shipwright judging the ship by eye - reconstruction painting
+[37]  5:22   RECONSTRUCTION  The finished warship moored at the quay - reconstruction
+[38]  5:27   RECONSTRUCTION  The captain and a watching admiral on the quay - reconstruction painting
+[39]  5:34   RECONSTRUCTION  The lurch test: thirty men run the deck - reconstruction painting
+[40]  5:42   RECONSTRUCTION  The ship heeling alarmingly at her mooring - reconstruction painting
+[41]  5:50   RECONSTRUCTION  The warship rigged and ready to sail - reconstruction
+[42]  5:56   RECONSTRUCTION  The masts of the sunken ship above the harbour - reconstruction
+[43]  5:59   RECONSTRUCTION  The commission of inquiry, 1628 - reconstruction painting
+[44]  6:08   RECONSTRUCTION  Officers and builders questioned - reconstruction painting
+[45]  6:12   RECONSTRUCTION  A builder answers: God alone knows - reconstruction painting
+[46]  6:19   RECONSTRUCTION  The builders stand by the king-approved design - reconstruction painting
+[47]  6:26   RECONSTRUCTION  No one was found guilty - reconstruction painting
+[48]  6:38   RECONSTRUCTION  The wreck on the silty seabed - reconstruction
+[49]  6:45   RECONSTRUCTION  A corroded bronze cannon on the wreck - reconstruction
+[50]  6:51   RECONSTRUCTION  Divers raising the cannon from a bell, 1660s - reconstruction painting
+[51]  7:01   RECONSTRUCTION  The empty gun deck underwater - reconstruction
+[52]  7:08   RECONSTRUCTION  The harbour at dusk, the wreck forgotten - reconstruction
+[53]  7:12   RECONSTRUCTION  Driftwood tunnelled by the shipworm - reconstruction
+[54]  7:20   DIAGRAM         Map: the Baltic grows fresher to the north; Stockholm brackish
+[55]  7:24   RECONSTRUCTION  The oxygen-poor, polluted harbour bottom - reconstruction
+[56]  7:33   RECONSTRUCTION  The dark intact hull resting whole on the seabed - reconstruction
+[57]  7:36   RECONSTRUCTION  Anders Franzen searching, 1956 - reconstruction
+[58]  7:42   RECONSTRUCTION  The coring probe brings up a plug of old black oak - reconstruction
+[59]  7:49   RECONSTRUCTION  A diver washing a tunnel under the hull - reconstruction
+[60]  7:57   RECONSTRUCTION  Lifting pontoons, 1959 - reconstruction
+[61]  8:06   RECONSTRUCTION  The black hull breaks the surface, 1961 - reconstruction
+[62]  8:17   RECONSTRUCTION  Tables of thousands of recovered objects - reconstruction
+[63]  8:23   RECONSTRUCTION  A sea-chest and other recovered objects, still life - reconstruction
+[64]  8:36   RECONSTRUCTION  The vast preserved hull, almost whole - reconstruction
+[65]  8:44   RECONSTRUCTION  The freshly raised, dripping hull in a shelter, 1960s - reconstruction
+[66]  8:46   RECONSTRUCTION  Waterlogged oak that has dried and cracked - reconstruction
+[67]  8:58   RECONSTRUCTION  The hull wreathed in spray in the conservation hall - reconstruction
+[68]  9:11   DIAGRAM         Diagram: polyethylene glycol replaces the water in the wood cells
+[69]  9:19   RECONSTRUCTION  The hull under scaffolding and spray pipes, 1970s - reconstruction
+[70]  9:25   RECONSTRUCTION  The modern museum built around the masts - reconstruction
+[71]  9:31   RECONSTRUCTION  Pale patches beginning on the dark timber - reconstruction
+[72]  9:35   RECONSTRUCTION  Pale crystalline stains and sour efflorescence on the wood - reconstruction
+[73]  9:46   RECONSTRUCTION  A chemist examining a sample of the old wood - reconstruction
+[74]  9:54   DIAGRAM         Diagram: sulphur soaks from the seabed deep into the oak
+[75]  10:01  RECONSTRUCTION  Acid crystals in the grain, macro - reconstruction
+[76]  10:06  RECONSTRUCTION  A corroded iron bolt deep in the oak - reconstruction
+[77]  10:13  DIAGRAM         Number card: enough sulphur for several tonnes of acid
+[78]  10:18  DIAGRAM         Diagram: microbes or plain chemistry - still unresolved
+[79]  10:26  RECONSTRUCTION  Conservators on a lift inspecting the hull - reconstruction
+[80]  10:33  RECONSTRUCTION  The towering ship in its hall from below, sensors in place - reconstruction
+[81]  10:36  DIAGRAM         Diagram: the ship settles about 1 mm a year
+[82]  10:43  RECONSTRUCTION  Measurement sensors fixed to the oak timber - reconstruction
+[83]  10:49  RECONSTRUCTION  A new stainless bolt replaces an old one - reconstruction
+[84]  10:58  RECONSTRUCTION  The old 1960s steel cradle under strain - reconstruction
+[85]  11:05  RECONSTRUCTION  A new skeleton of bright steel around the hull - reconstruction
+[86]  11:14  RECONSTRUCTION  Steel cradles installed beneath the keel - reconstruction
+[87]  11:20  DIAGRAM         Timeline: 1628 to 2028, four hundred years
+[88]  11:30  RECONSTRUCTION  A painted portrait of the king - reconstruction painting
+[89]  11:33  RECONSTRUCTION  The preserved ship in its dark hall, overwhelming in scale - reconstruction
+[90]  11:40  RECONSTRUCTION  The sinking in a sunlit harbour, echoed - reconstruction
+[91]  11:43  RECONSTRUCTION  The vast hull held upright by a cradle of steel - reconstruction
+[92]  11:48  RECONSTRUCTION  The warship on calm harbour water at dusk, whole and proud - reconstruction (reprise of shot 1)
+
+
+WHAT THE IMAGES ARE
+
+None of the 92 shots is a real photograph. The 80 generated shots - the
+ship, the harbour, the launch, the wreck, the raising and the conservation -
+are AI reconstructions that show the Vasa and places of the kind, not a
+published photograph and not a protected museum image. They are marked on
+screen with the EU marking in the first fifteen seconds and with an
+"AI RECONSTRUCTION" label on every such shot.
+
+The 12 diagrams are drawn in code from the sources above. The sections,
+charts and the salinity map are our own simplified schematics; the map carries
+no coastline and says so.
+
+Corrections are welcome and will be made out loud.
