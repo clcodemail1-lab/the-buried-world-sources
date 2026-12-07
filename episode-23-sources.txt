@@ -115,93 +115,100 @@ RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
 DIAGRAM        = drawn in code from the sources; schematic.
 
 [01]  0:00   RECONSTRUCTION  A single bare human footprint pressed deep into pale cracked lakebed mud - reconstruction
-[02]  0:13   RECONSTRUCTION  A band of Ice Age hunters crossing a cold plain with fluted stone spears - reconstruction painting
-[03]  0:25   RECONSTRUCTION  A bleak Ice Age lakeshore under a cold sky, ice on far mountains - reconstruction
-[04]  0:35   RECONSTRUCTION  Tiny pale plant seeds embedded in a slab of grey lakebed mud, macro - reconstruction
-[05]  0:45   RECONSTRUCTION  A researcher's gloved hands beside a fossil human footprint in the field - reconstruction
-[06]  0:57   RECONSTRUCTION  A field of faint human footprints across a pale desert flat at dawn - reconstruction
-[07]  1:21   RECONSTRUCTION  A vast brilliant-white gypsum basin ringed by desert mountains, high view - reconstruction
-[08]  1:23   RECONSTRUCTION  Rolling dunes of pure chalk-white gypsum sand in the low sun - reconstruction
-[09]  1:31   RECONSTRUCTION  The dead-flat cracked pale playa, the dried bed of a vanished lake - reconstruction
-[10]  1:40   RECONSTRUCTION  A wide shallow Ice Age lake in a desert basin, snow on far ranges - reconstruction
-[11]  1:48   RECONSTRUCTION  The soft wet muddy margin of a shallow Ice Age lake, pools and reeds - reconstruction
-[12]  1:57   RECONSTRUCTION  People and animals crossing soft wet lakeshore mud, feet sinking in - reconstruction painting
-[13]  2:04   RECONSTRUCTION  A cutaway of layered gypsum and grey mud over a buried footprint - reconstruction
-[14]  2:09   RECONSTRUCTION  A fossil footprint half uncovered on a windswept flat, crumbling away - reconstruction
-[15]  2:19   RECONSTRUCTION  Ghost tracks: faint dark footprints surfacing on a damp pale crust - reconstruction
-[16]  2:27   RECONSTRUCTION  A long straight trail of bare human footprints toward distant mountains - reconstruction
-[17]  2:32   RECONSTRUCTION  Small young footprints in pale mud beside a few larger ones, close - reconstruction
-[18]  2:40   RECONSTRUCTION  An Ice Age youth hurrying across the mud carrying a small child - reconstruction painting
-[19]  2:49   RECONSTRUCTION  Tiny child footprints set beside a line of adult prints - the child put down - reconstruction
-[20]  2:56   RECONSTRUCTION  Two parallel trails, out and back along almost the same line - reconstruction
-[21]  3:06   RECONSTRUCTION  A line of human footprints crossing the huge tracks of a great animal - reconstruction
-[22]  3:10   RECONSTRUCTION  Giant ground-sloth footprints with human prints set right inside them - reconstruction
-[23]  3:21   RECONSTRUCTION  A giant ground sloth reared up as Ice Age people circle it warily - reconstruction painting
-[24]  3:32   RECONSTRUCTION  A Columbian mammoth and a dire wolf at a misty Ice Age lake margin - reconstruction painting
-[25]  3:39   RECONSTRUCTION  A single crisp bare footprint caught mid-stride, toes pushing off - reconstruction
-[26]  3:45   RECONSTRUCTION  A single fluted Clovis stone spear point held up in a shaft of light - reconstruction
-[27]  3:51   RECONSTRUCTION  Clovis hunters on cold grassland stalking with long fluted spears - reconstruction painting
-[28]  3:57   RECONSTRUCTION  A row of finely flaked fluted stone points laid out on dark cloth - reconstruction
-[29]  4:05   DIAGRAM         Timeline: Clovis ~13,000 years against White Sands ~23,000-21,000 years
-[30]  4:14   DIAGRAM         Map: the Bering land bridge from Siberia and the ice-free corridor south between two ice sheets
-[31]  4:25   RECONSTRUCTION  Ice Age people walking south through a corridor between two walls of ice - reconstruction painting
-[32]  4:32   RECONSTRUCTION  Archaeologists trowelling and brushing a shallow excavation under a string grid - reconstruction
-[33]  4:40   RECONSTRUCTION  A waterlogged forest dig in southern Chile, dark peat and wet timber - reconstruction
-[34]  4:53   DIAGRAM         Map of the Americas: Clovis sites in the north against Monte Verde far south in Chile
-[35]  5:00   RECONSTRUCTION  A researcher studying a worn stone tool under a lamp with a doubtful look - reconstruction
-[36]  5:08   RECONSTRUCTION  A wide view of the Alkali Flat with a line of fossil footprints across it - reconstruction
-[37]  5:10   RECONSTRUCTION  Two scientists photographing and documenting a footprint trackway - reconstruction
-[38]  5:20   RECONSTRUCTION  A split sediment core: pale seeds in bands above and below a footprint layer - reconstruction
-[39]  5:29   DIAGRAM         Stratigraphy column: mud layers with seeds above and below the track layer, ~23,000 and ~21,000 years
-[40]  5:37   RECONSTRUCTION  A tall cutaway of lakebed sediment with many stacked footprint surfaces - reconstruction
-[41]  5:47   RECONSTRUCTION  A frozen Ice Age landscape at the height of the glaciation, vast ice - reconstruction
-[42]  5:56   RECONSTRUCTION  A few Ice Age people on a cold muddy lakeshore under a glacial sky - reconstruction painting
-[43]  6:06   RECONSTRUCTION  Two scientists in a lab leaning over a sample with concerned faces - reconstruction
-[44]  6:12   DIAGRAM         Diagram of radiocarbon: a living thing takes in carbon-14; after death it decays like a clock
-[45]  6:23   RECONSTRUCTION  A pine branch and cone against the open sky - a land plant breathing air - reconstruction
-[46]  6:30   RECONSTRUCTION  Slender aquatic ditch-grass growing underwater on a lake floor - reconstruction
-[47]  6:38   RECONSTRUCTION  A limestone face with a spring welling into a reedy pool - reconstruction
-[48]  6:46   DIAGRAM         Diagram of the reservoir effect: old rock gives old carbon to the lake, the water plant takes it in and dates too old
-[49]  6:57   RECONSTRUCTION  Two researchers at a lab bench, one doubtful - a disagreement - reconstruction
-[50]  7:06   RECONSTRUCTION  A single tiny pale seed on a gloved fingertip under a lab light - reconstruction
-[51]  7:19   RECONSTRUCTION  Scientists cutting and bagging samples from a wall of layered mud - reconstruction
-[52]  7:26   RECONSTRUCTION  Wind-bent pines on dry pale hills above a desert basin - reconstruction
-[53]  7:34   RECONSTRUCTION  A microscope view of conifer pollen grains with two little air sacs - reconstruction
-[54]  7:41   RECONSTRUCTION  A microscope field crowded with thousands of tiny pollen grains - reconstruction
-[55]  7:49   RECONSTRUCTION  A scientist at a flow cytometer sorting a thin stream of droplets - reconstruction
-[56]  7:58   DIAGRAM         Number card: about 75,000 pine pollen grains per sample, sorted one by one
-[57]  8:07   DIAGRAM         Comparison bars: aquatic-plant seeds and pine pollen hit the same time window
-[58]  8:14   RECONSTRUCTION  A dim luminescence lab lit only by the faint glow of an instrument - reconstruction
-[59]  8:19   RECONSTRUCTION  Macro of clear quartz sand grains glowing faint blue in near-total darkness - reconstruction
-[60]  8:25   DIAGRAM         Diagram: buried quartz builds up a steady radiation dose in the dark - the longer buried, the more
-[61]  8:33   RECONSTRUCTION  A researcher at night hammering a light-tight tube into sediment under red light - reconstruction
-[62]  8:43   RECONSTRUCTION  A luminescence reader glowing softly in a blacked-out laboratory - reconstruction
-[63]  8:51   RECONSTRUCTION  A technician watching a faint blue glow rise from a tiny sample disc - reconstruction
-[64]  8:57   RECONSTRUCTION  Three samples in a row: a vial of seeds, a slide of pollen, a dish of quartz sand - reconstruction
-[65]  8:59   DIAGRAM         Three-clocks schematic: seeds (radiocarbon), pollen (radiocarbon), quartz (luminescence)
-[66]  9:07   RECONSTRUCTION  Still life of the three dating samples together on a dark bench - reconstruction
-[67]  9:15   DIAGRAM         Diagram: three independent methods, each with its own source of error - all would have to be wrong the same way
-[68]  9:24   DIAGRAM         Result: three measurements land in the same window, about 23,000-21,000 years
-[69]  9:35   RECONSTRUCTION  A broad field of fossil human footprints glowing in golden-hour light - reconstruction
-[70]  9:42   RECONSTRUCTION  A few Ice Age people on a cold lakeshore gazing across still grey water - reconstruction painting
-[71]  9:50   DIAGRAM         Map of North America in the last Ice Age: huge ice sheets over the north
-[72]  9:56   RECONSTRUCTION  Two colossal walls of glacial ice pressed together with no gap - reconstruction
-[73]  10:04  DIAGRAM         Map: a possible early coastal route down the Pacific shore, an alternative to the corridor
-[74]  10:13  RECONSTRUCTION  Silhouettes of Ice Age people on a ridge against a vast pale sky, faces unseen - reconstruction painting
-[75]  10:18  RECONSTRUCTION  A drowned ancient coastline underwater, submerged land on a dim seabed - reconstruction
-[76]  10:26  RECONSTRUCTION  Two researchers in quiet disagreement over results at a bench - reconstruction
-[77]  10:38  RECONSTRUCTION  A single strong trackway of footprints striding toward the horizon - reconstruction
-[78]  10:46  DIAGRAM         Map: the peopling of the Americas with several early sites and routes - no single path
-[79]  10:55  RECONSTRUCTION  An empty pale desert flat at first light, a single faint trail leading away - reconstruction
-[80]  10:58  RECONSTRUCTION  A single Ice Age figure seen from behind, walking away across a muddy flat - reconstruction painting
-[81]  11:01  RECONSTRUCTION  A clear line of bare human footprints in pale mud - plain proof someone passed - reconstruction
-[82]  11:09  RECONSTRUCTION  An Ice Age child carrying a smaller child across a muddy lakeshore - reconstruction painting
-[83]  11:16  RECONSTRUCTION  A single bare human footprint pressed deep into pale cracked mud (reprise of shot 1) - reconstruction
+[02]  0:10   RECONSTRUCTION  A band of Ice Age hunters crossing a cold plain with fluted stone spears - reconstruction painting
+[03]  0:23   RECONSTRUCTION  A bleak Ice Age lakeshore under a cold sky, ice on far mountains - reconstruction
+[04]  0:32   RECONSTRUCTION  Tiny pale plant seeds embedded in a slab of grey lakebed mud, macro - reconstruction
+[05]  0:42   RECONSTRUCTION  A researcher's gloved hands beside a fossil human footprint in the field - reconstruction
+[06]  0:53   RECONSTRUCTION  A field of faint human footprints across a pale desert flat at dawn - reconstruction
+[07]  1:16   RECONSTRUCTION  A vast brilliant-white gypsum basin ringed by desert mountains, high view - reconstruction
+[08]  1:18   RECONSTRUCTION  Rolling dunes of pure chalk-white gypsum sand in the low sun - reconstruction
+[09]  1:26   RECONSTRUCTION  The dead-flat cracked pale playa, the dried bed of a vanished lake - reconstruction
+[10]  1:36   RECONSTRUCTION  A wide shallow Ice Age lake in a desert basin, snow on far ranges - reconstruction
+[11]  1:44   RECONSTRUCTION  The soft wet muddy margin of a shallow Ice Age lake, pools and reeds - reconstruction
+[12]  1:53   RECONSTRUCTION  People and animals crossing soft wet lakeshore mud, feet sinking in - reconstruction painting
+[13]  2:00   RECONSTRUCTION  A cutaway of layered gypsum and grey mud over a buried footprint - reconstruction
+[14]  2:05   RECONSTRUCTION  A fossil footprint half uncovered on a windswept flat, crumbling away - reconstruction
+[15]  2:14   RECONSTRUCTION  Ghost tracks: faint dark footprints surfacing on a damp pale crust - reconstruction
+[16]  2:23   RECONSTRUCTION  A long straight trail of bare human footprints toward distant mountains - reconstruction
+[17]  2:28   RECONSTRUCTION  Small young footprints in pale mud beside a few larger ones, close - reconstruction
+[18]  2:35   RECONSTRUCTION  An Ice Age youth hurrying across the mud carrying a small child - reconstruction painting
+[19]  2:45   RECONSTRUCTION  Tiny child footprints set beside a line of adult prints - the child put down - reconstruction
+[20]  2:52   RECONSTRUCTION  Two parallel trails, out and back along almost the same line - reconstruction
+[21]  3:02   RECONSTRUCTION  A line of human footprints crossing the huge tracks of a great animal - reconstruction
+[22]  3:06   RECONSTRUCTION  Giant ground-sloth footprints with human prints set right inside them - reconstruction
+[23]  3:16   RECONSTRUCTION  A giant ground sloth reared up as Ice Age people circle it warily - reconstruction painting
+[24]  3:27   RECONSTRUCTION  A Columbian mammoth and a dire wolf at a misty Ice Age lake margin - reconstruction painting
+[25]  3:35   RECONSTRUCTION  A single crisp bare footprint caught mid-stride, toes pushing off - reconstruction
+[26]  3:41   RECONSTRUCTION  A single fluted Clovis stone spear point held up in a shaft of light - reconstruction
+[27]  3:47   RECONSTRUCTION  Clovis hunters on cold grassland stalking with long fluted spears - reconstruction painting
+[28]  3:52   RECONSTRUCTION  A row of finely flaked fluted stone points laid out on dark cloth - reconstruction
+[29]  4:01   DIAGRAM         Timeline: Clovis ~13,000 years against White Sands ~23,000-21,000 years
+[30]  4:09   DIAGRAM         Map: the Bering land bridge from Siberia and the ice-free corridor south between two ice sheets
+[31]  4:20   RECONSTRUCTION  Ice Age people walking south through a corridor between two walls of ice - reconstruction painting
+[32]  4:28   RECONSTRUCTION  Archaeologists trowelling and brushing a shallow excavation under a string grid - reconstruction
+[33]  4:36   RECONSTRUCTION  A waterlogged forest dig in southern Chile, dark peat and wet timber - reconstruction
+[34]  4:48   DIAGRAM         Map of the Americas: Clovis sites in the north against Monte Verde far south in Chile
+[35]  4:56   RECONSTRUCTION  A researcher studying a worn stone tool under a lamp with a doubtful look - reconstruction
+[36]  5:03   RECONSTRUCTION  A wide view of the Alkali Flat with a line of fossil footprints across it - reconstruction
+[37]  5:06   RECONSTRUCTION  Two scientists photographing and documenting a footprint trackway - reconstruction
+[38]  5:15   RECONSTRUCTION  A split sediment core: pale seeds in bands above and below a footprint layer - reconstruction
+[39]  5:25   DIAGRAM         Stratigraphy column: mud layers with seeds above and below the track layer, ~23,000 and ~21,000 years
+[40]  5:32   RECONSTRUCTION  A tall cutaway of lakebed sediment with many stacked footprint surfaces - reconstruction
+[41]  5:42   RECONSTRUCTION  A frozen Ice Age landscape at the height of the glaciation, vast ice - reconstruction
+[42]  5:52   RECONSTRUCTION  A few Ice Age people on a cold muddy lakeshore under a glacial sky - reconstruction painting
+[43]  6:02   RECONSTRUCTION  Two scientists in a lab leaning over a sample with concerned faces - reconstruction
+[44]  6:07   DIAGRAM         Diagram of radiocarbon: a living thing takes in carbon-14; after death it decays like a clock
+[45]  6:19   RECONSTRUCTION  A pine branch and cone against the open sky - a land plant breathing air - reconstruction
+[46]  6:25   RECONSTRUCTION  Slender aquatic ditch-grass growing underwater on a lake floor - reconstruction
+[47]  6:34   RECONSTRUCTION  A limestone face with a spring welling into a reedy pool - reconstruction
+[48]  6:42   DIAGRAM         Diagram of the reservoir effect: old rock gives old carbon to the lake, the water plant takes it in and dates too old
+[49]  6:53   RECONSTRUCTION  Two researchers at a lab bench, one doubtful - a disagreement - reconstruction
+[50]  7:01   RECONSTRUCTION  A single tiny pale seed on a gloved fingertip under a lab light - reconstruction
+[51]  7:14   RECONSTRUCTION  Scientists cutting and bagging samples from a wall of layered mud - reconstruction
+[52]  7:22   RECONSTRUCTION  Wind-bent pines on dry pale hills above a desert basin - reconstruction
+[53]  7:30   RECONSTRUCTION  A microscope view of conifer pollen grains with two little air sacs - reconstruction
+[54]  7:37   RECONSTRUCTION  A microscope field crowded with thousands of tiny pollen grains - reconstruction
+[55]  7:45   RECONSTRUCTION  A scientist at a flow cytometer sorting a thin stream of droplets - reconstruction
+[56]  7:54   DIAGRAM         Number card: about 75,000 pine pollen grains per sample, sorted one by one
+[57]  8:02   DIAGRAM         Comparison bars: aquatic-plant seeds and pine pollen hit the same time window
+[58]  8:10   RECONSTRUCTION  A dim luminescence lab lit only by the faint glow of an instrument - reconstruction
+[59]  8:14   RECONSTRUCTION  Macro of clear quartz sand grains glowing faint blue in near-total darkness - reconstruction
+[60]  8:21   DIAGRAM         Diagram: buried quartz builds up a steady radiation dose in the dark - the longer buried, the more
+[61]  8:29   RECONSTRUCTION  A researcher at night hammering a light-tight tube into sediment under red light - reconstruction
+[62]  8:39   RECONSTRUCTION  A luminescence reader glowing softly in a blacked-out laboratory - reconstruction
+[63]  8:46   RECONSTRUCTION  A technician watching a faint blue glow rise from a tiny sample disc - reconstruction
+[64]  8:52   RECONSTRUCTION  Three samples in a row: a vial of seeds, a slide of pollen, a dish of quartz sand - reconstruction
+[65]  8:55   DIAGRAM         Three-clocks schematic: seeds (radiocarbon), pollen (radiocarbon), quartz (luminescence)
+[66]  9:03   RECONSTRUCTION  Still life of the three dating samples together on a dark bench - reconstruction
+[67]  9:10   DIAGRAM         Diagram: three independent methods, each with its own source of error - all would have to be wrong the same way
+[68]  9:20   DIAGRAM         Result: three measurements land in the same window, about 23,000-21,000 years
+[69]  9:30   RECONSTRUCTION  A broad field of fossil human footprints glowing in golden-hour light - reconstruction
+[70]  9:38   RECONSTRUCTION  A few Ice Age people on a cold lakeshore gazing across still grey water - reconstruction painting
+[71]  9:46   DIAGRAM         Map of North America in the last Ice Age: huge ice sheets over the north
+[72]  9:51   RECONSTRUCTION  Two colossal walls of glacial ice pressed together with no gap - reconstruction
+[73]  10:00  DIAGRAM         Map: a possible early coastal route down the Pacific shore, an alternative to the corridor
+[74]  10:08  RECONSTRUCTION  Silhouettes of Ice Age people on a ridge against a vast pale sky, faces unseen - reconstruction painting
+[75]  10:13  RECONSTRUCTION  A drowned ancient coastline underwater, submerged land on a dim seabed - reconstruction
+[76]  10:21  RECONSTRUCTION  Two researchers in quiet disagreement over results at a bench - reconstruction
+[77]  10:34  RECONSTRUCTION  A single strong trackway of footprints striding toward the horizon - reconstruction
+[78]  10:41  DIAGRAM         Map: the peopling of the Americas with several early sites and routes - no single path
+[79]  10:51  RECONSTRUCTION  A vast empty Ice Age wilderness at dawn, cold grassland and distant snowy ranges, no people - reconstruction
+[80]  11:01  RECONSTRUCTION  A cold Ice Age Pacific coastline, a grey sea below walls of glacial ice, a few tiny figures at the water - reconstruction painting
+[81]  11:10  RECONSTRUCTION  A broad coastal plain exposed by the low Ice Age sea, old channels running out to a distant sea - reconstruction
+[82]  11:21  RECONSTRUCTION  A modern research vessel on a grey sea, scientists surveying the drowned seabed below - reconstruction
+[83]  11:31  RECONSTRUCTION  A single long trackway of footprints crossing the vast white gypsum basin toward the mountains - reconstruction
+[84]  11:42  RECONSTRUCTION  Present-day archaeologists at the edge of a fossil footprint trackway on the desert flat - reconstruction
+[85]  11:52  RECONSTRUCTION  A boundless pale dawn horizon over the empty desert basin, the land opening out - reconstruction
+[86]  11:57  RECONSTRUCTION  An empty pale desert flat at first light, a single faint trail leading away - reconstruction
+[87]  12:00  RECONSTRUCTION  A single Ice Age figure seen from behind, walking away across a muddy flat - reconstruction painting
+[88]  12:03  RECONSTRUCTION  A clear line of bare human footprints in pale mud - plain proof someone passed - reconstruction
+[89]  12:11  RECONSTRUCTION  An Ice Age child carrying a smaller child across a muddy lakeshore - reconstruction painting
+[90]  12:18  RECONSTRUCTION  A single bare human footprint pressed deep into pale cracked mud (reprise of shot 1) - reconstruction
 
 
 WHAT THE IMAGES ARE
 
-None of the 83 shots is a real photograph. The 68 generated shots - the
+None of the 90 shots is a real photograph. The 75 generated shots - the
 desert, the Ice Age lake, the tracks, the people, the animals and the
 laboratory - are AI reconstructions that show White Sands and scenes of the
 kind, not a published photograph and not a protected park or museum image.
