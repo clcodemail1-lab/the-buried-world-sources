@@ -1,0 +1,201 @@
+HOW THIS FILM WAS MADE — The Buried World, Episode 23
+"The Footprints That Were Too Early" (working title) — WHITE SANDS (New Mexico)
+
+This film is about one find: the fossilised human footprints at White Sands
+National Park, New Mexico, preserved in the sediments of an Ice Age lake
+(Lake Otero; today the Alkali Flat), radiocarbon- and luminescence-dated to
+roughly 23,000-21,000 years ago.
+
+Every image of the desert, the lake, the tracks, the laboratory and the
+reconstructions is an AI reconstruction, labelled on screen (EU marking,
+"AI RECONSTRUCTION"). No third-party photographs are used. Maps and diagrams
+are drawn, not generated. The narration is checked claim by claim below.
+
+SOURCE HIERARCHY. The spine is the peer-reviewed literature: Bennett et al.
+2021 (Science) for the original dates, and Pigati et al. 2023 (Science) for the
+two independent cross-checks. Both DOIs are resolved against Crossref. The
+National Park Service / USGS pages supply uncontested context (the dunefield,
+Lake Otero, ghost tracks). Trackway readings come from the primary trackway
+papers (Bustos et al. 2018; Bennett et al. 2020) and are spoken as readings,
+not facts. The film states the open parts of the debate (reservoir effect;
+whether the new dates are maximum-limiting; the 2026 Monte Verde re-dating).
+
+Checked on 2026-12-07 (today). Rohrecherche: zwei Agentenläufe (Crossref +
+archäologische Nachrichtenseiten) und gezielte Einzelprüfungen; Zusammenfassung
+im Produktions-Repo.
+
+====================================================================
+FACT TABLE — Claim | Source | Result
+====================================================================
+
+HOOK / OVERVIEW
+- A human footprint in a New Mexico desert, at least ~21,000 years old; for most
+  of a century, nothing this old was "supposed" to be here.
+  Bennett et al. 2021, Science 373:1528-1531 (dates); the "Clovis First" consensus
+  (below) is what made it a surprise. BELEGT. Film says "at least twenty-one
+  thousand years" (the younger, safer end of the 23,000-21,000 range).
+- The first date came from seeds of a water plant that can "lie" about its age.
+  Bennett et al. 2021 dated seeds of Ruppia cirrhosa (an aquatic plant); the
+  hard-water/reservoir objection is the documented controversy Pigati et al. 2023
+  set out to resolve. BELEGT. (This is the film's main loop; §2.)
+
+ACT 1 — THE PLACE
+- White Sands: the largest gypsum dunefield on Earth, in a desert basin ringed
+  by mountains (Tularosa Basin).
+  NPS / USGS (White Sands is the world's largest gypsum dunefield, ~275 sq mi).
+  BELEGT.
+- The Alkali Flat is the dried bed of a vanished Ice Age lake (Lake Otero); the
+  basin held a shallow lake that grew and shrank, leaving soft mud margins.
+  USGS/NPS (pluvial Lake Otero; Alkali Flat = playa of the former lake). BELEGT.
+- Feet sank in the wet mud, the sun baked the prints, gypsum sand sealed them;
+  wind now re-exposes and destroys them in the same short season.
+  NPS/USGS (formation and erosion of the trackways). BELEGT.
+- "Ghost tracks": darken and appear when the ground is damp, fade when dry.
+  NPS/USGS term and description. BELEGT.
+
+ACT 2 — WHO WALKED HERE
+- Thousands of prints; most made by children and teenagers, not adults.
+  Bennett et al. 2021 (Science) / NPS: the dated trackways are dominated by
+  juveniles and adolescents (from foot size/stride). BELEGT. Scoped to the
+  White Sands human tracks.
+- One long trackway reads as a young person carrying a small child, setting it
+  down (tiny prints appear alongside), picking it up, and later returning alone
+  along nearly the same line.
+  Bennett et al. 2020, "Walking in mud ...", Quaternary Science Reviews 249:106610,
+  DOI 10.1016/j.quascirev.2020.106610. BELEGT als publizierte LESART ("reads
+  as"). VORBEHALT: individual trackway ages are not all pinned to 21-23k; the
+  firm dating (Acts 4/6/7) is of the footprint BEDS. The film ties the image to
+  the dated human presence, not to a single measured trackway.
+- Human tracks follow a giant ground sloth; where they meet the sloth rears and
+  turns and the humans circle it; "some read this as a hunt; others think that
+  is asking too much."
+  Bustos et al. 2018, "Footprints preserve terminal Pleistocene hunt? ...",
+  Science Advances 4:eaar7621, DOI 10.1126/sciadv.aar7621; NPS calls the stalking
+  reading "possible but unlikely". BELEGT — der Film gibt beide Seiten (§2). Sloth
+  = Nothrotheriops.
+- Mammoth craters and dire-wolf pads also present.
+  NPS/USGS (White Sands megafauna tracks: mammoth, ground sloth, dire wolf,
+  camel, etc.). BELEGT.
+
+ACT 3 — CLOVIS FIRST (what the find overturns)
+- For most of the 20th c., the first Americans were the Clovis culture, known
+  from fluted stone points first found near Clovis, New Mexico, ~13,000 years ago.
+  Standard archaeology; Clovis type site near Clovis, NM; Clovis ~13,050-12,750
+  cal BP. BELEGT. Film says "around thirteen thousand years".
+- The clean story: people crossed the Bering land bridge, then came south through
+  an ice-free corridor that opened as two ice sheets pulled apart ("Clovis First").
+  Standard; the ice-free corridor model. BELEGT.
+- The law cracked: Monte Verde (southern Chile) "argued to be around 14,500 years
+  old"; other sites hinted older but each was fought over.
+  Monte Verde long cited at ~14,500 cal BP (Dillehay). BELEGT AS A CONTESTED
+  CLAIM. VORBEHALT: a 2026 study (Surovell et al., Science) argues Monte Verde is
+  much younger; the film therefore says "argued to be" / "fought over", not
+  "dated to", and does not rest its case on Monte Verde. §2.
+
+ACT 4 — THE 2021 CLAIM
+- 2021, Science, team led by Matthew Bennett and Jeffrey Pigati dated the beds.
+  Bennett, M.R., Bustos, D., Pigati, J.S., Springer, K.B., et al. (15 authors),
+  "Evidence of humans in North America during the Last Glacial Maximum",
+  Science 373(6562):1528-1531. DOI 10.1126/science.abg7586. Crossref (2026-12-07):
+  type journal-article, Science, vol. 373 issue 6562, pp. 1528-1531,
+  published 2021-09-24, first authors Bennett, Bustos, Pigati, Springer. BELEGT
+  (DOI aufgelöst, Felder stimmen).
+- Ruppia seeds above and below the prints; radiocarbon gave ~23,000-21,000 years.
+  Bennett et al. 2021 abstract: seeds "~23,000 to 21,000 calibrated years B.P.".
+  BELEGT. Film says "between about twenty-three and twenty-one thousand years".
+- Tracks span ~2,000 years (repeated visits), inside the Last Glacial Maximum;
+  ~8,000-10,000 years before Clovis.
+  Bennett et al. 2021 (span of the dated sequence). LGM ~26,500-19,000 BP (standard;
+  21-23k falls within). 23,000 minus 13,000 = 10,000; 21,000 minus 13,000 = 8,000.
+  BELEGT. Film says "eight to ten thousand years before the first Clovis point".
+
+ACT 5 — THE OBJECTION (reservoir effect)
+- Radiocarbon measures a form of carbon taken in while alive and decaying after
+  death; land plants breathe it from the (well-mixed) air.
+  Standard radiocarbon science. BELEGT.
+- Ruppia grows underwater and takes carbon from the lake; lake water can carry
+  old dissolved carbon (e.g. from limestone), so an aquatic plant can test
+  thousands of years too old — the reservoir (hard-water) effect.
+  Standard; this is exactly the objection raised against Bennett et al. 2021.
+  BELEGT. Film presents it as a fair, serious objection, not a dismissal.
+
+ACT 6 — FIRST INDEPENDENT CLOCK (pollen, 2023)
+- Same layers, new witness: pollen of conifers (pine), a land plant with no
+  reservoir problem; ~75,000 grains per sample isolated by flow cytometry;
+  dated to ~22,600 years (same window as the seeds).
+  Pigati, J.S., Springer, K.B., Honke, J.S., Wahl, D., et al. (11 authors),
+  "Independent age estimates resolve the controversy of ancient human footprints
+  at White Sands", Science 382(6666):73-75. DOI 10.1126/science.adh5007. Crossref
+  (2026-12-07): journal-article, Science, 382(6666):73-75, published 2023-10-06.
+  Pollen: conifer pollen isolated (~75,000 grains/sample, flow cytometry),
+  calibrated ~23,400-22,600 yr. BELEGT. Film says "around twenty-two and a half
+  thousand years" (within that range).
+
+ACT 7 — SECOND INDEPENDENT CLOCK (OSL, 2023)
+- Optically stimulated luminescence dates the sand, not life: buried quartz
+  stores natural radiation; sunlight resets it; measure the stored dose to learn
+  time since last daylight. Footprint-layer quartz: at least ~21,500 years.
+  Pigati et al. 2023 (OSL on quartz; minimum age ~21,500 yr). BELEGT. VORBEHALT:
+  21,500 is reported as a MINIMUM-limiting age; the film says "at least about
+  twenty-one and a half thousand years".
+
+ACT 8 — THREE CLOCKS AGREE
+- Seeds, pollen, quartz: three methods, three independent ways to be wrong; all
+  land in the same ~21,000-23,000 window (Science 2023).
+  Pigati et al. 2023 (the paper's central result; each pollen age statistically
+  identical to the corresponding seed age; OSL consistent). BELEGT.
+
+ACT 9 — WHAT IT MEANS (with the live caveat)
+- People present during the LGM; the ice-free corridor was closed then, so they
+  did not arrive that way; strengthens an earlier (possibly coastal) peopling.
+  Standard interpretation; the ice-free corridor opened ~14,000-13,000 yr ago.
+  BELEGT (als Deutung). Film does not name who they were or claim they were the
+  very first; notes older coastal sites may be drowned.
+- "A few researchers are still not satisfied and argue the new clocks might read
+  a little old."
+  VORBEHALT: published technical comments argue the pollen and OSL ages could be
+  MAXIMUM-limiting, so the footprints might be somewhat younger than the seeds
+  imply; the controversy is not 100% closed. The film states this explicitly (§2)
+  and then says the burden has shifted onto the surprising date. BELEGT als
+  offengelegte Gegenposition.
+- "They were here, far earlier than Clovis First ever allowed" — stated "as
+  firmly as such things are ever said", not as absolute proof.
+  Deutung, gestützt durch die Dreifachdatierung und bewusst abgeschwächt.
+
+CLOSE
+- Footprints, mostly of the young; a child carrying a child; "we can still see
+  exactly where they put their feet". Reprise of the opening image (footprint).
+  Grounded in the dated trackways (juvenile-dominated) and the carried-child
+  trackway (Bennett et al. 2020). Deutung/Reprise. BELEGT.
+
+====================================================================
+KEY SOURCES
+====================================================================
+- Bennett, M.R. et al. (2021), Science 373(6562):1528-1531,
+  DOI 10.1126/science.abg7586 ("Evidence of humans ... during the LGM").
+- Pigati, J.S. et al. (2023), Science 382(6666):73-75,
+  DOI 10.1126/science.adh5007 ("Independent age estimates resolve the
+  controversy ...").
+- Bennett, M.R. et al. (2020), Quaternary Science Reviews 249:106610,
+  DOI 10.1016/j.quascirev.2020.106610 ("Walking in mud ...", trackways).
+- Bustos, D. et al. (2018), Science Advances 4(4):eaar7621,
+  DOI 10.1126/sciadv.aar7621 (human-sloth trackway interaction).
+- National Park Service, White Sands NP (fossilised footprints, ghost tracks,
+  Lake Otero, megafauna). https://www.nps.gov/whsa/
+- USGS, "Fossil footprints and Ice Age ecosystems of White Sands National Park",
+  Fact Sheet 2025-3046.
+
+NOTES ON CONTESTED / AVOIDED CLAIMS
+- Reservoir effect on Ruppia: the reason the 2021 date was challenged; film
+  presents it fairly.
+- Pollen/OSL as possibly maximum-limiting: published critique; film states that
+  a few researchers remain unconvinced.
+- Monte Verde ~14,500 yr: a long-standing but contested claim; a 2026 Science
+  study argues for a much younger age. Film says "argued to be" and does not rely
+  on it.
+- "First Americans": the film does NOT claim White Sands people were the very
+  first, nor identifies who they were; it claims firmly dated presence far before
+  Clovis.
+- Trackway ages: the dramatic individual trackways (carried child, sloth) are not
+  each independently dated to 21-23k; the firm dates are of the footprint beds.
+- Dates spoken as a range (21,000-23,000), never a single number as certainty.

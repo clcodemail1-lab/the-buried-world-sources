@@ -1,0 +1,215 @@
+THE BURIED WORLD
+Episode 23 - The Footprints That Were Too Old to Exist (White Sands)
+
+Full source list
+
+Last updated 7 December 2026
+
+
+SOURCES AND LIMITS
+
+This film is about one find: the fossilised human footprints at White Sands
+National Park, New Mexico, preserved in the sediments of an Ice Age lake
+(pluvial Lake Otero; today the Alkali Flat) and dated to roughly 23,000-21,000
+years ago - within the Last Glacial Maximum, thousands of years before the
+Clovis culture long held to be the first people in the Americas.
+
+The spine of the film is the peer-reviewed literature, cited in full below and
+with each DOI resolved against Crossref: Bennett et al. 2021 (Science) for the
+original seed dates, and Pigati et al. 2023 (Science) for the two independent
+cross-checks (conifer pollen and optically stimulated luminescence). Trackway
+readings come from the primary trackway papers (Bustos et al. 2018; Bennett et
+al. 2020) and are spoken as readings, not as facts. Uncontested context - the
+gypsum dunefield, Lake Otero, the "ghost tracks", the megafauna - is from the
+National Park Service and USGS. The companion file folge-23-method.txt
+(published as episode-23-method.txt) holds the complete fact-check table.
+
+Where the science is still argued, the film says so out loud: the hard-water
+(reservoir) objection to the Ruppia seed dates; the published view that the
+pollen and luminescence ages may be maximum-limiting; and the contested age of
+Monte Verde, which a 2026 Science study argues is much younger. The film does
+not claim these people were the very first Americans, and does not say who they
+were.
+
+
+THE PUBLICATIONS
+
+1. Bennett, M.R., Bustos, D., Pigati, J.S., Springer, K.B., et al. (2021).
+  Evidence of humans in North America during the Last Glacial Maximum.
+  Science 373(6562), 1528-1531. doi:10.1126/science.abg7586. Crossref
+  (checked 2026-12-07): journal article, Science, vol. 373 issue 6562,
+  pp. 1528-1531, published 2021-09-24.
+  -- Source of: seeds of the aquatic plant Ruppia cirrhosa, found above and
+  below the footprint layers, radiocarbon-dated to ~23,000-21,000 calibrated
+  years B.P.; tracks spanning ~2,000 years of repeated visits; human presence
+  inside the Last Glacial Maximum, ~8,000-10,000 years before Clovis.
+
+2. Pigati, J.S., Springer, K.B., Honke, J.S., Wahl, D., et al. (2023).
+  Independent age estimates resolve the controversy of ancient human
+  footprints at White Sands. Science 382(6666), 73-75.
+  doi:10.1126/science.adh5007. Crossref (checked 2026-12-07): journal article,
+  Science, vol. 382 issue 6666, pp. 73-75, published 2023-10-06.
+  -- Source of: the two independent cross-checks. Conifer (pine) pollen from
+  the same layers - a land plant with no reservoir problem, about 75,000 grains
+  per sample isolated by flow cytometry - dated to ~23,400-22,600 years; and
+  optically stimulated luminescence on footprint-layer quartz giving a minimum
+  age of ~21,500 years. Three methods, the same window.
+
+3. Bennett, M.R. et al. (2020). Walking in mud: Remarkable Pleistocene human
+  trackways from White Sands National Park. Quaternary Science Reviews 249,
+  106610. doi:10.1016/j.quascirev.2020.106610.
+  -- Source of: the long trackway read as a young person carrying and setting
+  down a small child and later returning alone. Spoken as a published reading;
+  the firm dates are of the footprint beds, not of each individual trackway.
+
+4. Bustos, D. et al. (2018). Footprints preserve terminal Pleistocene hunt?
+  Human-sloth interactions in North America. Science Advances 4(4), eaar7621.
+  doi:10.1126/sciadv.aar7621.
+  -- Source of: human tracks following and circling a giant ground sloth
+  (Nothrotheriops). The "stalking/hunt" reading is given as one interpretation;
+  the NPS calls it "possible but unlikely", and the film gives both sides.
+
+5. National Park Service, White Sands NP, and USGS Fact Sheet 2025-3046
+  ("Fossil footprints and Ice Age ecosystems of White Sands National Park"):
+  the largest gypsum dunefield on Earth, pluvial Lake Otero and the Alkali
+  Flat, the formation and rapid erosion of the trackways, the "ghost tracks"
+  that darken when the ground is damp, and the megafauna (mammoth, ground
+  sloth, dire wolf, camel).
+
+
+THE IMAGES
+
+No shot in this film is a real photograph. Every image of the desert, the Ice
+Age lake, the tracks, the laboratory and the reconstructions is an AI
+reconstruction, labelled on screen with the EU marking and "AI
+RECONSTRUCTION". Photographs of the real site and finds are not free to reuse
+(German section 72 copyright, the Reiss-Engelhorn ruling) and are not used. The
+maps, timelines and diagrams are drawn in code; they are our own simplified
+schematics.
+
+
+WHAT THE FILM DOES NOT CLAIM
+
+- That the matter is settled. The hard-water (reservoir) objection to the
+  Ruppia seed dates is laid out as a fair, serious challenge, and the film
+  says a few researchers still argue the pollen and luminescence ages may be
+  maximum-limiting.
+- That White Sands "overturns everything". The find is set against Clovis
+  First and the contested site of Monte Verde; a 2026 Science study argues
+  Monte Verde is much younger, so the film says "argued to be", not "dated to".
+- That these were the first Americans, or who they were. The film claims
+  firmly dated human presence far earlier than Clovis First allowed, nothing
+  more, and notes older coastal sites may now be drowned.
+- That each dramatic trackway (the carried child, the sloth) is itself dated
+  to 21-23k. The firm dates are of the footprint beds; the trackways are tied
+  to the dated human presence, not to a single measured age.
+- A single exact date. The age is spoken as a range (about 21,000 to 23,000
+  years), never as one number held out as certainty.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
+DIAGRAM        = drawn in code from the sources; schematic.
+
+[01]  0:00   RECONSTRUCTION  A single bare human footprint pressed deep into pale cracked lakebed mud - reconstruction
+[02]  0:13   RECONSTRUCTION  A band of Ice Age hunters crossing a cold plain with fluted stone spears - reconstruction painting
+[03]  0:25   RECONSTRUCTION  A bleak Ice Age lakeshore under a cold sky, ice on far mountains - reconstruction
+[04]  0:35   RECONSTRUCTION  Tiny pale plant seeds embedded in a slab of grey lakebed mud, macro - reconstruction
+[05]  0:45   RECONSTRUCTION  A researcher's gloved hands beside a fossil human footprint in the field - reconstruction
+[06]  0:57   RECONSTRUCTION  A field of faint human footprints across a pale desert flat at dawn - reconstruction
+[07]  1:21   RECONSTRUCTION  A vast brilliant-white gypsum basin ringed by desert mountains, high view - reconstruction
+[08]  1:23   RECONSTRUCTION  Rolling dunes of pure chalk-white gypsum sand in the low sun - reconstruction
+[09]  1:31   RECONSTRUCTION  The dead-flat cracked pale playa, the dried bed of a vanished lake - reconstruction
+[10]  1:40   RECONSTRUCTION  A wide shallow Ice Age lake in a desert basin, snow on far ranges - reconstruction
+[11]  1:48   RECONSTRUCTION  The soft wet muddy margin of a shallow Ice Age lake, pools and reeds - reconstruction
+[12]  1:57   RECONSTRUCTION  People and animals crossing soft wet lakeshore mud, feet sinking in - reconstruction painting
+[13]  2:04   RECONSTRUCTION  A cutaway of layered gypsum and grey mud over a buried footprint - reconstruction
+[14]  2:09   RECONSTRUCTION  A fossil footprint half uncovered on a windswept flat, crumbling away - reconstruction
+[15]  2:19   RECONSTRUCTION  Ghost tracks: faint dark footprints surfacing on a damp pale crust - reconstruction
+[16]  2:27   RECONSTRUCTION  A long straight trail of bare human footprints toward distant mountains - reconstruction
+[17]  2:32   RECONSTRUCTION  Small young footprints in pale mud beside a few larger ones, close - reconstruction
+[18]  2:40   RECONSTRUCTION  An Ice Age youth hurrying across the mud carrying a small child - reconstruction painting
+[19]  2:49   RECONSTRUCTION  Tiny child footprints set beside a line of adult prints - the child put down - reconstruction
+[20]  2:56   RECONSTRUCTION  Two parallel trails, out and back along almost the same line - reconstruction
+[21]  3:06   RECONSTRUCTION  A line of human footprints crossing the huge tracks of a great animal - reconstruction
+[22]  3:10   RECONSTRUCTION  Giant ground-sloth footprints with human prints set right inside them - reconstruction
+[23]  3:21   RECONSTRUCTION  A giant ground sloth reared up as Ice Age people circle it warily - reconstruction painting
+[24]  3:32   RECONSTRUCTION  A Columbian mammoth and a dire wolf at a misty Ice Age lake margin - reconstruction painting
+[25]  3:39   RECONSTRUCTION  A single crisp bare footprint caught mid-stride, toes pushing off - reconstruction
+[26]  3:45   RECONSTRUCTION  A single fluted Clovis stone spear point held up in a shaft of light - reconstruction
+[27]  3:51   RECONSTRUCTION  Clovis hunters on cold grassland stalking with long fluted spears - reconstruction painting
+[28]  3:57   RECONSTRUCTION  A row of finely flaked fluted stone points laid out on dark cloth - reconstruction
+[29]  4:05   DIAGRAM         Timeline: Clovis ~13,000 years against White Sands ~23,000-21,000 years
+[30]  4:14   DIAGRAM         Map: the Bering land bridge from Siberia and the ice-free corridor south between two ice sheets
+[31]  4:25   RECONSTRUCTION  Ice Age people walking south through a corridor between two walls of ice - reconstruction painting
+[32]  4:32   RECONSTRUCTION  Archaeologists trowelling and brushing a shallow excavation under a string grid - reconstruction
+[33]  4:40   RECONSTRUCTION  A waterlogged forest dig in southern Chile, dark peat and wet timber - reconstruction
+[34]  4:53   DIAGRAM         Map of the Americas: Clovis sites in the north against Monte Verde far south in Chile
+[35]  5:00   RECONSTRUCTION  A researcher studying a worn stone tool under a lamp with a doubtful look - reconstruction
+[36]  5:08   RECONSTRUCTION  A wide view of the Alkali Flat with a line of fossil footprints across it - reconstruction
+[37]  5:10   RECONSTRUCTION  Two scientists photographing and documenting a footprint trackway - reconstruction
+[38]  5:20   RECONSTRUCTION  A split sediment core: pale seeds in bands above and below a footprint layer - reconstruction
+[39]  5:29   DIAGRAM         Stratigraphy column: mud layers with seeds above and below the track layer, ~23,000 and ~21,000 years
+[40]  5:37   RECONSTRUCTION  A tall cutaway of lakebed sediment with many stacked footprint surfaces - reconstruction
+[41]  5:47   RECONSTRUCTION  A frozen Ice Age landscape at the height of the glaciation, vast ice - reconstruction
+[42]  5:56   RECONSTRUCTION  A few Ice Age people on a cold muddy lakeshore under a glacial sky - reconstruction painting
+[43]  6:06   RECONSTRUCTION  Two scientists in a lab leaning over a sample with concerned faces - reconstruction
+[44]  6:12   DIAGRAM         Diagram of radiocarbon: a living thing takes in carbon-14; after death it decays like a clock
+[45]  6:23   RECONSTRUCTION  A pine branch and cone against the open sky - a land plant breathing air - reconstruction
+[46]  6:30   RECONSTRUCTION  Slender aquatic ditch-grass growing underwater on a lake floor - reconstruction
+[47]  6:38   RECONSTRUCTION  A limestone face with a spring welling into a reedy pool - reconstruction
+[48]  6:46   DIAGRAM         Diagram of the reservoir effect: old rock gives old carbon to the lake, the water plant takes it in and dates too old
+[49]  6:57   RECONSTRUCTION  Two researchers at a lab bench, one doubtful - a disagreement - reconstruction
+[50]  7:06   RECONSTRUCTION  A single tiny pale seed on a gloved fingertip under a lab light - reconstruction
+[51]  7:19   RECONSTRUCTION  Scientists cutting and bagging samples from a wall of layered mud - reconstruction
+[52]  7:26   RECONSTRUCTION  Wind-bent pines on dry pale hills above a desert basin - reconstruction
+[53]  7:34   RECONSTRUCTION  A microscope view of conifer pollen grains with two little air sacs - reconstruction
+[54]  7:41   RECONSTRUCTION  A microscope field crowded with thousands of tiny pollen grains - reconstruction
+[55]  7:49   RECONSTRUCTION  A scientist at a flow cytometer sorting a thin stream of droplets - reconstruction
+[56]  7:58   DIAGRAM         Number card: about 75,000 pine pollen grains per sample, sorted one by one
+[57]  8:07   DIAGRAM         Comparison bars: aquatic-plant seeds and pine pollen hit the same time window
+[58]  8:14   RECONSTRUCTION  A dim luminescence lab lit only by the faint glow of an instrument - reconstruction
+[59]  8:19   RECONSTRUCTION  Macro of clear quartz sand grains glowing faint blue in near-total darkness - reconstruction
+[60]  8:25   DIAGRAM         Diagram: buried quartz builds up a steady radiation dose in the dark - the longer buried, the more
+[61]  8:33   RECONSTRUCTION  A researcher at night hammering a light-tight tube into sediment under red light - reconstruction
+[62]  8:43   RECONSTRUCTION  A luminescence reader glowing softly in a blacked-out laboratory - reconstruction
+[63]  8:51   RECONSTRUCTION  A technician watching a faint blue glow rise from a tiny sample disc - reconstruction
+[64]  8:57   RECONSTRUCTION  Three samples in a row: a vial of seeds, a slide of pollen, a dish of quartz sand - reconstruction
+[65]  8:59   DIAGRAM         Three-clocks schematic: seeds (radiocarbon), pollen (radiocarbon), quartz (luminescence)
+[66]  9:07   RECONSTRUCTION  Still life of the three dating samples together on a dark bench - reconstruction
+[67]  9:15   DIAGRAM         Diagram: three independent methods, each with its own source of error - all would have to be wrong the same way
+[68]  9:24   DIAGRAM         Result: three measurements land in the same window, about 23,000-21,000 years
+[69]  9:35   RECONSTRUCTION  A broad field of fossil human footprints glowing in golden-hour light - reconstruction
+[70]  9:42   RECONSTRUCTION  A few Ice Age people on a cold lakeshore gazing across still grey water - reconstruction painting
+[71]  9:50   DIAGRAM         Map of North America in the last Ice Age: huge ice sheets over the north
+[72]  9:56   RECONSTRUCTION  Two colossal walls of glacial ice pressed together with no gap - reconstruction
+[73]  10:04  DIAGRAM         Map: a possible early coastal route down the Pacific shore, an alternative to the corridor
+[74]  10:13  RECONSTRUCTION  Silhouettes of Ice Age people on a ridge against a vast pale sky, faces unseen - reconstruction painting
+[75]  10:18  RECONSTRUCTION  A drowned ancient coastline underwater, submerged land on a dim seabed - reconstruction
+[76]  10:26  RECONSTRUCTION  Two researchers in quiet disagreement over results at a bench - reconstruction
+[77]  10:38  RECONSTRUCTION  A single strong trackway of footprints striding toward the horizon - reconstruction
+[78]  10:46  DIAGRAM         Map: the peopling of the Americas with several early sites and routes - no single path
+[79]  10:55  RECONSTRUCTION  An empty pale desert flat at first light, a single faint trail leading away - reconstruction
+[80]  10:58  RECONSTRUCTION  A single Ice Age figure seen from behind, walking away across a muddy flat - reconstruction painting
+[81]  11:01  RECONSTRUCTION  A clear line of bare human footprints in pale mud - plain proof someone passed - reconstruction
+[82]  11:09  RECONSTRUCTION  An Ice Age child carrying a smaller child across a muddy lakeshore - reconstruction painting
+[83]  11:16  RECONSTRUCTION  A single bare human footprint pressed deep into pale cracked mud (reprise of shot 1) - reconstruction
+
+
+WHAT THE IMAGES ARE
+
+None of the 83 shots is a real photograph. The 68 generated shots - the
+desert, the Ice Age lake, the tracks, the people, the animals and the
+laboratory - are AI reconstructions that show White Sands and scenes of the
+kind, not a published photograph and not a protected park or museum image.
+They are marked on screen with the EU marking in the first fifteen seconds and
+with an "AI RECONSTRUCTION" label on every such shot.
+
+The 15 diagrams are drawn in code from the sources above. The timelines,
+sections, charts and maps are our own simplified schematics; the maps carry no
+real coastline detail and say so.
+
+Corrections are welcome and will be made out loud.
