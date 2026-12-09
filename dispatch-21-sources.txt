@@ -1,0 +1,212 @@
+THE BURIED WORLD
+Dispatch 21 - The Stone of Destiny Was Never Returned in One Piece
+
+Full source list
+
+Last updated 9 December 2026
+
+
+SOURCES AND LIMITS
+
+Two texts carry this film: Sally Foster's study of the fragments of the
+Stone of Scone/Destiny, published open access (CC BY 4.0) in The
+Antiquaries Journal in 2025 and read in full; and a news release of the
+University of Stirling of 30 November 2026 about a further possible
+fragment. The news release is not a peer-reviewed paper; it calls the piece
+a "potential" fragment, and its geological analysis is not finished. The
+older works the study quotes were not read in the original; the film uses
+them as the study reports them. The companion file dispatch-21-method.txt
+holds the complete fact-check table.
+
+
+THE PUBLICATIONS
+
+1. Foster, S. (2025). Life in pieces: lessons in the value of fragments
+  from the secret lives of the Stone of Scone/Destiny. The Antiquaries
+  Journal 105, pp. 325-358 (online 7 November 2025). Open access,
+  CC BY 4.0. doi:10.1017/S0003581525100231
+  -- Source of: the Stone's weight, origin and early history; the damage of
+  1838 as reported by Craik (1845) and Taylor (1852); the geologists'
+  samples of 1865 and 1892 and the British Geological Survey register; the
+  suffragette bomb of 1914; the removal at Christmas 1950, the break, the
+  hiding places and the repair at Easter 1951; Bertie Gray, the numbered
+  chips, the Calgary Herald report and the count of thirty-four; the
+  brooch, locket, kilt pin, matchbox, the Queensland Museum fragment, the
+  politicians' pieces, the 2018 auction and the acquisition price; the
+  fragment in the Diamond Jubilee State Coach; the mark XXXV and the
+  suggestion that it stands for thirty-four plus one; the absence of a
+  policy to recover fragments; the words of Jamie Hamilton.
+
+2. University of Stirling (30 November 2026). Potential Stone of Destiny
+  fragment could shed new light on its history. News release.
+  https://www.stir.ac.uk/news/2026/november-2026-news/potential-stone-of-destiny-fragment-could-shed-new-light-on-its-history/
+  -- Source of: the fragment in a museum collection in Fife, its box and
+  label (quoted in the film in the label's own words), the reading of
+  "J.A." as John Anderson, the geologist's opinion, "second oldest known
+  detached fragment", and the statement that the records of 1914 do not
+  support the claim that the bomb cracked the Stone.
+
+
+THE PICTURES
+
+Real images, credited here and marked as photographs in the list below.
+All are from Wikimedia Commons:
+  - Shots 1, 9, 88: the Coronation Chair with the Stone, photograph of 1875,
+    Cornell University Library. No known copyright restrictions.
+    https://commons.wikimedia.org/wiki/File:Coronation_Chair_with_Stone_of_Scone,_Westminster_Abbey_(3611549960).jpg
+  - Shots 4, 40: the Coronation Chair, photograph of 1913 (Edmund F. Arras),
+    via the Digital Public Library of America. Public domain.
+    https://commons.wikimedia.org/wiki/File:Coronation_Chair_-_DPLA_-_95ea2a51a3d9ecaecce7298e3b6fc5f1.jpg
+  - Shots 18, 48: the Coronation Chair, photograph of about 1900-1925,
+    Rijksmuseum RP-F-2007-251-2. CC0.
+  - Shot 14: Herbert Railton, The Coronation Chair and Screen, 1894.
+    Public domain.
+  - Shots 15, 43: after Sir George Hayter, The Coronation of Queen
+    Victoria, 28 June 1838. Public domain.
+  - Shot 59: Arbroath Abbey, old postcard, collection of Steve Shook.
+    CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/).
+    https://commons.wikimedia.org/wiki/File:Arbroath_Abbey_-_Arbroath,_Scotland_(53242913558).jpg
+  - Shots 76, 77: the Diamond Jubilee State Coach, photographs by APK.
+    CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+    https://commons.wikimedia.org/wiki/File:Diamond_Jubilee_State_Coach.jpg
+    https://commons.wikimedia.org/wiki/File:Diamond_Jubilee_State_Coach_-_corner_view.jpg
+  - Shot 78: entrance to the Stone of Destiny display, Perth Museum,
+    photograph by Sahaib. CC BY 4.0.
+    https://commons.wikimedia.org/wiki/File:The_Stone_of_Destiny,_Perth_Museum.jpg
+  All were cropped to the film's format; some are shown as details.
+  No figure from the study is shown: its photographs are credited to third
+  parties. The photographs of the newly reported fragment are not shown.
+
+
+WHAT THE FILM DOES NOT CLAIM
+
+- That the piece reported in November 2026 is from the Stone. The
+  university calls it a potential fragment; analysis continues.
+- That the mark XXXV means thirty-four plus one. That is Foster's
+  suggestion, and she says she cannot prove it.
+- That the suffragette bomb of 1914 did no damage. The film says only that
+  the records of 1914 do not support the claim that it cracked the Stone.
+- That the generated images show the real objects. The box, label,
+  brooch, locket, matchbox, chips and all scenes of 1838, 1950 and 1951
+  are reconstructions of the kind described, and labelled on screen.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+PHOTOGRAPH     = real photograph, engraving or painting, credited above, no AI label.
+RECONSTRUCTION = generated image, labelled on screen, no real object depicted.
+DIAGRAM        = drawn in code from the sources' text; schematic.
+
+[01]  0:00   PHOTOGRAPH      The Coronation Chair with the Stone, photograph of 1875
+[02]  0:07   RECONSTRUCTION  The Stone broken on the abbey floor - reconstruction painting
+[03]  0:09   DIAGRAM         Timeline: taken 25 December 1950, returned 11 April 1951
+[04]  0:14   PHOTOGRAPH      The Stone in the chair, detail (photograph, 1913)
+[05]  0:17   RECONSTRUCTION  Small chips of sandstone in a row - reconstruction
+[06]  0:23   RECONSTRUCTION  A tiny chip, a wooden box and a label - reconstruction
+[07]  0:33   DIAGRAM         Card: the label dates the piece to May 1838
+[08]  0:36   RECONSTRUCTION  A locket, a matchbox and a brooch - reconstruction
+[09]  0:43   PHOTOGRAPH      The Stone under the seat, detail (photograph, 1875)
+[10]  0:50   DIAGRAM         Diagram: the Stone, size and weight
+[11]  0:54   DIAGRAM         Map: Scone, Perth and the River Tay
+[12]  0:58   RECONSTRUCTION  A royal inauguration at Scone - reconstruction painting
+[13]  1:04   DIAGRAM         Map: from Scone to Westminster, 1296
+[14]  1:08   PHOTOGRAPH      Herbert Railton, The Coronation Chair and Screen, 1894
+[15]  1:13   PHOTOGRAPH      Hayter, The Coronation of Queen Victoria (public domain)
+[16]  1:19   RECONSTRUCTION  A ship carrying a stone - reconstruction painting of the legend
+[17]  1:25   RECONSTRUCTION  Jacob's dream - reconstruction painting of the legend
+[18]  1:31   PHOTOGRAPH      The Coronation Chair, photograph of about 1900-1925
+[19]  1:36   DIAGRAM         Title card: Foster 2025, The Antiquaries Journal
+[20]  1:44   DIAGRAM         Diagram: the Stone and its pieces
+[21]  1:48   RECONSTRUCTION  A geologist examines a chip - reconstruction
+[22]  1:51   RECONSTRUCTION  The box, the chip and the label - reconstruction
+[23]  1:55   DIAGRAM         Quote: the label on the fitting up in May 1838
+[24]  2:01   RECONSTRUCTION  Workmen preparing the abbey, 1838 - reconstruction painting
+[25]  2:07   RECONSTRUCTION  A hand picks up a chip - reconstruction painting
+[26]  2:13   DIAGRAM         Quote: 'honestly come by'
+[27]  2:16   DIAGRAM         Quote: 'He calls it Jacob's pillow from the Holy Land'
+[28]  2:21   RECONSTRUCTION  A sandstone quarry face - reconstruction
+[29]  2:25   DIAGRAM         Card and map: J.A., John Anderson of Newburgh
+[30]  2:33   RECONSTRUCTION  Nineteenth-century handwriting - reconstruction
+[31]  2:36   DIAGRAM         Quote: James Craik, 1845
+[32]  2:46   RECONSTRUCTION  A mineral cabinet drawer - reconstruction
+[33]  2:50   DIAGRAM         Quote: James Taylor, 1852
+[34]  3:00   DIAGRAM         Card: potential fragment, analysis under way
+[35]  3:04   RECONSTRUCTION  A polarising microscope - reconstruction
+[36]  3:12   DIAGRAM         Card: oldest and second oldest fragment
+[37]  3:19   RECONSTRUCTION  A geologist sweeping grains from under the Stone - reconstruction painting
+[38]  3:28   DIAGRAM         Timeline: 1838, 1865, 1892
+[39]  3:35   RECONSTRUCTION  A slide of sand grains - reconstruction
+[40]  3:44   PHOTOGRAPH      The Coronation Chair, photograph of 1913
+[41]  3:48   RECONSTRUCTION  Chips in the dust - reconstruction
+[42]  3:55   DIAGRAM         Card: the 1914 bomb and the records
+[43]  4:04   PHOTOGRAPH      Hayter, The Coronation of Queen Victoria, detail
+[44]  4:08   RECONSTRUCTION  The abbey before dawn, December 1950 - reconstruction painting
+[45]  4:11   DIAGRAM         Card: the four students
+[46]  4:17   RECONSTRUCTION  The Stone in two pieces - reconstruction painting
+[47]  4:23   RECONSTRUCTION  The nave and the watchman's lamp - reconstruction painting
+[48]  4:29   PHOTOGRAPH      The Coronation Chair, detail (photograph, c. 1900-1925)
+[49]  4:30   DIAGRAM         Map: the border closed
+[50]  4:39   RECONSTRUCTION  A workshop, sacks under a bench - reconstruction painting
+[51]  4:46   RECONSTRUCTION  A carton in a garage - reconstruction painting
+[52]  4:53   RECONSTRUCTION  A house at dusk - reconstruction painting
+[53]  5:00   RECONSTRUCTION  A stonemason at work on the Stone - reconstruction painting
+[54]  5:07   DIAGRAM         Diagram: the break and three dowels (schematic)
+[55]  5:12   RECONSTRUCTION  Chips and powdered stone - reconstruction
+[56]  5:17   RECONSTRUCTION  A cement joint - reconstruction
+[57]  5:23   RECONSTRUCTION  A monumental sculptor's yard - reconstruction painting
+[58]  5:28   RECONSTRUCTION  A message slipped into a metal tube - reconstruction
+[59]  5:34   PHOTOGRAPH      Arbroath Abbey, old postcard (CC BY 2.0)
+[60]  5:43   RECONSTRUCTION  Chips in a palm - reconstruction
+[61]  5:45   RECONSTRUCTION  Chips with tags - reconstruction
+[62]  5:56   DIAGRAM         Quote: 'to prevent a flood of fakes'
+[63]  5:58   DIAGRAM         Card: Calgary Herald, 25 April 1951, chip No. 25
+[64]  6:02   DIAGRAM         Diagram: thirty-four fragments
+[65]  6:08   RECONSTRUCTION  A silver brooch - reconstruction
+[66]  6:15   RECONSTRUCTION  A locket - reconstruction
+[67]  6:18   RECONSTRUCTION  A kilt pin - reconstruction
+[68]  6:23   DIAGRAM         Diagram: 2 cm by 1 cm
+[69]  6:26   RECONSTRUCTION  A pendant at a collar - reconstruction painting
+[70]  6:31   DIAGRAM         Quote: Winnie Ewing, 1967
+[71]  6:35   RECONSTRUCTION  A matchbox - reconstruction
+[72]  6:40   RECONSTRUCTION  A Scottish cemetery - reconstruction
+[73]  6:43   RECONSTRUCTION  A small silver model chair - reconstruction
+[74]  6:49   RECONSTRUCTION  A framed fragment in an auction room - reconstruction
+[75]  6:53   DIAGRAM         Card: 6,500 pounds, Historic Environment Scotland
+[76]  6:59   PHOTOGRAPH      The Diamond Jubilee State Coach (photograph, CC BY 4.0)
+[77]  7:03   PHOTOGRAPH      The Diamond Jubilee State Coach, corner view (CC BY 4.0)
+[78]  7:12   PHOTOGRAPH      Entrance to the Stone of Destiny display, Perth Museum (CC BY 4.0)
+[79]  7:20   RECONSTRUCTION  The Stone on display, the repair - reconstruction
+[80]  7:26   DIAGRAM         Diagram: where the mark sits (schematic)
+[81]  7:31   DIAGRAM         Diagram: XXXV
+[82]  7:35   DIAGRAM         Diagram: 34 + 1 = XXXV
+[83]  7:42   RECONSTRUCTION  A mason scratching a mark - reconstruction painting
+[84]  7:47   DIAGRAM         Quote: 'While I cannot prove it'
+[85]  7:50   RECONSTRUCTION  A keepsake box on a shelf - reconstruction
+[86]  7:56   RECONSTRUCTION  Hands holding a locket - reconstruction
+[87]  7:59   DIAGRAM         Diagram: the Stone and its pieces, joined
+[88]  8:03   PHOTOGRAPH      The Stone in the chair, detail (photograph, 1875)
+[89]  8:06   DIAGRAM         Quote: Jamie Hamilton
+[90]  8:12   RECONSTRUCTION  A single chip - reconstruction
+[91]  8:14   DIAGRAM         Diagram: 152 kg, Perth Museum
+[92]  8:18   RECONSTRUCTION  The wooden box and its label - reconstruction
+
+--------------------------------------------------------------------------
+HOW THIS FILM WAS MADE
+--------------------------------------------------------------------------
+
+The narration is synthetic speech. Apart from the credited photographs,
+paintings and figures, every still is generated; none of the generated
+images reproduces a real find, a real site photograph, a figure from the
+paper or a real person. The generated letters, coin, brick and scenes show
+the TYPE of thing described. The diagrams are drawn in code; Alfoldy's
+proposed text and the new reading are typeset by us, not copied from the
+study's drawings.
+
+The opening seconds are built to work without sound, and on-screen text is
+set large for viewers watching on a television.
+
+The film carries the EU marking for AI-generated content.
+
+Corrections and questions: the comment thread under the video.

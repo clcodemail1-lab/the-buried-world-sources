@@ -1,0 +1,118 @@
+THE BURIED WORLD
+Dispatch 21 - The Stone of Destiny, in pieces
+How this film was made, and what the fact check changed
+
+
+WHY THIS STORY
+
+The Stone of Destiny (Stone of Scone) is usually described as one block of
+sandstone with one story. In 2025 Sally Foster (University of Stirling)
+published a study that follows its fragments instead: chips made when the
+Stone was repaired in 1951, numbered and given away, and older geological
+samples. On 30 November 2026 her university reported one more: a tiny piece
+in a museum collection in Fife whose nineteenth-century label says it was
+knocked off in 1838. That report is a news release, not a paper; it calls
+the piece a "potential" fragment, and geological analysis is still under
+way. The film says so.
+
+
+WHAT WAS READ
+
+Foster, S. (2025): Life in pieces: lessons in the value of fragments from
+the secret lives of the Stone of Scone/Destiny. The Antiquaries Journal
+105, 325-358, doi:10.1017/S0003581525100231, CC BY 4.0. Read in full on
+9 December 2026 (HTML edition; the PDF text layer drops all digits, so
+every number was taken from the HTML). Crossref: published-online and
+created 7 November 2025; the issue date is October 2025.
+University of Stirling news release of 30 November 2026, read in full on
+9 December 2026. Press reports of the same day were not used as sources.
+The supplementary table of the paper and the works it cites (Craik 1845,
+Taylor 1852, MacCormick 1955, Rodwell 2013 and others) were not read in the
+original; the film uses them as Foster reports them.
+
+
+WHAT THE FACT CHECK CHANGED
+
+1. "ON TELEVISION" WAS WRONG. The draft said Winnie Ewing wore her piece on
+   television in 1967. The paper says she was photographed wearing it with a
+   television host. Corrected before recording.
+2. NO COUNTER-VOICE ON XXXV. Our planning note listed a different reading of
+   the marks on the underside. We could not verify that source ourselves, so
+   the film does not cite it; it presents thirty-four plus one as Foster's
+   suggestion, which she says she cannot prove.
+3. THE BOMB IS "NOT SUPPORTED", NOT "DISPROVED". The film keeps to what the
+   release says about the records of 1914.
+4. NO SIZE OR WEIGHT FOR THE NEW PIECE. The release gives none ("tiny"); a
+   draft closing line with "a few grams" was removed.
+5. "STILL ANALYSING IT" WAS TOO LOOSE. The release says the geologist is
+   undertaking further analysis; the film now says exactly that. And the
+   journalist of 1951 was the London correspondent of the Calgary Herald, who
+   wrote that he owned chip 25 - not "a Canadian" who "went home with" it.
+   Both lines were re-recorded before the edit.
+6. THE PUBLICATION DATE. Our planning note said October 2025. That is the
+   issue date; the article went online on 7 November 2025. The film says
+   only "in 2025".
+
+
+FACT-CHECK TABLE (all rows checked 9 December 2026)
+
+Claim | Source | Result
+Christmas morning 1950; four Glasgow students (Hamilton, Matheson, Stuart, Vernon) took the Stone from the Coronation Chair | Foster 2025, doi:10.1017/S0003581525100231, Introduction | ok
+They did not mean to break it | Foster 2025, doi:10.1017/S0003581525100231 ('breaking it was accidental') | ok
+Hidden for over three months, repaired, handed back | Foster 2025, doi:10.1017/S0003581525100231 | ok - film says 'three months later'
+New piece reported end of November 2026, small wooden box, museum collection in Fife, label dates it to 1838 | Univ. of Stirling news release, 30 Nov 2026, https://www.stir.ac.uk/news/2026/november-2026-news/potential-stone-of-destiny-fragment-could-shed-new-light-on-its-history/ | ok
+Block of sandstone with iron rings on each side; 152 kg | Foster 2025, doi:10.1017/S0003581525100231, fig 2 caption and Introduction | ok
+Quarried near Scone, across the Tay from what is now Perth | Foster 2025, doi:10.1017/S0003581525100231 | ok
+1249 first known use in a royal inauguration, Alexander III | Foster 2025, doi:10.1017/S0003581525100231, footnote 2 | ok
+1296 taken by Edward I as a war trophy; given to Westminster Abbey; chair built c 1300 | Foster 2025, doi:10.1017/S0003581525100231 | ok
+Since the 14th century nearly all English, later British, monarchs crowned over it | Foster 2025, doi:10.1017/S0003581525100231 | ok
+Scottish legend: Egypt via Ireland; English legend: Jacob's Pillow | Foster 2025, doi:10.1017/S0003581525100231, footnote 2 | ok; 'from the Book of Genesis' is our gloss (Genesis 28)
+Treated as one object with one story | Foster 2025, doi:10.1017/S0003581525100231 ('complete and monolithic object ... with a linear story') | ok
+Foster's study published 2025, University of Stirling | Foster 2025, doi:10.1017/S0003581525100231; Crossref: published-online 2025-11-07, created 2025-11-07, issue date 2025-10, vol. 105, pp. 325-358, CC BY 4.0 | ok - fields queried one by one, 9 Dec 2026
+The piece came to Foster through a geologist (Peder Aspen); box and handwritten label | Univ. of Stirling news release, 30 Nov 2026, https://www.stir.ac.uk/news/2026/november-2026-news/potential-stone-of-destiny-fragment-could-shed-new-light-on-its-history/ | ok
+Label text: 'During the fitting up for the Coronation of Queen Victoria in May 1838 some of the workmen had struck the Stone with a hammer either intentionally or not - this small portion was picked up by one with consent of the guide.' / 'honestly come by' / 'He calls it Jacob's pillow from the Holy Land. I say it is from the Old Red Sandstone around Scone. J.A.' | Univ. of Stirling news release, 30 Nov 2026, https://www.stir.ac.uk/news/2026/november-2026-news/potential-stone-of-destiny-fragment-could-shed-new-light-on-its-history/ (label quoted in full there) | ok - film quotes in the label's own words; 'by one of them' is our reading of 'by one'
+J.A. read as John Anderson (1796-1864), minister from Newburgh, geologist; handwriting 'appears to be Anderson's' | Univ. of Stirling news release, 30 Nov 2026, https://www.stir.ac.uk/news/2026/november-2026-news/potential-stone-of-destiny-fragment-could-shed-new-light-on-its-history/ | ok
+1845, minister of Scone (James Craik): small fragments broken off in preparing the chair; a geological friend obtained part of them | Foster 2025, doi:10.1017/S0003581525100231 (quoting Craik); Univ. of Stirling news release, 30 Nov 2026, https://www.stir.ac.uk/news/2026/november-2026-news/potential-stone-of-destiny-fragment-could-shed-new-light-on-its-history/ | ok
+1852 (James Taylor): 'wickedly fractured during the fitting-up at Westminster in 1838' | Foster 2025, doi:10.1017/S0003581525100231; Univ. of Stirling news release, 30 Nov 2026, https://www.stir.ac.uk/news/2026/november-2026-news/potential-stone-of-destiny-fragment-could-shed-new-light-on-its-history/ | ok
+'Potential' fragment; Aspen 'considered that the fragment could indeed have come from the Stone'; further analysis under way | Univ. of Stirling news release, 30 Nov 2026, https://www.stir.ac.uk/news/2026/november-2026-news/potential-stone-of-destiny-fragment-could-shed-new-light-on-its-history/ | ok
+'Second oldest known detached fragment'; the oldest to be published in forthcoming research | Univ. of Stirling news release, 30 Nov 2026, https://www.stir.ac.uk/news/2026/november-2026-news/potential-stone-of-destiny-fragment-could-shed-new-light-on-its-history/ | ok - film adds 'if it holds'
+1865 Andrew Ramsay swept loose grains from the underside ('it appears'); 1892 Jethro Teall up to five small fragments during cleaning | Foster 2025, doi:10.1017/S0003581525100231 | ok
+British Geological Survey collection; register: 'crumbs from the Stone of Scone' | Foster 2025, doi:10.1017/S0003581525100231 | ok
+1914 suffragettes targeted the Coronation Chair; 'little chips lying among the dust'; fate unknown | Foster 2025, doi:10.1017/S0003581525100231; bomb: Univ. of Stirling news release, 30 Nov 2026, https://www.stir.ac.uk/news/2026/november-2026-news/potential-stone-of-destiny-fragment-could-shed-new-light-on-its-history/ | ok
+Records of 1914 do not support the claim that the bomb cracked the Stone; damage in 1838 | Univ. of Stirling news release, 30 Nov 2026, https://www.stir.ac.uk/news/2026/november-2026-news/potential-stone-of-destiny-fragment-could-shed-new-light-on-its-history/ (Foster, citing W. Rodwell) | ok - 'not supported', not 'disproved'
+Stone fell to the floor; fully fractured along its historic crack when tugged by a ring | Foster 2025, doi:10.1017/S0003581525100231 | ok
+Hamilton's first thought: to shout for the watchman to have it repaired | Foster 2025, doi:10.1017/S0003581525100231 (quoting Hamilton shortly after) | ok
+Two pieces moved separately; border closed for the first time in four hundred years | Foster 2025, doi:10.1017/S0003581525100231 | ok
+Larger piece three months under sacks and a work bench in Stirling (Tam Smith); smaller piece, about a fifth, in a sauce carton in a Bonnybridge garage | Foster 2025, doi:10.1017/S0003581525100231 | ok - the paper names the brand; the film does not
+Easter weekend 1951, house in Bearsden; Ned Manley; dowels and cement; X-radiographs: three dowels, one c 15 cm | Foster 2025, doi:10.1017/S0003581525100231 | ok
+'A little pile of small chips and powdered stone on the table'; powder mixed into the cement | Foster 2025, doi:10.1017/S0003581525100231 (quoting MacCormick 1955) | ok
+Bertie Gray: monumental sculptor, Glasgow councillor, Manley's employer; message in a metal tube; chips collected | Foster 2025, doi:10.1017/S0003581525100231 | ok
+11 April 1951 left on the high altar of the ruined Arbroath Abbey; returned to London | Foster 2025, doi:10.1017/S0003581525100231 | ok
+Gray numbered the chips; Calgary Herald, 25 April 1951: 'precious relics, carefully numbered and recorded to prevent a flood of fakes'; the journalist owned chip 25 | Foster 2025, doi:10.1017/S0003581525100231 | ok
+1956 newspaper: thirty-four tiny fragments | Foster 2025, doi:10.1017/S0003581525100231 | ok
+Hamilton's piece in a silver brooch, 21st-birthday present (8 July 1951) to his future wife; Kay Matheson's in a locket | Foster 2025, doi:10.1017/S0003581525100231 | ok
+One in a kilt pin (Alan Stuart's brother); one to Australia (1955), Queensland Museum, 2 cm by 1 cm | Foster 2025, doi:10.1017/S0003581525100231 | ok
+Winnie Ewing photographed wearing hers in 1967; 'would like to be arrested for being in possession of stolen property' | Foster 2025, doi:10.1017/S0003581525100231 | ok - first draft said 'on television'; the paper says photographed with a television host; corrected before recording
+Tam Smith chipped off his own piece, kept it in a matchbox, 'apparently buried with it' | Foster 2025, doi:10.1017/S0003581525100231 | ok - film says 'apparently'
+Nigel Tranter kept his for 40 years under the seat of a small silver Coronation Chair | Foster 2025, doi:10.1017/S0003581525100231 | ok
+2018 auction by Gray's daughter withdrawn; allocated to Historic Environment Scotland, acquisition price GBP 6,500 | Foster 2025, doi:10.1017/S0003581525100231 | ok
+A British Geological Survey sample set into the Diamond Jubilee State Coach; King rode to the coronation on 6 May 2023 | Foster 2025, doi:10.1017/S0003581525100231 | ok
+Stone returned to Scotland 1996; Perth Museum since 2024; repair visible | Foster 2025, doi:10.1017/S0003581525100231 | ok
+2023: 'XXXV' lightly incised on the underside close to the 1951 repair | Foster 2025, doi:10.1017/S0003581525100231 (HES 2023) | ok
+34 + 1 = 35; Gray a mason with access and a sense of humour; 'While I cannot prove it' | Foster 2025, doi:10.1017/S0003581525100231 | ok - presented as her suggestion
+No policy to actively recover fragments if treated respectfully | Foster 2025, doi:10.1017/S0003581525100231 | ok
+Fragments 'not just an expression of loss' | Foster 2025, doi:10.1017/S0003581525100231 | ok; 'part of what the Stone is' is our summary
+Jamie Hamilton: 'If it didn't break, would it be a different story? Would we have the fragments?' | Foster 2025, doi:10.1017/S0003581525100231 | ok
+
+
+IMAGES
+
+Real images carry no AI label: photographs and engravings from Wikimedia
+Commons (public domain, CC0, CC BY), credited in the source list. No figure
+from the paper is used: its photographs are credited to third parties. The
+photographs of the new fragment belong to others and are not shown; the box
+and label in the film are a generated reconstruction and labelled as such.
+Every other photograph-like or painted shot is generated and labelled on
+screen. Maps and diagrams are drawn in code.
+
+Corrections are welcome and will be made out loud.
