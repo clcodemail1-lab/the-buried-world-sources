@@ -1,0 +1,287 @@
+HOW THIS FILM WAS MADE - The Buried World, Episode 25
+"The Batavia Shipwreck" - Beacon Island, Houtman Abrolhos, Western Australia
+
+This film is about one find: the burials excavated between 2014 and 2018 in
+the middle of Beacon Island, the "Batavia's Graveyard" of 1629, and what they
+do and do not say about the mutiny that the island is known for.
+
+Every picture of the islands, the excavation, the objects and the bones is an
+AI reconstruction, labelled on screen (EU marking, "AI RECONSTRUCTION"). No
+third-party photographs are used, and no photograph of real human remains is
+shown. Historical scenes are painted illustrations, kept at a distance; the
+film shows no killing. Maps, grave plans and diagrams are drawn in code and
+are our own simplified schematics. The narration is checked claim by claim
+below.
+
+SOURCE HIERARCHY. The spine is one peer-reviewed paper, read in full:
+Paterson, Green, van Duivenvoorde, Franklin, Flavel, Smits, Shragge, Manders,
+Souter, Shefi, Anderson, Hoskin, Issa and Nash 2023, "The Unlucky Voyage:
+Batavia's (1629) Landscape of Survival on the Houtman Abrolhos Islands in
+Western Australia", Historical Archaeology 57(1), 32-49,
+doi:10.1007/s41636-023-00396-1 (CC BY 4.0; read from the University of
+Amsterdam repository copy, because the publisher's page refuses automated
+access and we do not work around that). Crossref, fields read one by one:
+published-online 2023-05-04, published-print 2023-03, created 2023-05-04.
+
+The primary source is Pelsaert's journal of 1629. We read the passages used
+here in the English translation by Marit van Huystee, The Batavia Journal of
+Francois Pelsaert, Western Australian Maritime Museum, Report No. 136 (1994),
+by keyword search, not cover to cover. It is a working typescript; the one
+phrase quoted in the film is quoted from it.
+
+WHAT WE COULD NOT VERIFY.
+- The published correction to the main paper (doi:10.1007/s41636-023-00404-4,
+  Historical Archaeology 57(1), 433-434) could not be opened. If it changes a
+  figure used here, the film is wrong on that figure.
+- Franklin et al. 2024, "Bioarchaeological analysis of human skeletal remains
+  associated with the wrecking of the retourschip 'Batavia', 1629: burials BIB
+  11-14" (Australian Archaeology 90(3), doi:10.1080/03122417.2024.2403796) and
+  Franklin et al. 2023 on the "missing body"
+  (doi:10.1080/03122417.2023.2209359) refuse automated access. The film
+  relies on neither; what it says about these burials comes from the 2023
+  overview paper. The detailed studies may refine or correct it.
+- Published isotope or DNA results on the origin of the dead: none found. The
+  2023 paper lists them as future work. An earlier DNA study (Yahya, Gaudieri
+  and Franklin 2010) was seen as an abstract only and is not used.
+- The radiocarbon date on the sea lion buried beside BIB-14 (Wk-44762,
+  791 +/- 20 BP) is given in the paper with a calibrated range of 500-370 cal
+  BP and the remark that this corresponds to the Batavia event. By our own
+  arithmetic that range is AD 1450-1580 and does not include 1629. We do not
+  know how the authors reconcile this (a marine reservoir correction would be
+  expected for a sea lion), so the film does not mention the date at all.
+- The distance sailed in the ship's boat: sources give 900 miles (the paper)
+  up to about 3,000 km (museum texts). The film gives no figure.
+- The departure date from the Netherlands (29 October 1628) rests on secondary
+  sources; the film gives no date for it.
+- Pronunciations of the Dutch names are our own approximations.
+
+WHAT THE FILM DOES NOT CLAIM. It does not say the people in the centre of the
+island died peacefully, and it does not say they were murdered. It does not
+say Pelsaert's journal is false. It does not say the stone structure on West
+Wallabi Island was certainly built by Hayes's men, or that the gallows site
+on Long Island is proven. It does not describe sexual violence, which the
+sources record, and it does not show or detail individual killings.
+
+Checked on 2026-12-09.
+
+====================================================================
+FACT TABLE - Blocks | Claim | Source | Result
+====================================================================
+
+[b01,b30,b90]
+  Claim : At least 125 people murdered; other counts start at about 110
+  Source: Paterson et al. 2023, p.36: "At least 125 people were murdered"
+          (citing Pelsaert 2002:85; Drake-Brockman 2006:130); the same
+          paper's introduction says "over 100 souls". Franklin 2012
+          (doi:10.1002/oa.1235, abstract): "more than 100". Lower figures
+          (about 110-115) appear in magazine and encyclopaedia texts.
+  Result: OK as "at least 125 ... by the paper's count"; spread is spoken
+          (b30).
+
+[b02,b16,b50]
+  Claim : Beacon Island = "Batavia's Graveyard"; coral shingle; 350 m long,
+          3.5 m above sea level; waterless
+  Source: Paterson et al. 2023, pp.35, 37 ("small, waterless, coral-shingle
+          island"; "0.028 km2 in area, 350 m long, and only 3.5 m above sea
+          level")
+  Result: OK.
+
+[b03,b65-b72]
+  Claim : Eleven individuals from the centre of the island, 2015-2018, no
+          obvious trauma; twelve new individuals in all, 2014-2018
+  Source: Paterson et al. 2023, pp.40-42 and Table 1: BIB-11 (2015), BIB-12
+          and BIB-13 (2015), BIB-14 (2016), BIB-15 to BIB-21 (2017-2018) =
+          11; plus the postcranial skeleton of BIB-4 (2014) = "In total, 12
+          new Batavia victims were discovered." "Relative to the latest
+          discoveries ... there is no obvious evidence of trauma, violent
+          or otherwise, in any of these individuals."
+  Result: OK. The count of eleven is ours, from Table 1 and the text; the
+          paper states only the total of twelve. "Five seasons" = "a series
+          of five field seasons" (p.38).
+
+[b04,b65,b77-b79]
+  Claim : BIB-11, about 15 years old, single grave at 1.4 m; amber bead
+          bracelet; two lead musket balls at chest height, not lodged in the
+          body; lead sucked against thirst; authors call it tenuous; ten
+          days without water
+  Source: Paterson et al. 2023, p.40: "two lead musket balls and an amber
+          bead bracelet"; "not lodged in the body, but possibly had been
+          carried in BIB-11's shirt pockets (being found at chest height)";
+          "While tenuous, we infer ..."; "the 10-day period immediately
+          following the wreck when no water was available"; survivors
+          "known to have chewed on lead". Table 1: "~15 yr", sex N/A.
+  Result: OK. The film says "about fifteen" and uses no pronoun for sex.
+
+[b07,b08,b12,b13]
+  Claim : VOC ship, maiden voyage; bound for Batavia (Jakarta); wrecked in
+          the early hours of 4 June 1629 on Morning Reef, Wallabi Group,
+          Houtman Abrolhos; mainland 30 nautical miles east
+  Source: Paterson et al. 2023, pp.33, 35; journal (van Huystee 1994, fol.
+          232r)
+  Result: OK.
+
+[b09,b45]
+  Claim : 341 left the Netherlands; other tallies down to 316; 122 reached
+          the East Indies
+  Source: Paterson et al. 2023, p.33: "of the 341 men, women, and children
+          who left the Netherlands ... only 122 would ultimately arrive in
+          the East Indies" (citing Pelsaert 2002:220-221). Western
+          Australian Museum web texts give 322 and 316 aboard and 116
+          survivors.
+  Result: OK, spoken as the excavators' count with the lower figure named.
+
+[b10,b11]
+  Claim : Skipper Adriaan Jacobsz under senior merchant Francisco Pelsaert;
+          junior merchant Jeronimus Cornelisz
+  Source: Paterson et al. 2023, pp.35-36
+  Result: OK (spelling of the skipper's name follows the paper).
+
+[b14-b18]
+  Claim : 180 ferried off; 70 remained aboard, looting; 40 died as the ship
+          broke up; 282 survived the wreck; 20 (or about 30) died of
+          sickness or dehydration
+  Source: Paterson et al. 2023, p.35 ("20 people died of sickness or
+          dehydration in the days following the wreck") and p.40
+          ("reportedly about 30 people died of disease and dehydration")
+  Result: OK; the contradiction inside the paper is spoken (b18).
+
+[b19-b23]
+  Claim : 8 June: Pelsaert, Jacobsz and 46 others leave in the ship's boat;
+          no water on the mainland; reach Batavia 7 July; Sardam departs 19
+          July, relocates the islands 17 September; three and a half months
+  Source: Paterson et al. 2023, p.36; journal (van Huystee 1994): "On 8 do.
+          in the morning we sailed", "On 7 do. we arrived ... in the roads
+          of Batavia"
+  Result: OK. Ship's name spoken "Sardam" (journal translation); the paper
+          writes "Saerdam".
+
+[b25-b29]
+  Claim : 5 July council; Hayes and soldiers sent to the High Island
+          without weapons; survivors exiled to Seals Island across a 1 km
+          channel; 15 July 18 men and boys killed, 18 July 15 or more women
+          and children; victims sometimes disposed of in the sea
+  Source: Paterson et al. 2023, pp.36, 45, 46-47 ("clandestinely disposed
+          of in the sea to hide the evidence")
+  Result: OK. The journal manuscript itself carries a correction between
+          the 15th and 18th (van Huystee, note 120); the film follows the
+          paper.
+
+[b31-b37]
+  Claim : Water in sinkholes; "cats" = tammar wallabies, earliest European
+          description of an Australian marsupial; signal fires ignored;
+          group grew to 46; weapons from hoops and nails tied to sticks;
+          Cornelisz captured in early September; attack on 17 September
+          under way when the Sardam arrived
+  Source: Paterson et al. 2023, pp.36, 43
+  Result: OK.
+
+[b38-b41]
+  Claim : Pelsaert tried the mutineers; confessions partly under torture
+          (water), partly without; Pelsaert absent during the killings
+  Source: Journal, van Huystee 1994: "Jeronimus Cornelisz being bound and
+          having started to torture him a little"; "When more water has
+          been poured out for the torture, confesses ..."; "confesses
+          freely without torture". Paterson et al. 2023, p.45: "he was not
+          actually present when most of the events occurred".
+  Result: OK. Quotation is ten words.
+
+[b42-b44]
+  Claim : 2 October 1629: eight condemned taken to Seals Island; the
+          youngest (about 18) spared; seven executed; two men marooned on
+          the mainland with trade goods; fate unknown
+  Source: Journal, fol. 294v-295v: "On 2 do. ... we have taken the 8
+          condemned to Seals Island"; "on account of his youth, one has
+          begged for his life, which at last we have granted". Paterson et
+          al. 2023, pp.34, 36: "Seven men, including Cornelisz."; "Nuremberg
+          toys, knives, beads, bells and small mirrors"; "remains unknown".
+  Result: OK. That the spared man is one of the two marooned follows from
+          the journal ("to put him on an island or on the mainland").
+
+[b46,b47]
+  Claim : Printed 1647 in Amsterdam as Ongeluckige Voyagie; nine editions,
+          the last 1664
+  Source: Paterson et al. 2023, p.35 (citing Ariese 2012)
+  Result: OK.
+
+[b48-b54]
+  Claim : Drake-Brockman's research in the 1950s; wreck found 1963 by
+          rock-lobster fishers; four individuals from amateur digs from
+          1960; "very obvious injuries"; skull BIB-4 with sharp trauma at
+          the time of death; protective legislation, "the world's first
+          specific maritime archaeological legislation"; four seasons of
+          wreck excavation, hull remains
+  Source: Paterson et al. 2023, pp.34-37, 40, 42; Table 1 ("1960-2018")
+  Result: OK. "In the 1970s" follows the cited excavation reports (Green
+          1975, 1977).
+
+[b55-b57]
+  Claim : Grave found by fishers digging a drain in the 1980s, reported
+          1992 under an amnesty; excavated 1994, 1999, 2001; six
+          individuals (three men, two children, an infant from teeth only);
+          ten individuals by 2001
+  Source: Paterson et al. 2023, pp.37-38, Table 1
+  Result: OK (4 + 6 = 10).
+
+[b58-b62]
+  Claim : 2014 fishery relocated, huts demolished; postcranial skeleton
+          found; temporal bone fragment matches the defect in the BIB-4
+          skull; male, 20-34; right arm above the head, dragged into a
+          shallow grave
+  Source: Paterson et al. 2023, pp.38, 40; Table 1
+  Result: OK.
+
+[b63,b64]
+  Claim : Geophysics: magnetics, electromagnetic induction, resistivity,
+          ground-penetrating radar; saline water table at about 1.5 m;
+          modern rubbish; shearwater burrows
+  Source: Paterson et al. 2023, pp.38-40; Shragge et al. 2017, Geophysics
+          82(4), doi:10.1190/geo2016-0531.1 (abstract)
+  Result: OK.
+
+[b66-b70]
+  Claim : Double burial 2 m north (man with apparent lice comb, woman with
+          clasps and textile); 2016 man of 45-50+ with majolica jar and
+          juvenile sea lion; 2017-2018 communal grave, five above two; lower
+          two covered with sterile soil, two burial events; pewter spoon at
+          the pelvis of BIB-18
+  Source: Paterson et al. 2023, pp.40-42; Table 1
+  Result: OK.
+
+[b73-b76]
+  Claim : Shallow graves, deepest 1.4 m, bottomed on coral shingle; rows;
+          personal items left; "functioning graveyard"; possibly the dead
+          of the first days
+  Source: Paterson et al. 2023, pp.40, 46: "our suggestion is that burials
+          were concentrated here in the center of the island as a
+          functioning graveyard"; "respect for those buried was important"
+  Result: OK, spoken as the authors' suggestion.
+
+[b80-b82]
+  Claim : Absence of trauma does not exclude violent death; seven still
+          pending; authors contrast the central burials with the 1960s
+          burials
+  Source: Paterson et al. 2023, p.42 and Table 1 ("Analyses pending")
+  Result: OK.
+
+[b83-b86]
+  Claim : West Wallabi coastal structure, 8.2 x 3.4 m, two rooms, 60 m from
+          the shore; aglet, brass book clasps, cut lead squares; "earliest
+          known European structure in Australia"; no building described by
+          Pelsaert
+  Source: Paterson et al. 2023, pp.43-44
+  Result: OK.
+
+[b87-b89]
+  Claim : Long Island = Seals Island; no gallows found; 9,851 g of corroded
+          iron fastenings by the most accessible landing beach; "we argue";
+          abstract "possible gallows site"; executed men most likely left
+          hanging
+  Source: Paterson et al. 2023, abstract and pp.45, 47
+  Result: OK. "Timber does not last there" is our gloss on "collapsed
+          timber gallows structures".
+
+[b91-b93,b97]
+  Claim : 21 individuals in all (BIB-1 to BIB-21); eroding margins;
+          isotope and DNA work announced; 400-year commemoration in 2029
+  Source: Paterson et al. 2023, Table 1, pp.37, 47
+  Result: OK. The total of 21 is our count from Table 1.

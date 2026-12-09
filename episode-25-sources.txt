@@ -1,0 +1,197 @@
+THE BURIED WORLD
+Episode 25 - Batavia Shipwreck: The Graves That Don't Match the Massacre
+
+Full source list
+
+Last updated 9 December 2026
+
+
+SOURCES AND LIMITS
+
+This film is about one small island: Beacon Island in the Houtman Abrolhos
+off Western Australia, where survivors of the Dutch East India Company ship
+Batavia were put ashore in June 1629 and where, over the following months,
+at least 125 of them were murdered. The film asks who is buried in the middle
+of that island, because the eleven people excavated there between 2015 and
+2018 show no obvious evidence of trauma.
+
+The spine of the film is one peer-reviewed, open-access paper (CC BY 4.0),
+read in full, and the journal of the ship's commander in its published
+English translation. The companion file folge-25-method.txt (published as
+episode-25-method.txt) holds the complete fact-check table, block by block.
+
+Where the evidence is open, the film says so out loud: counts of passengers,
+of the murdered and of the dead from thirst differ between sources and, in
+one case, inside the same paper; the journal was written by a man who saw
+almost none of the events and records confessions obtained under torture;
+the link between the two musket balls and the days without water is called
+tenuous by the authors themselves; and the authors do not rule out murder
+for any of the central burials.
+
+
+THE PUBLICATIONS
+
+1. Paterson, A., et al. (2023). The Unlucky Voyage: Batavia's (1629)
+  Landscape of Survival on the Houtman Abrolhos Islands in Western
+  Australia. Historical Archaeology 57(1), 32-49.
+  doi:10.1007/s41636-023-00396-1. Open access, CC BY 4.0. Read: full text.
+  -- Source of: the counts (341 aboard, 282 survivors of the wreck, about 40
+  drowned, 20 or about 30 dead of thirst and sickness, at least 125
+  murdered, 122 arrivals); the history of excavation from 1960 to 2018; the
+  burials BIB-4 and BIB-11 to BIB-14 and the communal grave; "no obvious
+  evidence of trauma"; the suggestion of a functioning graveyard; the West
+  Wallabi structure; the finds on Long Island (Seals Island).
+
+2. Pelsaert, F. (1629). Journal of the wreck of the Batavia, in the English
+  translation by M. van Huystee, Western Australian Maritime Museum Report
+  No. 136 (1994). Read: the passages quoted in the method file.
+  -- Source of: the dates of 1629; the interrogation of Jeronimus Cornelisz
+  ("started to torture him a little"); the sentences of 2 October 1629.
+
+
+THE IMAGES
+
+No shot in this film is a real photograph. Every image of the islands, the
+ships, the excavation, the finds and the painted scenes is an AI
+reconstruction, labelled on screen with the EU marking and "AI
+RECONSTRUCTION". Photographs of the real site, finds and remains are not
+free to reuse and are not used. Five shots show human bone as a clean, dry
+excavation or laboratory scene; none shows a real individual. Violence is
+shown only in painted scenes, from a distance, before or after the event.
+The maps, plans and charts are drawn in code; they are our own simplified
+schematics - positions approximate, no coastlines, and the grave drawings are
+not the excavation drawings.
+
+
+WHAT THE FILM DOES NOT CLAIM
+
+- That the people buried in the middle of the island were not murdered. The
+  authors do not rule it out for any of them.
+- That they died of thirst or sickness. That is the authors' careful
+  suggestion, not a finding.
+- That the counts are settled. Published numbers differ and the film says
+  which count it uses.
+- That Pelsaert's journal is a neutral record.
+- That the West Wallabi structure is named in the journal. It is not.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
+DIAGRAM        = drawn in code from the sources; schematic.
+
+[01]  0:00   RECONSTRUCTION  High wide view over a scatter of very low pale coral islands and long white lines of surf in a - reconstruction painting
+[02]  0:08   RECONSTRUCTION  A tiny low coral island seen from a boat a few hundred metres off in flat midday light - reconstruction
+[03]  0:15   RECONSTRUCTION  In the middle of the small island, two archaeologists kneel with trowels at the edge of a neat - reconstruction
+[04]  0:25   RECONSTRUCTION  Macro photograph on a grey padded foam tray: a short string of small rounded honey-coloured amber - reconstruction
+[05]  0:36   DIAGRAM         Question card: who is buried in the middle of Batavia's Graveyard?
+[06]  0:43   RECONSTRUCTION  A thick seventeenth-century manuscript volume bound in worn pale vellum - reconstruction
+[07]  1:05   RECONSTRUCTION  A large Dutch East India Company ship of the 1620s under full sail on a long ocean swell - reconstruction painting
+[08]  1:13   RECONSTRUCTION  A fortified Dutch trading settlement on a flat tropical coast seen from the sea - reconstruction painting
+[09]  1:23   DIAGRAM         Count: 341 left the Netherlands; other published counts go down to 316
+[10]  1:35   RECONSTRUCTION  Two men seen from behind on the high quarterdeck of a sailing ship - reconstruction painting
+[11]  1:49   RECONSTRUCTION  A single man in a dark merchant's coat and broad hat standing alone at the ship's rail at dusk - reconstruction painting
+[12]  1:56   DIAGRAM         Schematic location: the Houtman Abrolhos, 4 June 1629
+[13]  2:07   DIAGRAM         Schematic location, second stage: the Australian mainland about 30 nautical miles east
+[14]  2:15   RECONSTRUCTION  An open wooden ship's boat crowded with small figures being rowed through broken water toward a tiny low coral islet - reconstruction painting
+[15]  2:21   RECONSTRUCTION  A large wooden sailing ship lying broken-backed on a reef far off - reconstruction painting
+[16]  2:29   DIAGRAM         Schematic profile of Beacon Island: 350 m long, 3.5 m above the sea, 282 alive after the wreck
+[17]  2:40   RECONSTRUCTION  A flat field of dry sun-bleached coral shingle slabs seen close and low at midday - reconstruction
+[18]  2:42   DIAGRAM         Count: deaths from thirst and sickness, 20 in one passage and about 30 in another of the same paper
+[19]  2:51   RECONSTRUCTION  An open wooden boat with one small sail, crowded with small figures - reconstruction painting
+[20]  3:00   RECONSTRUCTION  A long line of tall pale limestone cliffs on the dry coast of Western Australia - reconstruction
+[21]  3:07   DIAGRAM         Schematic route of the ship's boat: Abrolhos to Batavia, 8 June to 7 July 1629
+[22]  3:16   DIAGRAM         Timeline 1629: wreck, boat leaves, boat at Batavia, Sardam sails, Sardam returns
+[23]  3:23   DIAGRAM         Timeline, second stage: three and a half months on their own
+[24]  3:35   RECONSTRUCTION  Seen from directly above: two hands in white cotton gloves resting on the closed worn vellum cover - reconstruction
+[25]  3:41   RECONSTRUCTION  A camp of low sailcloth tents on a flat coral island at dusk - reconstruction painting
+[26]  3:49   RECONSTRUCTION  A small open boat carrying a handful of soldiers away over calm turquoise shallows toward a larger - reconstruction painting
+[27]  4:00   DIAGRAM         Schematic map of the Wallabi Group: Beacon Island, Seals Island, West and East Wallabi, the wreck
+[28]  4:09   RECONSTRUCTION  A long, very narrow, empty sand and coral cay at grey dusk seen from the water - reconstruction painting
+[29]  4:20   RECONSTRUCTION  Dark calm sea at night under a thin moon, the low black line of a small island with two faint tent lights - reconstruction painting
+[30]  4:24   DIAGRAM         Count: at least 125 murdered; other published counts start at about 110
+[31]  4:32   RECONSTRUCTION  A natural sinkhole in rough grey limestone on a scrub-covered island - reconstruction
+[32]  4:40   RECONSTRUCTION  A small grey-brown wallaby sitting upright in low coastal heath on a limestone island - reconstruction
+[33]  4:50   RECONSTRUCTION  Three columns of smoke rising from fires on the shore of a low limestone island at dusk - reconstruction painting
+[34]  5:00   RECONSTRUCTION  A group of men standing in a loose line on a rocky shore - reconstruction painting
+[35]  5:06   RECONSTRUCTION  A small boat grounded at the edge of a wide shallow reef flat - reconstruction painting
+[36]  5:12   RECONSTRUCTION  Men on a low rocky shore seen from behind, turned toward the horizon where the small white sails of - reconstruction painting
+[37]  5:21   RECONSTRUCTION  A small rowing boat pulling hard across open water toward a two-masted yacht lying at anchor - reconstruction painting
+[38]  5:27   RECONSTRUCTION  Under a sailcloth awning on a coral island, several men in dark coats seated along a rough plank - reconstruction painting
+[39]  5:35   DIAGRAM         Quotation from Pelsaert's journal: 'started to torture him a little'
+[40]  5:44   RECONSTRUCTION  A stack of old loose manuscript gatherings tied with a faded linen tape - reconstruction
+[41]  5:54   DIAGRAM         Bar chart: where Pelsaert was during the months of killing
+[42]  6:04   RECONSTRUCTION  A long low island at grey dawn seen from a boat far offshore - reconstruction painting
+[43]  6:15   DIAGRAM         Count for 2 October 1629: 8 condemned, 1 spared, 7 executed
+[44]  6:18   RECONSTRUCTION  Two small figures standing beside a little boat on a vast empty beach below red-brown cliffs - reconstruction painting
+[45]  6:30   DIAGRAM         Count: 341 left the Netherlands, 122 reached the East Indies
+[46]  6:38   RECONSTRUCTION  A small thick seventeenth-century book in a smooth plain cream limp vellum binding with two leather ties - reconstruction
+[47]  6:49   RECONSTRUCTION  Open ocean swell rolling over a shallow coral reef seen from a low boat - reconstruction
+[48]  6:54   RECONSTRUCTION  A woman in a 1950s dress seen from behind at a wooden desk by a window - reconstruction painting
+[49]  7:06   RECONSTRUCTION  Underwater on a shallow sunlit coral reef: a long coral-encrusted bronze cannon and the fluke of a - reconstruction
+[50]  7:12   RECONSTRUCTION  A handful of small corrugated-iron fishermen's huts and stacked lobster pots on a tiny flat coral island in the 1960s - reconstruction painting
+[51]  7:21   DIAGRAM         Tally of Beacon Island burials, stage 1: four individuals from 1960 onwards
+[52]  7:29   RECONSTRUCTION  A single human skull resting on a grey padded museum support against a plain dark background - reconstruction
+[53]  7:37   DIAGRAM         Text card: the first law written for maritime archaeology, by the authors' account
+[54]  7:48   RECONSTRUCTION  A section of an old wooden ship's hull, dark oak frames and heavy planks - reconstruction
+[55]  7:55   RECONSTRUCTION  Two fishermen in the 1980s digging a narrow trench with spades beside a corrugated-iron hut on a small coral island - reconstruction painting
+[56]  8:07   DIAGRAM         Tally, stage 2: six individuals 1994-2001
+[57]  8:12   DIAGRAM         Tally, stage 3: ten individuals by 2001
+[58]  8:22   RECONSTRUCTION  A small yellow excavator pulling down a rusted corrugated-iron hut on a tiny flat coral island - reconstruction
+[59]  8:33   RECONSTRUCTION  An archaeological excavation in pale coral sand - reconstruction
+[60]  8:41   DIAGRAM         Schematic drawing: the temporal fragment found with the body fits the skull found earlier
+[61]  8:50   DIAGRAM         Schematic grave plan of burial BIB-4: right arm pulled above the head
+[62]  8:57   RECONSTRUCTION  An empty shallow rectangular excavation pit in pale sand on a coral island - reconstruction
+[63]  9:02   RECONSTRUCTION  A surveyor seen from behind pushing a three-wheeled ground-penetrating radar cart in straight lines - reconstruction
+[64]  9:14   RECONSTRUCTION  Several round bird burrow openings in soft pale sandy soil mixed with coral rubble under low scrub - reconstruction
+[65]  9:24   DIAGRAM         Schematic section of burial BIB-11: 1.4 m deep, amber bracelet, two musket balls
+[66]  9:34   DIAGRAM         Schematic plan of the double grave BIB-12 and BIB-13, 2 m north
+[67]  9:44   RECONSTRUCTION  A small squat tin-glazed earthenware jar with a worn creamy white glaze and faint blue painted bands - reconstruction
+[68]  9:53   DIAGRAM         Schematic section of the communal grave, stage 1: five above, two below
+[69]  10:00  DIAGRAM         Schematic section, stage 2: clean soil between, two burial events
+[70]  10:10  RECONSTRUCTION  Macro photograph of a small corroded dull grey pewter spoon with a round bowl and a thin straight - reconstruction
+[71]  10:13  DIAGRAM         Tally, stage 4: twelve new individuals 2014-2018
+[72]  10:21  DIAGRAM         Count card: eleven individuals from the centre of the island, no obvious evidence of trauma
+[73]  10:27  RECONSTRUCTION  Seen from above: two shallow rectangular graves side by side in pale coral sand - reconstruction
+[74]  10:35  RECONSTRUCTION  A grey foam finds tray with separate hollows holding a string of amber beads - reconstruction
+[75]  10:45  DIAGRAM         Schematic plan of the middle of the island: a functioning graveyard (the authors' suggestion)
+[76]  10:52  RECONSTRUCTION  A small group of people standing with bowed heads around a low fresh mound of pale sand on a flat - reconstruction painting
+[77]  11:02  RECONSTRUCTION  Close view of an open gloved palm holding two dull grey lead balls the size of marbles with a matt - reconstruction
+[78]  11:07  RECONSTRUCTION  A single seated figure seen from behind on bare white coral shingle - reconstruction painting
+[79]  11:15  DIAGRAM         Quotation from Paterson et al. 2023: 'While tenuous, we infer ...'
+[80]  11:25  RECONSTRUCTION  Close view of fragile, eroded, crumbling fragments of pale brown bone lying half uncovered in damp coral sand - reconstruction
+[81]  11:37  RECONSTRUCTION  Open plain grey archive boxes on a steel laboratory bench - reconstruction
+[82]  11:45  DIAGRAM         Comparison: burials found from 1960 against the central burials of 2015-2018
+[83]  11:59  RECONSTRUCTION  The low ruin of a small rectangular building of dry-stacked rough grey limestone slabs - reconstruction
+[84]  12:13  RECONSTRUCTION  A grey foam finds tray seen from above holding two small brass book clasps - reconstruction
+[85]  12:20  RECONSTRUCTION  A wide shallow reef flat of sharp dark rock and coral at low tide stretching out from a small pale beach - reconstruction
+[86]  12:30  DIAGRAM         Schematic ground plan of the West Wallabi structure: 8.2 by 3.4 m, two rooms
+[87]  12:41  RECONSTRUCTION  Aerial view of a very long, very narrow curving cay of white coral rubble with surf on both sides - reconstruction
+[88]  12:51  RECONSTRUCTION  A heap of heavily corroded rust-brown iron spikes - reconstruction
+[89]  13:06  RECONSTRUCTION  Seen from an empty beach at dusk: a two-masted ship under sail growing small toward the horizon - reconstruction painting
+[90]  13:14  DIAGRAM         Bar chart of the dead by the paper's count: murdered, drowned, thirst and sickness
+[91]  13:26  DIAGRAM         Bar chart, second stage: 21 individuals found on Beacon Island
+[92]  13:31  RECONSTRUCTION  The eroding edge of a tiny coral island: a low bank of loose coral shingle and sand being undercut by small waves - reconstruction
+[93]  13:39  RECONSTRUCTION  A row of small clear glass sample vials in a steel rack beside a pipette on a clean laboratory bench - reconstruction
+[94]  13:49  RECONSTRUCTION  The spine and corner of a thick old vellum-bound manuscript volume lying in an open grey archive box - reconstruction
+[95]  14:02  RECONSTRUCTION  Bare pale sand and scattered coral shingle in the middle of a tiny flat island in low golden evening light - reconstruction
+[96]  14:08  RECONSTRUCTION  At dusk on a flat coral island, a few figures kneel around a shallow oblong hollow in the pale sand - reconstruction painting
+[97]  14:18  RECONSTRUCTION  High aerial view at sunset of one tiny pale coral island ringed by white surf in a wide dark-blue ocean - reconstruction
+
+
+WHAT THE IMAGES ARE
+
+None of the 97 shots is a real photograph. The 64 generated shots - the
+islands, the ships, the excavation, the finds and the painted scenes -
+are AI reconstructions that show the Abrolhos and scenes of the kind, not a
+published photograph and not a protected site or museum image.
+They are marked on screen with the EU marking in the first fifteen seconds and
+with an "AI RECONSTRUCTION" label on every such shot.
+
+The 33 diagrams are drawn in code from the sources above. The charts and
+maps are our own simplified schematics; the maps carry no real coastline and
+say so.
+
+Corrections are welcome and will be made out loud.
