@@ -45,6 +45,7 @@ why, rather than quietly absorbing it.
 | 21 | Who Wore These Tracks Into the Rock? Malta's Cart Ruts | [sources](episode-21-sources.txt) | [method](episode-21-method.txt) |
 | 22 | The Warship That Has Been Sinking for 400 Years | [sources](episode-22-sources.txt) | [method](episode-22-method.txt) |
 | 23 | The Footprints That Were Too Old to Exist | [sources](episode-23-sources.txt) | [method](episode-23-method.txt) |
+| 24 | Stonehenge's Altar Stone Isn't Welsh. Nobody Can Find the Quarry. | [sources](episode-24-sources.txt) | [method](episode-24-method.txt) |
 
 ## Explainers
 

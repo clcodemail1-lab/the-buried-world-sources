@@ -1,0 +1,235 @@
+THE BURIED WORLD
+Episode 24 - Stonehenge's Altar Stone and the Quarry Nobody Can Find
+
+Full source list
+
+Last updated 9 December 2026
+
+
+SOURCES AND LIMITS
+
+This film is about one stone: the Altar Stone of Stonehenge (Stone 80), a
+slab of grey-green micaceous sandstone of about six tonnes lying at the centre
+of the monument. For a century it was taken to be Welsh. In 2023 and 2024 that
+was withdrawn and replaced by a source in the Old Red Sandstone of northern
+Scotland. In November 2026 a much larger study reported that no examined
+outcrop of that sandstone in the United Kingdom matches the stone.
+
+The spine of the film is the peer-reviewed literature, cited in full below and
+with each DOI resolved against Crossref. Two papers were read in full (Clarke
+et al. 2024, Nature; Parker Pearson et al., Archaeology International). The
+others, including the November 2026 paper by Pirrie et al., were read in their
+published abstracts only; the film quotes nothing from them that the abstract
+does not say. The companion file folge-24-method.txt (published as
+episode-24-method.txt) holds the complete fact-check table, block by block.
+
+Where the science is open, the film says so out loud: grain ages show where
+the sand came from, not where the rock was quarried; the same statistical test
+cannot tell the Altar Stone from Old Red Sandstone on Svalbard; the 2024 study
+analysed two Scottish comparison samples of its own; and how and why the stone
+was moved is argued from analogy, not from any find.
+
+
+THE PUBLICATIONS
+
+1. Pirrie, D., Bevins, R.E., Ixer, R.A., Pearce, N.J.G., et al. (2026).
+  Searching for the origin of the Stonehenge Altar Stone: new
+  sedimentological, petrographical, mineralogical, geochemical and isotopic
+  constraints. Journal of the Geological Society 183(6), jgs2026-090.
+  doi:10.1144/jgs2026-090. Crossref (checked 2026-12-09): online 2026-11-05.
+  Read: abstract.
+  -- Source of: many outcrops of the Old Red Sandstone in the Orcadian Basin
+  could not have been the source; no examined outcrop area of the UK Old Red
+  Sandstone shown to share the stone's set of characteristics; exact
+  provenance as yet unknown; the stone itself cannot be freshly sampled.
+
+2. Clarke, A.J.I., Kirkland, C.L., Bevins, R.E., Pearce, N.J.G., Glorie, S.,
+  Ixer, R.A. (2024). A Scottish provenance for the Altar Stone of Stonehenge.
+  Nature 632(8025), 570-575. doi:10.1038/s41586-024-07652-1. Online
+  2024-08-14. Read: full text.
+  -- Source of: two fragments of the stone; zircon ages from about 500 to
+  2,800 million years with clusters between 1,000 and 1,800; rutile and
+  apatite around 460 million years; the match to the Orcadian Basin; "at
+  least 750 km"; the statistical test that cannot separate the stone from
+  Svalbard.
+
+3. Bevins, R.E., et al. (2023). The Stonehenge Altar Stone was probably not
+  sourced from the Old Red Sandstone of the Anglo-Welsh Basin. Journal of
+  Archaeological Science: Reports 51, 104215.
+  doi:10.1016/j.jasrep.2023.104215. October 2023 issue. Read: abstract.
+  -- Source of: barium above 1,025 ppm in all but one of 106 analyses of the
+  stone; 58 Welsh and borders samples, only four above 1,000 ppm, set aside.
+
+4. Bevins, R.E., et al. (2023). Assessing the authenticity of a sample taken
+  from the Altar Stone at Stonehenge in 1844. Journal of Archaeological
+  Science: Reports 49, 103973. doi:10.1016/j.jasrep.2023.103973.
+  -- Source of: the nineteenth-century fragments that can be studied.
+
+5. Bevins, R.E., et al. (2024). Was the Stonehenge Altar Stone from Orkney?
+  Journal of Archaeological Science: Reports 58, 104738.
+  doi:10.1016/j.jasrep.2024.104738. October 2024 issue. Read: abstract.
+  -- Source of: Mainland Orkney ruled out, including the stones of the great
+  Orkney circles.
+
+6. Clarke, A.J.I., et al. (2026). From Highlands to Henge. Journal of
+  Quaternary Science 41(6), 888-895. doi:10.1002/jqs.70080. Online
+  2026-06-04. Read: abstract.
+  -- Source of: the proposal that ice carried a block part of the way, onto
+  ground since drowned, leaving some 400 km for people.
+
+7. Clarke, A.J.I., Kirkland, C.L. (2026). Detrital zircon-apatite
+  fingerprinting challenges glacial transport of Stonehenge's megaliths.
+  Communications Earth & Environment 7, 54. doi:10.1038/s43247-025-03105-3.
+  Online 2026-01-21. Read: full text.
+  -- Source of: the river-sand test against ice reaching Salisbury Plain.
+
+8. Parker Pearson, M., et al. Stonehenge and its Altar Stone: the
+  significance of distant stone sources. Archaeology International 27(1),
+  113-137. doi:10.14324/ai.27.1.13. Online 2025-01-22. Read: full text.
+  -- Source of: the case for a land route by sledge, the comparison with
+  places where great stones are still moved today, the recumbent stone
+  circles of north-east Scotland, and the reading of the stone as a gift or
+  token of alliance. Spoken as argument, not as finding.
+
+
+THE IMAGES
+
+No shot in this film is a real photograph. Every image of Stonehenge, the
+stone, the coasts, the laboratories and the painted scenes is an AI
+reconstruction, labelled on screen with the EU marking and "AI
+RECONSTRUCTION". Photographs of the real monument and samples are not free to
+reuse (German section 72 copyright, the Reiss-Engelhorn ruling) and are not
+used. The maps, charts and diagrams are drawn in code; they are our own
+simplified schematics, and the age curves are sketches of published ranges,
+not data.
+
+
+WHAT THE FILM DOES NOT CLAIM
+
+- That the Scottish origin is disproved. The 2026 paper rules out examined
+  outcrops; it does not move the stone to another country.
+- That the Scottish origin is proved. No quarry has been found, and grain
+  ages alone cannot place one.
+- That anyone knows how the stone travelled. Sea, land and part-way ice are
+  each given as published proposals.
+- That anyone knows why it was brought. The gift-and-alliance reading is one
+  team's argument.
+- That the weight is measured. Six tonnes is an estimate.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
+DIAGRAM        = drawn in code from the sources; schematic.
+
+[01]  0:00   RECONSTRUCTION  Low wide view at the centre of the stone circle in soft morning light - reconstruction
+[02]  0:11   DIAGRAM         Schematic map: west Wales to Stonehenge, 225 km
+[03]  0:20   DIAGRAM         Schematic map, second stage: north-east Scotland to Stonehenge, at least 750 km
+[04]  0:32   RECONSTRUCTION  A printed scientific journal lying closed on a plain wooden desk beside a small boxed fragment - reconstruction
+[05]  0:45   RECONSTRUCTION  Extreme close-up of a broken face of pale grey-green sandstone under raking light - reconstruction
+[06]  0:54   RECONSTRUCTION  From behind, a single geologist in a dark waterproof jacket kneels on the turf - reconstruction
+[07]  1:17   RECONSTRUCTION  High aerial view of the whole stone circle on the open green plain - reconstruction
+[08]  1:28   RECONSTRUCTION  Close view from ground level: a huge broken grey sarsen block lies diagonally across - reconstruction
+[09]  1:41   RECONSTRUCTION  The same fallen grey blocks seen from the side in flat rain light, wet and dark, grass beaded with water - reconstruction
+[10]  1:43   DIAGRAM         Dimensions of the Altar Stone: 4.9 m by about 1 m by 0.5 m, about 6 tonnes (estimate)
+[11]  1:54   RECONSTRUCTION  Looking up at two towering grey sarsen uprights carrying a lintel, rough pitted surfaces with pale lichen - reconstruction
+[12]  2:05   RECONSTRUCTION  A row of smaller, darker, blue-grey standing stones about the height of a person inside the circle - reconstruction
+[13]  2:12   RECONSTRUCTION  Macro photograph of the worn upper surface of a pale grey-green sandstone slab at grass level - reconstruction
+[14]  2:22   RECONSTRUCTION  Inside the stone circle on the inland grass plain, tall grey sarsen uprights standing close behind - reconstruction
+[15]  2:36   RECONSTRUCTION  Seventeenth-century England: a gentleman architect in a dark doublet - reconstruction painting
+[16]  2:49   RECONSTRUCTION  A reconstruction of a single tall, slender pale grey-green stone pillar standing upright in front - reconstruction painting
+[17]  2:59   RECONSTRUCTION  Neolithic builders at the half-built stone circle: timber A-frames - reconstruction painting
+[18]  3:10   RECONSTRUCTION  The flat pale sandstone slab in the grass at dusk - reconstruction
+[19]  3:16   RECONSTRUCTION  The nineteen-twenties: a geologist in a tweed suit and round spectacles sits at a brass petrographic - reconstruction painting
+[20]  3:30   RECONSTRUCTION  A sea cliff of dark red and purple-brown sandstone beds in west Wales, tilted layers - reconstruction
+[21]  3:35   DIAGRAM         Schematic: three main outcrop areas of Old Red Sandstone in Britain, about 400 million years old
+[22]  3:49   RECONSTRUCTION  A quiet tidal estuary in south-west Wales at low water - reconstruction
+[23]  3:59   RECONSTRUCTION  A broad timber raft of lashed logs carrying one dark standing stone laid - reconstruction painting
+[24]  4:11   RECONSTRUCTION  Three small rough fragments of sandstone, each the size of a thumb - reconstruction
+[25]  4:15   RECONSTRUCTION  Stonehenge at a distance behind a low rope barrier across the grass - reconstruction
+[26]  4:25   RECONSTRUCTION  Eighteen forty-four: a Victorian man in a dark frock coat and tall hat kneels in a shallow pit dug - reconstruction painting
+[27]  4:37   RECONSTRUCTION  An open wooden museum specimen drawer lined with pale card trays - reconstruction
+[28]  4:47   RECONSTRUCTION  Extreme close-up of a clear glass microscope slide carrying a paper-thin translucent slice - reconstruction
+[29]  4:56   RECONSTRUCTION  From behind, a geologist in a dark jacket crouches on the turf and holds a handheld instrument shaped - reconstruction
+[30]  5:07   DIAGRAM         Barium in the Altar Stone: 105 of 106 readings above 1,000 parts per million
+[31]  5:17   DIAGRAM         The same test in Wales and the borders: 58 samples, only 4 reached that level, all set aside
+[32]  5:29   RECONSTRUCTION  A modern office desk by a window: three thin stapled reports with plain pale cover sheets lying - reconstruction
+[33]  5:37   RECONSTRUCTION  A road over open brown hills in Wales disappearing into low cloud, empty, wet tarmac shining - reconstruction
+[34]  5:45   RECONSTRUCTION  Wide open moorland in northern Scotland under a big cloudy sky - reconstruction
+[35]  5:46   RECONSTRUCTION  A geologist's gloved hands slide a shallow specimen drawer open; inside - reconstruction
+[36]  5:53   RECONSTRUCTION  A fast upland river carrying brown water and sand over boulders below a bare mountain slope scarred - reconstruction
+[37]  6:03   RECONSTRUCTION  Macro photograph through a microscope: a field of loose sand grains, almost all clear rounded quartz - reconstruction
+[38]  6:13   DIAGRAM         Diagram of the uranium-lead clock in a zircon crystal
+[39]  6:22   RECONSTRUCTION  The whole frame is a black-and-white scanning electron microscope image - reconstruction
+[40]  6:27   RECONSTRUCTION  A scientist seen from behind seated at a large mass spectrometer in a clean laboratory - reconstruction
+[41]  6:34   DIAGRAM         Sketch of the zircon age spectrum: 500 to 2,800 million years, clusters at 1,000 to 1,800
+[42]  6:43   DIAGRAM         The same spectrum with the rutile and apatite peak at about 460 million years
+[43]  6:51   RECONSTRUCTION  Ancient bare bedrock in the far north-west of Scotland - reconstruction
+[44]  7:02   RECONSTRUCTION  A sheer cliff of thin, perfectly level sandstone flagstones stacked like pages, red-brown and grey - reconstruction
+[45]  7:09   RECONSTRUCTION  A row of television cameras on tripods and a few reporters seen from behind on the grass facing - reconstruction
+[46]  7:19   DIAGRAM         Distance comparison: bluestones 225 km, Altar Stone at least 750 km
+[47]  7:29   RECONSTRUCTION  The front of a broad glacier in a mountain valley, blue-grey ice carrying dark boulders on its surface - reconstruction
+[48]  7:43   RECONSTRUCTION  A small clear chalk stream winding through green water meadows in southern England - reconstruction
+[49]  7:57   RECONSTRUCTION  A long column of Neolithic people hauling a heavy pale stone slab on a timber sledge across open - reconstruction painting
+[50]  8:03   RECONSTRUCTION  The flat pale sandstone slab among the standing stones in thin fog, the far uprights fading to grey - reconstruction
+[51]  8:09   RECONSTRUCTION  Two small rough fragments of pale grey-green sandstone side by side on a black laboratory tray - reconstruction
+[52]  8:17   RECONSTRUCTION  Two small cut blocks of red-brown layered sandstone on a laboratory bench next to a round disc of clear - reconstruction
+[53]  8:30   DIAGRAM         Three look-alike age curves: Altar Stone, Orcadian Basin, Svalbard - the test cannot tell them apart
+[54]  8:42   RECONSTRUCTION  A wide braided river spreading sand bars across a flat valley floor, seen from above - reconstruction
+[55]  8:52   RECONSTRUCTION  Looking straight down on a river delta entering a lake - reconstruction
+[56]  8:56   DIAGRAM         Schematic of the Orcadian Basin: Shetland, Orkney, Caithness, Moray Firth
+[57]  9:11   RECONSTRUCTION  A wide ring of tall, thin, blade-like standing stones of grey flagstone on a heather-covered neck - reconstruction
+[58]  9:24   RECONSTRUCTION  Several large sherds of thick hand-made brown pottery with deep parallel grooves and incised lozenge - reconstruction
+[59]  9:38   RECONSTRUCTION  From behind, a geologist in a red waterproof holds a handheld pistol-shaped instrument against the face - reconstruction
+[60]  9:51   RECONSTRUCTION  A thin section of sandstone in polarised light under a microscope - reconstruction
+[61]  9:59   RECONSTRUCTION  Microscope view of sandstone in thin section: rounded grey grains held apart by a bright - reconstruction
+[62]  10:13  RECONSTRUCTION  A low rocky shore on the main island of Orkney: flat grey flagstone ledges stepping into the sea - reconstruction
+[63]  10:20  RECONSTRUCTION  Two small sandstone samples on a white bench, one red-brown and one pale grey-green - reconstruction
+[64]  10:24  DIAGRAM         Two kinds of fingerprint, stage 1: grain ages - where the sand came from
+[65]  10:28  DIAGRAM         Two kinds of fingerprint, stage 2: minerals and chemistry - where it became rock
+[66]  10:37  DIAGRAM         Two kinds of fingerprint, stage 3: the quarry must match both
+[67]  10:40  RECONSTRUCTION  Farmland and low sea cliffs in Caithness: fields divided by fences made of upright flagstone slabs - reconstruction
+[68]  10:48  RECONSTRUCTION  A grey, empty North Sea under low cloud seen from a clifftop, long swells running to the horizon - reconstruction
+[69]  10:57  DIAGRAM         The 2026 ice proposal: about 700 km, part by ice, 400 km by people; that ground drowned before the stone arrived
+[70]  11:06  RECONSTRUCTION  A long laboratory bench set out with rows of small sandstone samples in open trays, a microscope - reconstruction
+[71]  11:22  RECONSTRUCTION  A tray of loose dark heavy-mineral grains under a stereo microscope, tiny red - reconstruction
+[72]  11:30  RECONSTRUCTION  A weathered outcrop of red-brown sandstone on a Scottish hillside with a geological hammer resting on it - reconstruction
+[73]  11:41  DIAGRAM         Quotation from Pirrie et al. 2026: no examined outcrop area shown to have the same suite of characteristics
+[74]  11:55  DIAGRAM         Where it has not been found: Wales, Mainland Orkney, many outcrops of the Orcadian Basin
+[75]  12:03  RECONSTRUCTION  A long, empty stretch of layered sandstone coast in north-east Scotland fading into sea haze - reconstruction
+[76]  12:17  RECONSTRUCTION  From behind, two geologists with rucksacks walk away along a clifftop path above layered sandstone cliffs - reconstruction
+[77]  12:28  RECONSTRUCTION  The flat pale sandstone slab at the centre of the circle under a clearing sky, wet grass - reconstruction
+[78]  12:34  RECONSTRUCTION  A large hide-covered boat with a timber frame carrying a long pale stone slab lashed amidships - reconstruction painting
+[79]  12:44  RECONSTRUCTION  The blackened oak planks of a prehistoric sewn-plank boat lying in a museum conservation tank - reconstruction
+[80]  12:53  RECONSTRUCTION  Neolithic farmers land a small hide boat on a shingle beach - reconstruction painting
+[81]  13:00  RECONSTRUCTION  A country road on the Indonesian island of Sumba today: about forty villagers in present-day shirts - reconstruction painting
+[82]  13:14  RECONSTRUCTION  A team of Neolithic people haul a timber sledge carrying a long pale stone slab padded with bundles - reconstruction painting
+[83]  13:32  RECONSTRUCTION  Two empty landscapes in one frame divided by a ridge: on the left a cold grey sea - reconstruction
+[84]  13:37  RECONSTRUCTION  Low sun shining straight along the central axis of Stonehenge through the tallest surviving upright - reconstruction
+[85]  13:46  RECONSTRUCTION  A prehistoric stone circle on a hilltop in Aberdeenshire - reconstruction
+[86]  13:57  RECONSTRUCTION  Neolithic people from two groups meet on open grassland beside a long pale stone slab resting on timbers - reconstruction painting
+[87]  14:09  RECONSTRUCTION  A closed field notebook lying on a rock next to a hand lens and a small cloth sample bag on a windy - reconstruction
+[88]  14:19  RECONSTRUCTION  A wall of plain shelves in a university office holding rows of rock samples in open trays, a desk lamp - reconstruction
+[89]  14:23  DIAGRAM         What we know, stage 1: not Welsh, sand from the ancient north, grain ages known
+[90]  14:33  DIAGRAM         What we know, stage 2: calcite cement, barium, a rare clay
+[91]  14:40  RECONSTRUCTION  A low ledge of pale grey-green sandstone beds half hidden in heather and bracken on an empty hillside - reconstruction
+[92]  14:47  RECONSTRUCTION  Stonehenge in blue dusk from inside the circle - reconstruction
+[93]  14:53  RECONSTRUCTION  Low wide view at the centre of the stone circle in the last warm evening light (the opening view again) - reconstruction
+
+
+WHAT THE IMAGES ARE
+
+None of the 93 shots is a real photograph. The 73 generated shots - the
+monument, the stone, the coasts, the laboratories and the painted scenes -
+are AI reconstructions that show Stonehenge and scenes of the kind, not a
+published photograph and not a protected site or museum image.
+They are marked on screen with the EU marking in the first fifteen seconds and
+with an "AI RECONSTRUCTION" label on every such shot.
+
+The 20 diagrams are drawn in code from the sources above. The charts and
+maps are our own simplified schematics; the maps carry no real coastline and
+say so.
+
+Corrections are welcome and will be made out loud.

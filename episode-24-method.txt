@@ -1,0 +1,324 @@
+HOW THIS FILM WAS MADE - The Buried World, Episode 24
+"Stonehenge's Altar Stone" - Stone 80, Salisbury Plain, England
+
+This film is about one stone: the Altar Stone at the centre of Stonehenge, a
+recumbent slab of pale green micaceous sandstone about 4.9 m long, and the
+century-long search for the place it was quarried.
+
+Every picture of the monument, the stone, the laboratories and the landscapes
+is an AI reconstruction, labelled on screen (EU marking, "AI RECONSTRUCTION").
+No third-party photographs are used. Maps and diagrams are drawn in code and
+are our own simplified schematics. The narration is checked claim by claim
+below.
+
+SOURCE HIERARCHY. The spine is the peer-reviewed literature. Read in full:
+Clarke et al. 2024 (Nature, CC BY) and Parker Pearson et al. (Archaeology
+International 27(1), CC BY). Read as abstract plus Crossref record only,
+because the publishers' pages refuse automated access and we do not work
+around that: Pirrie et al. 2026 (Journal of the Geological Society), Bevins
+et al. 2023 and 2024 (Journal of Archaeological Science: Reports), Clarke et
+al. 2026 (Journal of Quaternary Science). Every DOI was resolved against
+Crossref with the date fields read one by one.
+
+WHAT WE COULD NOT VERIFY. The detailed findings of Pirrie et al. 2026 beyond
+the abstract (individual minerals, excluded regions) circulate in press
+summaries only; the film does not use them. Two press statements by the
+authors are paraphrased, not quoted. The attribution of the name "Altar
+Stone" to Inigo Jones rests on secondary sources.
+
+WHAT THE FILM DOES NOT CLAIM. It does not say the stone is not Scottish, and
+it does not say Scotland is proven. It does not say how the stone was moved,
+why, or when. The Newall boulder debate concerns a bluestone, not the Altar
+Stone, and is left out.
+
+Checked on 2026-12-09.
+
+====================================================================
+FACT TABLE - Blocks | Claim | Source | Result
+====================================================================
+
+[b01,b10]
+  Claim : Altar Stone (Stone 80): c. 6 tonnes, 4.9 x 1.0 x 0.5 m,
+          recumbent, at the centre
+  Source: Clarke et al. 2024, Nature 632, p.570
+          (doi:10.1038/s41586-024-07652-1); Parker Pearson et al.,
+          Archaeology International 27(1), p.118
+          (doi:10.14324/ai.27.1.13), citing Atkinson 1956
+  Result: OK. Dimensions measured; weight is an estimate and spoken as one
+          (b10).
+
+[b02]
+  Claim : Bluestones from west Wales, c. 225 km
+  Source: Pirrie et al. 2026, abstract (doi:10.1144/jgs2026-090): 'c. 225
+          km from West Wales'
+  Result: OK. A 2026 paper in Commun. Earth Environ. says 'approximately
+          230 km'; the film uses the Pirrie figure.
+
+[b02,b19,b20]
+  Claim : Welsh origin proposed a century ago by H.H. Thomas (1923);
+          bluestones matched to the Preseli Hills
+  Source: Parker Pearson et al. (full text), citing Thomas 1923,
+          Antiquaries Journal 3: 239-60
+  Result: OK, via secondary citation. Thomas 1923 itself was not read.
+
+[b03,b45,b46]
+  Claim : Grain ages point to NE Scotland; 'at least 750 km'; more than
+          three times the bluestone distance
+  Source: Clarke et al. 2024, abstract and p.574
+  Result: OK. 'At least 750 km' is the authors' minimum; Clarke et al.
+          2026 (JQS) use 700 km. 750/225 = 3.3.
+
+[b04,b70]
+  Claim : Pirrie et al. published online 5 Nov 2026; 13 authors; in-situ
+          analysis plus museum samples; sedimentology, petrography,
+          mineralogy, geochemistry, isotopes
+  Source: Crossref, doi:10.1144/jgs2026-090: published-online 2026-11-05,
+          created 2026-11-05; author list counted (13); title and abstract
+  Result: OK. Abstract and metadata only: the full text is behind the
+          publisher's access check and was NOT read.
+
+[b04,b73,b74]
+  Claim : 'exact provenance ... is as yet unknown'; 'many outcrops of the
+          ORS in the Orcadian Basin could not have been the source'; 'no
+          examined outcrop area of the UK ORS can be shown to have the
+          same suite of ... characteristics'
+  Source: Pirrie et al. 2026, abstract (verbatim)
+  Result: OK. The film keeps the abstract's limits: 'many', 'examined',
+          'as yet' (b75).
+
+[b71]
+  Claim : Grain dating still supports a Laurentian source
+  Source: Pirrie et al. 2026, abstract
+  Result: OK.
+
+[b06,b25]
+  Claim : 'direct sampling is not possible'
+  Source: Pirrie et al. 2026, abstract (verbatim)
+  Result: OK. No source read gives the formal reason; the film gives none.
+
+[b07-b09]
+  Claim : Top level with the grass; pinned by fallen upright (Stone 55b)
+          and lintel (Stone 156) of the Great Trilithon; fell at an
+          unknown time before the 16th century
+  Source: Parker Pearson et al., p.118; Clarke et al. 2024, p.570
+  Result: OK.
+
+[b11]
+  Claim : Sarsens matched to West Woods, 24 km north
+  Source: Parker Pearson et al. (citing Nash et al. 2020)
+  Result: OK.
+
+[b12]
+  Claim : Many bluestones from the Preseli Hills
+  Source: Pirrie abstract; Parker Pearson et al.
+  Result: OK ('many', not 'all').
+
+[b13]
+  Claim : Pale green micaceous sandstone, fine-grained, calcite-cemented
+  Source: Clarke et al. 2024, p.570; Pirrie abstract
+  Result: OK.
+
+[b14]
+  Claim : Stukeley 1740 'squar'd'; 1958 excavation found one end squared
+          off at right angles
+  Source: Parker Pearson et al., p.118 (Stukeley 1740; Atkinson 1979)
+  Result: OK.
+
+[b15]
+  Claim : Name credited to Inigo Jones (17th century)
+  Source: Secondary only (Wikipedia, citing North 2007)
+  Result: LIMITED. Primary text not seen; spoken as 'usually credited'. No
+          year given.
+
+[b16,b17]
+  Claim : Unclear whether it ever stood (c. 4 m pillar); arrival
+          uncertain, possibly Stage 2, c. 2620-2480 BC
+  Source: Clarke et al. 2024, p.570
+  Result: OK. Spoken as 'around 2500 BC ... a maybe'.
+
+[b21]
+  Claim : Old Red Sandstone: river and lake sediments, c. 400 million
+          years old, widespread in Britain
+  Source: Standard geology (Devonian, c. 419-359 Ma); British Geological
+          Survey lexicon
+  Result: OK, rounded.
+
+[b22,b23]
+  Claim : 1947 letter (K.C. Dunham) tying sandstone sample #275 from the
+          Stonehenge Cursus to Mill Bay, Milford Haven; hence Milford
+          Haven as 'exit port' for sea transport
+  Source: Parker Pearson et al. (full text)
+  Result: OK. The 1947 sample is a second sandstone, not the Altar Stone
+          itself; the film says 'another piece of sandstone'.
+
+[b26-b28]
+  Claim : 1844 fragment from the underside (Mr Brown of Amesbury); label
+          tested 2023; fragments held by Salisbury Museum and National
+          Museum of Wales
+  Source: Parker Pearson et al., p.118; Clarke et al. 2024 (specimen
+          provenance); Bevins et al. 2023, JASR 49, 103973
+          (doi:10.1016/j.jasrep.2023.103973; title and metadata only)
+  Result: OK for the facts; the 'label can be trusted' result rests on the
+          paper's title and a secondary summary.
+
+[b29]
+  Claim : Portable X-ray fluorescence, non-invasive, in situ
+  Source: Parker Pearson et al., p.119
+  Result: OK.
+
+[b30-b32]
+  Claim : Barium: all but one of 106 analyses > 1025 ppm; of 58 Anglo-
+          Welsh ORS samples only four > 1000 ppm, and those discounted;
+          'probably not' Anglo-Welsh Basin
+          (that is 105 of 106; film and graphic round the threshold
+          to 1,000 ppm and name the paper's 1,025 in the footer)
+  Source: Bevins et al. 2023, JASR 51, 104215
+          (doi:10.1016/j.jasrep.2023.104215), abstract and title
+  Result: OK. Abstract only. Crossref: print issue Oct 2023, record
+          created 2023-09-22.
+
+[b33,b34]
+  Claim : Title asks 'Time to broaden our geographic and stratigraphic
+          horizons?'; looks to northern Britain
+  Source: Same, title and abstract
+  Result: OK.
+
+[b36-b39]
+  Claim : Detrital zircon, rutile, apatite; U-Pb ages date the source rock
+          of each grain
+  Source: Clarke et al. 2024 (methods); standard geochronology
+  Result: OK, simplified.
+
+[b40,b51]
+  Claim : Two fragments (MS3, 2010K.240); 56 concordant zircon analyses
+  Source: Clarke et al. 2024, p.571 and Methods
+  Result: OK.
+
+[b41]
+  Claim : Zircon ages 498-2,812 Ma, maxima at 1,047-1,790 Ma
+          (film and graphics round to 500 to 2,800 and to clusters
+          between 1,000 and 1,800 million years)
+  Source: Clarke et al. 2024, p.571, Methods
+  Result: OK, rounded.
+
+[b42]
+  Claim : Rutile and apatite: c. 460 Ma (462 +/- 4; 451 +/- 8)
+  Source: Clarke et al. 2024, pp.571-572
+  Result: OK.
+
+[b43,b44]
+  Claim : Laurentian source; closest match Old Red Sandstone of the
+          Orcadian Basin
+  Source: Clarke et al. 2024, abstract and p.573
+  Result: OK. Authors' interpretation.
+
+[b45]
+  Claim : Nature, August 2024
+  Source: Crossref: published-online 2024-08-14, print 2024-08-15
+  Result: OK.
+
+[b47]
+  Claim : Ice flowed north there; no Scottish erratics at Stonehenge
+  Source: Clarke et al. 2024, p.573
+  Result: OK.
+
+[b48]
+  Claim : 2026 stream-sediment zircons: Salisbury Plain unglaciated
+  Source: Clarke & Kirkland 2026, Commun. Earth Environ. 7, 54
+          (doi:10.1038/s43247-025-03105-3), abstract; published-online
+          2026-01-21
+  Result: OK. Authors' conclusion, spoken as such.
+
+[b52]
+  Claim : Two Orcadian comparison samples analysed by the team; K-S test
+          'fails to reject'
+  Source: Clarke et al. 2024, p.573 and Reporting Summary
+  Result: OK. The test also draws on published Orcadian data (n = 212).
+
+[b53]
+  Claim : Same test cannot separate Svalbard ORS
+  Source: Clarke et al. 2024, p.573
+  Result: OK.
+
+[b56]
+  Claim : Orcadian Basin: Shetland, Orkney, Caithness, Moray Firth
+  Source: Parker Pearson et al.; Bevins et al. 2024
+  Result: OK.
+
+[b57,b58]
+  Claim : Ring of Brodgar, Stones of Stenness; Grooved Ware earliest in
+          Orkney (3160-3045 cal BC), near Stonehenge by the 30th century
+          BC; shared house plans (Durrington Walls)
+  Source: Parker Pearson et al. (full text)
+  Result: OK.
+
+[b59-b62]
+  Claim : June 2023 fieldwork; pXRF on 5 stones at Stenness and 7 at
+          Brodgar; K-feldspar abundant in Orkney; baryte in only two
+          samples; tosudite not detected; 'not sourced from Mainland
+          Orkney'
+  Source: Bevins et al. 2024, JASR 58, 104738
+          (doi:10.1016/j.jasrep.2024.104738), abstract; Parker Pearson et
+          al.
+  Result: OK. Abstract only. Crossref record created 2024-08-30 (print
+          issue Oct 2024); university release 5 Sept 2024.
+
+[b67-b69]
+  Claim : Caithness closest zircon match; modelled glacial path towards
+          Dogger Bank; 700 km reduced to 400 km; Dogger Bank inundated
+          earlier
+  Source: Clarke et al. 2026, J. Quat. Sci. 41(6), 888-895
+          (doi:10.1002/jqs.70080), abstract; published-online 2026-06-04
+  Result: OK. Abstract only; model result.
+
+[b76]
+  Claim : Lead author: the search is not over; each location eliminated
+          narrows it
+  Source: University announcement as reprinted by Nation.Cymru, 5 Nov 2026
+  Result: LIMITED. Press statement, paraphrased, not quoted.
+
+[b78-b82]
+  Claim : Sea route suggested; no Late Neolithic boats known; Ferriby
+          boats 2030-1780 cal BC; cattle by boat by 4000 BC; ethnographic
+          preference to avoid water; sledge on rails, about eight months
+  Source: Clarke et al. 2024, abstract and p.574; Parker Pearson et al.
+          (full text)
+  Result: OK. Both routes are proposals (b83).
+
+[b84-b87]
+  Claim : Recumbent position on the solstice axis at the foot of the Great
+          Trilithon; recumbent stone circles of NE Scotland; gift or
+          alliance; 'island-wide unification'
+  Source: Parker Pearson et al., abstract and discussion
+  Result: OK. Interpretation; the film says so and notes it depends on the
+          Scottish origin.
+
+====================================================================
+KEY SOURCES (Crossref, checked 2026-12-09)
+====================================================================
+Pirrie, D., Bevins, R.E., Ixer, R.A., Pearce, N.J.G., et al. (2026). Searching
+  for the origin of the Stonehenge Altar Stone: new sedimentological,
+  petrographical, mineralogical, geochemical and isotopic constraints. Journal
+  of the Geological Society 183(6), jgs2026-090. doi:10.1144/jgs2026-090.
+  Online 2026-11-05.
+Clarke, A.J.I., Kirkland, C.L., Bevins, R.E., Pearce, N.J.G., Glorie, S.,
+  Ixer, R.A. (2024). A Scottish provenance for the Altar Stone of Stonehenge.
+  Nature 632(8025), 570-575. doi:10.1038/s41586-024-07652-1. Online 2024-08-14.
+Bevins, R.E., et al. (2024). Was the Stonehenge Altar Stone from Orkney?
+  Journal of Archaeological Science: Reports 58, 104738.
+  doi:10.1016/j.jasrep.2024.104738. October 2024 issue; record 2024-08-30.
+Bevins, R.E., et al. (2023). The Stonehenge Altar Stone was probably not
+  sourced from the Old Red Sandstone of the Anglo-Welsh Basin. Journal of
+  Archaeological Science: Reports 51, 104215.
+  doi:10.1016/j.jasrep.2023.104215. October 2023 issue; record 2023-09-22.
+Bevins, R.E., et al. (2023). Assessing the authenticity of a sample taken
+  from the Altar Stone at Stonehenge in 1844. Journal of Archaeological
+  Science: Reports 49, 103973. doi:10.1016/j.jasrep.2023.103973.
+Clarke, A.J.I., et al. (2026). From Highlands to Henge. Journal of Quaternary
+  Science 41(6), 888-895. doi:10.1002/jqs.70080. Online 2026-06-04.
+Clarke, A.J.I., Kirkland, C.L. (2026). Detrital zircon-apatite fingerprinting
+  challenges glacial transport of Stonehenge's megaliths. Communications
+  Earth & Environment 7, 54. doi:10.1038/s43247-025-03105-3. Online 2026-01-21.
+Parker Pearson, M., et al. Stonehenge and its Altar Stone: the significance
+  of distant stone sources. Archaeology International 27(1), 113-137.
+  doi:10.14324/ai.27.1.13. Online 2025-01-22 (volume dated 2024).
