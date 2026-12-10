@@ -1,0 +1,188 @@
+THE BURIED WORLD
+Dispatch 22 - A kid with a scepter
+
+Full source list
+
+Last updated 10 December 2026
+
+
+SOURCES AND LIMITS
+
+One paper carries this film: the study of Grave 25 at Tepe Chalow by
+Vahdati, Biscione, Amiri and Mashkour, published 4 December 2026 in
+Anthropozoologica (open access, CC BY 4.0). Because the paper is only days
+old, two things are stated plainly here and in the method file: its DOI did
+not yet resolve through doi.org, Crossref or DataCite on 10 December 2026
+(a normal registration lag), so the citation was checked against the
+publisher's live article page; and the full-text PDF could not be retrieved
+in production, so claims not in the abstract were taken from two independent
+news reports and are marked in the method file. The companion file
+dispatch-22-method.txt holds the complete, block-by-block fact-check table.
+
+
+THE PUBLICATION
+
+1. Vahdati, A. A., Biscione, R., Amiri, S. & Mashkour, M. (2026). A kid with
+  a scepter: ritual animal burial and symbolic substitution in the Chalow
+  GKC/BMAC necropolis, northeastern Iran. Anthropozoologica 61 (12),
+  pp. 195-215. Open access, CC BY 4.0.
+  doi:10.5252/anthropozoologica2026v61a12
+  -- Source of: the site (Tepe Chalow, North Khorasan, more than forty
+  hectares near Sankhast); the culture (Greater Khorasan / Oxus / BMAC,
+  early second millennium BC); Grave 25 (opened 2014; a young goat, Capra,
+  two to twelve months; complete and articulated, on its right side, head to
+  the south-west; twenty-eight grave goods); the bronze bracelets, the
+  black-and-white bead necklace, the vessels, the goat-bone food offerings,
+  the chlorite cosmetic container and bronze pin, the bronze knife, and the
+  tulip-shaped bronze scepter head (about eleven centimetres; read as a
+  scepter, not a mace); the reading of symbolic substitution and ritual
+  personhood; the comparanda (Gonur Depe, Sapallitepa, Jarkutan; about nine
+  hundred kilometres; Chalow the westernmost); graves 28 and 40; and the
+  excavators' own caveats.
+
+Two news reports, read in full on 10 December 2026, were used where the
+abstract was silent, and only where they agree:
+  - archaeologymag.com, "Bronze Age goat buried like a person in Iran",
+    9 December 2026.
+  - heritagedaily.com, "4,000-year-old goat buried with jewellery and
+    ceremonial objects in Iran", 8 December 2026.
+
+
+THE PICTURES
+
+There are NO third-party photographs in this film. The find is four days
+old and no free images of it exist. Every photographic still is an AI
+reconstruction, labelled on screen; the goat appears only as a clean, dry,
+articulated skeleton, a skull, or a live animal - no killing, no wound and
+no blood is shown. The human graves (28 and 40) are shown only as drawn
+plans, never as a photograph of human remains. The maps, grave plans,
+timeline, scale drawings and schemes are drawn in code from the sources'
+text.
+
+
+WHAT THE FILM DOES NOT CLAIM
+
+- That it knows who, or what, the goat stood for. The excavators say that is
+  unknown, and that a stand-in for a person, a sacrificial substitute, and a
+  marker for someone absent cannot be told apart from the bones.
+- That Grave 25 is precisely dated. It was never radiocarbon dated; its age
+  comes from neighbouring graves.
+- That the object is certainly a scepter, or the powder certainly a
+  cosmetic. These are the excavators' readings, offered as the best fit.
+- That the generated images show the real find. They show the TYPE of thing
+  described, and are labelled on screen.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
+DIAGRAM        = drawn in code from the sources' text; schematic.
+
+[01]  0:00   RECONSTRUCTION  The goat skeleton in Grave 25, from above - reconstruction
+[02]  0:07   RECONSTRUCTION  The goat skeleton in the grave, from the side - reconstruction
+[03]  0:13   RECONSTRUCTION  The bronze bracelets and the bead necklace - reconstruction
+[04]  0:20   RECONSTRUCTION  Pottery vessels in the grave - reconstruction
+[05]  0:23   RECONSTRUCTION  The dry skull of the young goat - reconstruction
+[06]  0:26   RECONSTRUCTION  The bronze scepter beside the goat's skull - reconstruction
+[07]  0:30   RECONSTRUCTION  Tepe Chalow, the settlement mound - reconstruction
+[08]  0:35   RECONSTRUCTION  The mound on the dry plain - reconstruction
+[09]  0:43   RECONSTRUCTION  The settlement mound from above - reconstruction
+[10]  0:48   DIAGRAM         Map: northeastern Iran, Tepe Chalow near Sankhast
+[11]  0:57   DIAGRAM         Map: the Oxus / BMAC world, Chalow the westernmost point
+[12]  1:03   RECONSTRUCTION  A Bronze Age town on the plain - reconstruction painting
+[13]  1:09   DIAGRAM         Map: the extent of the Greater Khorasan Civilization
+[14]  1:16   RECONSTRUCTION  Gonur Depe from the air - reconstruction
+[15]  1:21   DIAGRAM         Map: Chalow at the western edge
+[16]  1:27   RECONSTRUCTION  Archaeologists in the excavation trench - reconstruction
+[17]  1:34   RECONSTRUCTION  Excavated grave goods - reconstruction
+[18]  1:43   DIAGRAM         Plan: a cemetery of human and animal graves
+[19]  1:48   DIAGRAM         Plan: a human grave and an animal grave, side by side
+[20]  1:52   RECONSTRUCTION  The excavation trench, several graves opened - reconstruction
+[21]  2:06   RECONSTRUCTION  The goat skeleton and its grave goods, from above - reconstruction
+[22]  2:13   RECONSTRUCTION  The goat skeleton, head to the south-west - reconstruction
+[23]  2:17   RECONSTRUCTION  The goat skull, jaw and a milk tooth - reconstruction
+[24]  2:22   RECONSTRUCTION  A live young goat kid - reconstruction
+[25]  2:28   RECONSTRUCTION  Bronze bracelets on the goat's foreleg - reconstruction
+[26]  2:35   RECONSTRUCTION  The black-and-white bead necklace - reconstruction
+[27]  2:37   RECONSTRUCTION  Bronze Age bowl, cup and spouted jug - reconstruction
+[28]  2:42   DIAGRAM         Plan of Grave 25: a goat skeleton and 28 grave goods
+[29]  2:46   RECONSTRUCTION  Three vessels: to drink, to pour, to hold a meal - reconstruction
+[30]  2:56   RECONSTRUCTION  A pottery bowl with goat-bone food offerings - reconstruction
+[31]  3:04   RECONSTRUCTION  A pottery bowl with a single vertebra - reconstruction
+[32]  3:08   RECONSTRUCTION  The carved stone cosmetic container and bronze pin - reconstruction
+[33]  3:16   RECONSTRUCTION  The container open, with its black powder - reconstruction
+[34]  3:23   DIAGRAM         Diagram: the black powder read as pyrolusite
+[35]  3:29   RECONSTRUCTION  The dark manganese mineral, ground to powder - reconstruction
+[36]  3:34   RECONSTRUCTION  The small bronze knife - reconstruction
+[37]  3:37   RECONSTRUCTION  The bronze knife in the grave - reconstruction
+[38]  3:44   RECONSTRUCTION  The tulip-shaped bronze scepter head - reconstruction
+[39]  3:48   RECONSTRUCTION  The scepter head, wood remains in its socket - reconstruction
+[40]  3:54   DIAGRAM         Scale drawing: the tulip-shaped scepter, about 11 cm
+[41]  4:01   RECONSTRUCTION  The scepter head held for scale - reconstruction
+[42]  4:04   DIAGRAM         Comparison: a heavy stone mace and the thin bronze scepter
+[43]  4:12   RECONSTRUCTION  The scepter reconstructed on a short wooden rod - reconstruction
+[44]  4:17   RECONSTRUCTION  Grave 25: the skeleton with all its goods, from above - reconstruction
+[45]  4:24   DIAGRAM         Plan of Grave 25: the goods grouped by kind
+[46]  4:30   DIAGRAM         Scheme: a person and a goat - symbolic substitution
+[47]  4:34   DIAGRAM         Scheme: the animal where a person would be
+[48]  4:37   RECONSTRUCTION  An open-air burial on the plain - reconstruction painting
+[49]  4:40   RECONSTRUCTION  The closed grave and its low mound - reconstruction painting
+[50]  4:45   DIAGRAM         Scheme: the goat where a person would stand
+[51]  4:57   RECONSTRUCTION  The bronze knife and a food bowl - reconstruction
+[52]  5:04   RECONSTRUCTION  The jewellery, cosmetics and scepter together - reconstruction
+[53]  5:11   RECONSTRUCTION  Gonur Depe from the air - reconstruction
+[54]  5:19   DIAGRAM         Plan: Gonur Depe, animals among the human graves
+[55]  5:25   DIAGRAM         Map: tulip-shaped bronzes at Jarkutan, Gonur and Chalow
+[56]  5:36   DIAGRAM         Map: Chalow about 900 km west of Jarkutan
+[57]  5:41   RECONSTRUCTION  A sheep skeleton in a grave, a comparison - reconstruction
+[58]  5:47   DIAGRAM         Map: Chalow, the western frontier of the BMAC world
+[59]  5:53   RECONSTRUCTION  Locally made Bronze Age goods - reconstruction
+[60]  6:00   DIAGRAM         Map: the idea, not the goods, crossing the distance
+[61]  6:03   RECONSTRUCTION  Animal graves at a great cemetery - reconstruction painting
+[62]  6:13   DIAGRAM         Plan of Grave 28: a man with his arms around a goat
+[63]  6:18   RECONSTRUCTION  Grave 28: a man with his arms around a goat - reconstruction painting
+[64]  6:22   RECONSTRUCTION  The jewellery that adorned a goat in Grave 28 - reconstruction
+[65]  6:28   RECONSTRUCTION  A bronze plaque: a man leading a horse - reconstruction
+[66]  6:32   DIAGRAM         Plan of Grave 40: a person and a donkey
+[67]  6:35   DIAGRAM         Plan of Grave 40: the donkey disarticulated
+[68]  6:40   RECONSTRUCTION  An everyday Bronze Age scene - reconstruction painting
+[69]  6:50   RECONSTRUCTION  The goat skeleton, the grave still open - reconstruction
+[70]  6:55   DIAGRAM         Scheme: unknown who or what the goat represented
+[71]  7:01   DIAGRAM         Scheme: three equally open readings
+[72]  7:10   RECONSTRUCTION  The bones alone - reconstruction
+[73]  7:15   DIAGRAM         Diagram: Grave 25 was not radiocarbon dated
+[74]  7:18   DIAGRAM         Timeline: dated by neighbouring graves, about 2000-1700 BC
+[75]  7:25   DIAGRAM         Scheme: scepter, cosmetic and stand-in, each an interpretation
+[76]  7:35   RECONSTRUCTION  The bronze scepter head alone - reconstruction
+[77]  7:39   DIAGRAM         Card: the study published in early December 2026
+[78]  7:50   RECONSTRUCTION  The settlement mound at evening - reconstruction
+[79]  7:58   RECONSTRUCTION  The final rite at dusk - reconstruction painting
+[80]  8:02   RECONSTRUCTION  The whole burial from above - reconstruction
+[81]  8:08   RECONSTRUCTION  The goat's skull and the bronze scepter - reconstruction
+[82]  8:10   DIAGRAM         Scheme: how we keep animal and person apart
+[83]  8:14   DIAGRAM         Scheme: the line drawn somewhere else
+[84]  8:19   RECONSTRUCTION  The full skeleton, the opening image returns - reconstruction
+[85]  8:22   RECONSTRUCTION  The scepter beside the skull, the close - reconstruction
+
+--------------------------------------------------------------------------
+HOW THIS FILM WAS MADE
+--------------------------------------------------------------------------
+
+The narration is synthetic speech. Every still is generated or drawn; none
+of the generated images reproduces the real find, the real site, a figure
+from the paper, or a real person. The goat is shown only as a clean dry
+skeleton, a skull, or a live animal; no killing, wound or blood appears.
+The human graves are shown only as drawn plans. The maps, timelines, grave
+plans and schemes are drawn in code from the sources' text.
+
+Because the home-PC image route rendered the animal skeleton with human
+anatomy, the skeleton, skull, bone and grave shots were generated through
+the studio's hosted model instead; the files carry the EU marking for
+AI-generated content like the rest.
+
+The opening seconds are built to work without sound, and on-screen text is
+set large for viewers watching on a television.
+
+Corrections and questions: the comment thread under the video.

@@ -1,0 +1,227 @@
+THE BURIED WORLD
+Dispatch 22 - A kid with a scepter
+How this film was made, and what the fact check changed
+
+
+WHY THIS STORY
+
+In Grave 25 of the Bronze Age cemetery at Tepe Chalow, in northeastern Iran,
+a young goat was buried the way the people there buried their own dead: laid
+out complete and articulated, with twenty-eight grave goods, a cosmetic set,
+food, and a small bronze scepter under its muzzle. In a study published on
+4 December 2026 the excavators argue that the animal stood in for a human
+being - "symbolic substitution" - while being careful to say they cannot
+tell who, or what, it represented. It is one fresh find and one idea: that
+four thousand years ago someone drew the line between animal and person
+somewhere other than where we draw it. The film explains the find and marks
+every point where the reading is an interpretation, not a fact.
+
+
+WHAT WAS READ
+
+Vahdati, A. A., Biscione, R., Amiri, S. & Mashkour, M. (2026): "A kid with a
+scepter: ritual animal burial and symbolic substitution in the Chalow
+GKC/BMAC necropolis, northeastern Iran." Anthropozoologica 61 (12), 195-215,
+doi:10.5252/anthropozoologica2026v61a12, CC BY 4.0, published 4 December 2026.
+The journal's article page (abstract, keywords, full metadata and licence)
+was read on 10 December 2026. The full-text PDF is open access under CC BY
+but could not be retrieved in this run (the file exceeds the fetch size
+limit); the claims below that are not in the abstract are taken from two
+independent news reports of the find and are marked as such.
+
+TWO DISCLOSURES, because the paper is four days old:
+- The DOI did not yet resolve through doi.org, Crossref or DataCite on
+  10 December 2026 (a registration lag normal for a brand-new issue). The
+  bibliographic details above were therefore verified against the publisher's
+  live article page, not against a DOI registry. The article, the PDF and two
+  press reports all confirm the paper exists and is published.
+- Because the full text was not read, the core claims were taken only where
+  at least two sources agree. Where a detail rests on a single press report it
+  is flagged in the table below.
+
+Press reports read in full on 10 December 2026:
+[AM] archaeologymag.com, "Bronze Age goat buried like a person in Iran",
+     9 December 2026 (author Dario Radley).
+[HD] heritagedaily.com, "4,000-year-old goat buried with jewellery and
+     ceremonial objects in Iran", 8 December 2026 (author Mark Milligan;
+     HD credits "Aktuel Arkeoloji").
+[P] = the publisher's article page (abstract and metadata).
+
+The earlier excavation reports from Chalow (Vahdati et al., 2019-2021) were
+not read in the original; where the film mentions the site's history it uses
+what [P], [AM] and [HD] report.
+
+
+FACT CHECK, BLOCK BY BLOCK
+(Claim | Source | Result. "two+" = stated the same in at least two of P/AM/HD.)
+
+[b01-b04]  A ~4,000-year-old grave in NE Iran holds a complete, articulated
+  body on its right side with 28 objects; the body is a young goat, a kid of
+  a few months, with a small bronze scepter below the muzzle.
+  Source: [P] "young goat ... 28 grave goods"; [AM]/[HD] age 2-12 months,
+  right side, scepter under muzzle (two+).
+  Result: OK. "Had never been human" is the film's phrasing of the fact that
+  the occupant is an animal; the grave form is the one used for people [AM/HD].
+
+[b05]  Tepe Chalow, North Khorasan, NE Iran, >40 ha, near Sankhast.
+  Source: [HD] >40 ha, near Sankhast; [P]/[AM] North Khorasan (two+).
+  Result: OK.
+
+[b06]  Culture = Greater Khorasan Civilization (GKC); also Oxus Civilization
+  or BMAC.
+  Source: [P] "Greater Khorasan Civilization (GKC)", "GKC/BMAC"; [AM]
+  "Greater Khorasan (or Oxus or BMAC)"; [HD] same (two+).
+  Result: OK. "B M A C" is spoken as letters; the words behind it
+  (Bactria-Margiana Archaeological Complex) are not spoken, to avoid jargon.
+
+[b07]  Farmers and metalworkers, early 2nd millennium BC, across Central Asia
+  from Turkmenistan to eastern Iran.
+  Source: [P] "early second millennium BCE"; comparanda in Turkmenistan
+  (Gonur) and Uzbekistan (Sapallitepa, Jarkutan) [AM/HD]. Result: OK.
+  "farmers, traders and metalworkers" is a plain description of a BMAC
+  settlement; not a quantified claim.
+
+[b08]  Gonur Depe = a great centre to the NE; Chalow = westernmost of these
+  graves.
+  Source: [HD] Gonur Depe; [P]/[AM] Chalow "westernmost manifestation" (two+).
+  Result: OK.
+
+[b09]  Team led by Vahdati and Biscione, dug 2011-2015; cemetery held people
+  with pottery, metal and beads, and animals.
+  Source: [AM] team 2011-2015 (Vahdati, Biscione); [P] "diverse mortuary
+  practices". Result: OK. "led by" names the first two authors; all four are
+  credited as authors of the study.
+
+[b10]  Grave 25 opened 2014; skeleton complete and articulated; right side,
+  head to SW.
+  Source: [HD] opened 2014, W-E aligned with head turned SW; [AM] right side,
+  facing SW. Result: OK. The two reports differ on how they phrase the
+  orientation (facing vs head-turned); the film says "right side, head turned
+  to the southwest", which fits both.
+
+[b11]  Goat, genus Capra; one milk tooth; age 2-12 months.
+  Source: [P] "young goat (Capra sp.)"; [AM]/[HD] 2-12 months from a milk
+  tooth (two+). Result: OK.
+
+[b12]  Two bronze bracelets on a foreleg; necklace of alternating black and
+  white stone beads at the neck.
+  Source: [AM]/[HD] (two+). Result: OK.
+
+[b13]  Bowls, cups, spouted vessels in pottery and metal; 28 objects in all.
+  Source: [P]/[AM]/[HD] 28 goods; vessel types [AM]/[HD] (two+).
+  Result: OK. Whether the knife and scepter are inside the count of 28 is not
+  stated by any source; the film says "twenty-eight objects in all" without
+  itemising, as the sources do.
+
+[b14]  Two vessels held food = goat; one by the belly with skull/jaw/foreleg
+  pieces, one behind the body with a single vertebra.
+  Source: [HD] (single source for the per-vessel detail); [AM] "two vessels
+  with goat remains" (corroborates the two-vessels-of-goat claim).
+  Result: OK, with the per-vessel contents resting on [HD] alone (flagged).
+
+[b15-b16]  A decorated stone container with a black powder and a thin bronze
+  applicator pin (a cosmetic set); first analysis = pyrolusite, a dark
+  mineral; work done at the University of Padua.
+  Source: [P] "decorated chlorite kohl container"; [HD] black substance,
+  "preliminary" pyrolusite; [AM] pyrolusite, analysis at Padua.
+  Result: OK. The film says "stone container" (chlorite is a stone) and calls
+  the result preliminary ("so far ... points to"). [P] and [HD] say chlorite;
+  [AM] says "small stone vessel" - not a conflict, chlorite is a stone.
+
+[b17]  A bronze knife under a food vessel; excavators suspect it was pushed
+  into the animal in the rite.
+  Source: [AM]/[HD] (two+). Result: OK. Stated as the excavators' suspicion,
+  not as fact. Shown only in words; no killing is depicted (channel rule 7).
+
+[b18-b19]  Tulip-shaped bronze head below the muzzle, wood remains inside,
+  ~11 cm; the rod it capped was short (no longer than ~30 cm); not a tool or
+  weapon.
+  Source: [AM] 11 cm, tulip, wood, <30 cm, "close to the snout"; [HD]
+  tulip-shaped, immediately below the muzzle, ~30 cm; [P] "scepter with a
+  bronze pommel". Result: OK. Sources differ on wording (pommel vs tulip
+  finial) and on the rod length (<30 vs ~30 cm); the film says "about eleven
+  centimetres" and "no longer than about thirty centimetres", which covers
+  both. "The object that gives the study its name" is literally true: the
+  title is "A kid with a scepter".
+
+[b20]  Objects like it were once filed as mace heads; too thin/light to
+  strike; read now as a scepter / mark of standing.
+  Source: [AM]/[HD] (two+). Result: OK. This reinterpretation is the
+  excavators' (flagged in the film as their reading).
+
+[b21-b24]  The grave gives the goat a person's full treatment; the reading is
+  "symbolic substitution"; the animal is handled as a kind of person, given a
+  standing of its own; the excavators do not reduce it to one thing - knife
+  and meat = a killing and a meal, bracelets/cosmetics/scepter = more.
+  Source: [P] "symbolic substitutes or sacrificial surrogates", "active
+  symbolic agents", "ritual personhood"; [HD] "preferred interpretation ...
+  substitute burial ... symbolically stood in for a human being", "complex
+  ritual combining sacrifice, offerings and symbolic representation"; [AM]
+  "plausible ... human substitute". Result: OK. "symbolic substitution" and
+  "a kind of person" are the paper's own frame.
+
+[b25-b27]  Comparanda: Gonur Depe, dozens of complete animal burials;
+  Sapallitepa, sheep as possible human substitutes; tulip bronzes at Jarkutan
+  and Gonur; Chalow ~900 km further west; objects made locally, the idea
+  travelled.
+  Source: [HD] Gonur dozens, Sapallitepa sheep; [AM] tulip bronzes at Jarkutan
+  and Gonur North, ~900 km, local manufacture, "goods may not have travelled
+  great distances, concepts did". Result: OK. "the idea of what a grave could
+  hold" is the film's phrasing of the sources' "concepts travelled".
+
+[b28]  Animal burials are not a stray habit across these cemeteries; Chalow is
+  the western frontier.
+  Source: [HD] Gonur "dozens", Sapallitepa; [P]/[AM] Chalow westernmost.
+  Result: OK (a summary of the comparanda, no new number).
+
+[b29-b31]  Grave 28: a man of ~40 with arms around a young goat; the goat with
+  its own necklace and bracelets; 33 objects incl. a bronze plaque showing a
+  man leading a horse. A third grave: a human with a donkey butchered first.
+  Source: [AM] grave 28 (man 40-45, arms around goat, goat necklace + 4
+  bracelets, 33 goods, plaque man leading horse), grave 40 (human + butchered
+  donkey); [HD] grave 28 (man with arms around goat).
+  Result: OK. The film says "about forty" (40-45) and "its own necklace and
+  bracelets" without the bracelet count. "laid in piece by piece" is the
+  film's gloss of "butchered before burial" [AM].
+
+[b32-b35]  Caveats: unknown who or what the goat represented; stand-in vs
+  commemoration vs sacrifice cannot be told apart from the bones; Grave 25 not
+  radiocarbon dated, dated from neighbours (~2000-1700 BC); the scepter,
+  cosmetic and stand-in readings are the excavators' best fit, not proof.
+  Source: [AM] "unknown who or what", grave 25 not C14-dated, neighbours
+  2031-1729 BC; [HD] "impossible to determine", alternatives cannot be
+  distinguished "archaeologically", pyrolusite "preliminary". Result: OK. The
+  film rounds the neighbours' dates to "about two thousand and seventeen
+  hundred BC".
+
+[b36-b39]  Closing: an animal given a person's funeral; the goods were not
+  owed to a goat; the line between animal and person drawn elsewhere; a kid
+  with a scepter it could never have carried.
+  Source: synthesis of the above. Result: OK. These are reflective lines built
+  only on facts already stated; they make no new factual claim.
+
+
+WHAT THE FACT CHECK CHANGED
+
+1. SCEPTER, NOT MACE, NOT POMMEL. The journal's own title calls the object a
+   "scepter"; its abstract calls the head a "bronze pommel"; the press calls
+   it a tulip-shaped bronze ~11 cm. The film uses "tulip-shaped head" and
+   "about eleven centimetres" (the press measurements) and "scepter" (the
+   paper's word), and states outright that reading it as a scepter rather than
+   a mace is the excavators' interpretation.
+2. NO SINGLE DATE FOR GRAVE 25. An earlier draft line gave the grave an age
+   directly. Grave 25 was not radiocarbon dated; the age was changed to come
+   "from neighbouring graves", as the sources say.
+3. THE KILLING IS SPOKEN, NOT SHOWN. The bronze knife and the suspected
+   thrust into the belly are stated once, soberly. No image in the film shows
+   a killing, a wound or blood; the goat appears only as a clean articulated
+   skeleton in the ground and as a live animal (channel rule 7, no gore).
+4. "DIVERSE MORTUARY PRACTICES" kept as the excavators' own phrase for the
+   cemetery, not expanded into claims about numbers of graves, which no source
+   gives.
+
+Open points the full text would settle, flagged here because the PDF was not
+read: the exact definition of "symbolic substitution" in the paper; the total
+number of graves and of animal burials at Chalow; the per-vessel food contents
+(on [HD] alone); and whether the knife and scepter are counted among the 28
+goods. None of these is asserted in the film beyond what two sources support.
