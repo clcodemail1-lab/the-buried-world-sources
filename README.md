@@ -86,6 +86,7 @@ version cannot quietly become more certain than the original.
 | 20 | The Colosseum's Famous Inscription Was Only Ever Holes | [sources](dispatch-20-sources.txt) | [method](dispatch-20-method.txt) |
 | 21 | The Stone of Destiny Was Never Returned in One Piece | [sources](dispatch-21-sources.txt) | [method](dispatch-21-method.txt) |
 | 22 | A Goat Was Buried Like a Person, Scepter and All | [sources](dispatch-22-sources.txt) | [method](dispatch-22-method.txt) |
+| 23 | Someone Cursed a Roman Judge, Then Wrote His Name Backwards | [sources](dispatch-23-sources.txt) | [method](dispatch-23-method.txt) |
 
 ## Marking
 
