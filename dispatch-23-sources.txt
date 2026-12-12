@@ -1,0 +1,175 @@
+THE BURIED WORLD - SOURCES
+Dispatch 23 - Someone Cursed a Roman Judge, Then Wrote His Name Backwards
+
+--------------------------------------------------------------------------
+THE SOURCE
+--------------------------------------------------------------------------
+
+One paper carries this film: Alessandra Rocchetti's first edition of a
+Latin curse tablet from Manduria in Apulia, published online on 30 November
+2026 in the Journal of Roman Archaeology (open access, CC BY 4.0).
+dispatch-23-method.txt holds the complete, block-by-block fact-check table.
+
+1. Rocchetti, A. (2026). Cursing a iudex and his associates in a new defixio
+   from Manduria, Apulia (TAM 112992). Journal of Roman Archaeology, First
+   View, 1-19. doi:10.1017/S1047759426101056
+   https://doi.org/10.1017/S1047759426101056
+  -- Source of: the find (tomb no. 444, necropolis of Contrada Scegno, inside
+  the circuit of the town walls, excavated 9 May 1958 in Nevio Degrassi's
+  campaigns of 1955-1960, more than 1,200 tombs); the grave goods; the years
+  in the storerooms of the Museo Archeologico Nazionale di Taranto until
+  2024; the tablet (bluish grey lead, 11.27 x 6.34 cm, letters about
+  0.57 cm, two columns); the transcription (column 1 Q STAEDIVM, M ATIVM,
+  M VIBIVM; column 2, written right to left, the same names plus XEDVI and
+  SVIBIV D); the order of the two columns; the letter forms; reversed writing
+  as a curse technique (Selinunte, Termini Imerese, Athens); the Roman judge
+  in private cases; the families of the Vibii and Atii; the distribution of
+  curse tablets in southern Italy; the proposed date; Manduria's history
+  (around 260 BC under Rome; Livy 27.15.4 for 213 BC).
+
+--------------------------------------------------------------------------
+WHAT THIS FILM DOES NOT CLAIM
+--------------------------------------------------------------------------
+
+- That we know the case, the verdict, or whether the curse was written
+  before or after the trial. The paper leaves all three open.
+- That we know who wrote it, or how the tablet relates to the person buried
+  in tomb 444. No bones were recorded.
+- That the tablet is dated. It carries no date; the early first century BC
+  is an estimate from the letter forms and the names.
+- That the second column was certainly a deliberate, harsher second attempt.
+  The ORDER of the columns is observed (overlap, depth, size); the MOTIVE is
+  Rocchetti's interpretation, offered as a possibility.
+- That the generated images show the real tablet, the real museum or the
+  real site. They show the TYPE of thing described and are labelled on
+  screen. The tablet drawings are schematic, made from the published
+  transcription and measurements, and do not reproduce the paper's figures.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
+DIAGRAM        = drawn in code from the source's text; schematic.
+
+[01]  0:00   RECONSTRUCTION  A small sheet of old lead with scratched capitals
+[02]  0:05   DIAGRAM         Tablet drawing: the second column, backwards, with a fourth name
+[03]  0:11   RECONSTRUCTION  Curse tablets, rolled and flat, in a display case
+[04]  0:18   DIAGRAM         Tablet drawing: column 1, three names, no formula
+[05]  0:22   DIAGRAM         Tablet drawing: column 2 is added
+[06]  0:27   DIAGRAM         The word XEDVI, read backwards: iudex, judge
+[07]  0:29   RECONSTRUCTION  A museum storeroom: shelves of boxes
+[08]  0:36   RECONSTRUCTION  The lead sheet under a desk lamp
+      0:40   INTRO           the channel intro
+[09]  0:51   DIAGRAM         Map: Manduria, about 35 km southeast of Taranto
+[10]  0:58   RECONSTRUCTION  The remains of an ancient town wall
+[11]  1:06   DIAGRAM         Timeline: Manduria under Rome, around 260 BC
+[12]  1:09   DIAGRAM         Timeline: 213 BC, Manduria goes over to Hannibal
+[13]  1:15   RECONSTRUCTION  A 1950s excavation in southern Italian farmland, archive look
+[14]  1:24   RECONSTRUCTION  The stump of the town wall
+[15]  1:29   RECONSTRUCTION  A rock-cut cemetery from the air
+[16]  1:32   RECONSTRUCTION  An empty rectangular grave pit in the bedrock
+[17]  1:38   RECONSTRUCTION  1958: an archaeologist at the edge of a grave pit, archive look
+[18]  1:43   DIAGRAM         Scheme: tomb 444 inside the town walls
+[19]  1:48   RECONSTRUCTION  Grave goods: a Messapian trozzella, cup, lamps, flask
+[20]  1:59   RECONSTRUCTION  An empty grave pit in the bedrock
+[21]  2:04   RECONSTRUCTION  A small lead sheet in the corner of a grave pit
+[22]  2:07   RECONSTRUCTION  An open finds box on a storeroom shelf
+[23]  2:13   RECONSTRUCTION  An aisle of identical storeroom shelves
+[24]  2:16   RECONSTRUCTION  Dust on the lid of an archive box
+[25]  2:23   RECONSTRUCTION  A rescue excavation among olive trees, archive look
+[26]  2:29   RECONSTRUCTION  Finds trays on a storeroom table
+[27]  2:32   RECONSTRUCTION  A conservation laboratory: the lead sheet under examination
+[28]  2:35   DIAGRAM         The publication: Journal of Roman Archaeology, 2026
+[29]  2:46   DIAGRAM         Tablet drawing: 11.27 by 6.34 cm
+[30]  2:50   RECONSTRUCTION  The ragged edge of the lead sheet
+[31]  2:55   RECONSTRUCTION  The crushed, folded-back corner
+[32]  2:59   RECONSTRUCTION  The lead sheet seen flat from the side
+[33]  3:02   DIAGRAM         Tablet drawing: two columns, letters about 0.57 cm high
+[34]  3:07   RECONSTRUCTION  A pointed ancient stylus
+[35]  3:09   DIAGRAM         Tablet drawing: column 1 runs left to right
+[36]  3:13   DIAGRAM         Tablet drawing: three names in column 1
+[37]  3:15   DIAGRAM         The names of column 1
+[38]  3:20   DIAGRAM         Roman first names, abbreviated: Q., M., D.
+[39]  3:29   DIAGRAM         Scheme: the names as grammatical objects
+[40]  3:36   DIAGRAM         Scheme: the verb is never written
+[41]  3:40   DIAGRAM         Tablet drawing: column 2 runs right to left
+[42]  3:44   DIAGRAM         Tablet drawing: column 2 cut across the ends of column 1
+[43]  3:48   DIAGRAM         Scheme: column 2 cut larger and deeper
+[44]  3:50   RECONSTRUCTION  Deep V-shaped cuts in lead
+[45]  3:54   DIAGRAM         The names of column 2, read backwards
+[46]  3:56   DIAGRAM         Comparison: what column 2 adds
+[47]  4:00   DIAGRAM         Tablet drawing: XEDVI, iudex
+[48]  4:05   DIAGRAM         Tablet drawing: Decimus Vibius, the fourth name
+[49]  4:16   RECONSTRUCTION  Hands scratching letters into lead - painting
+[50]  4:19   DIAGRAM         Scheme: Q, D and B in two separate strokes
+[51]  4:27   RECONSTRUCTION  Stiff, angular strokes in lead
+[52]  4:30   RECONSTRUCTION  Hands at work on the lead sheet - painting
+[53]  4:36   DIAGRAM         Tablet drawing: names running right to left
+[54]  4:41   DIAGRAM         Tablet drawing: S, D and B still face the ordinary way
+[55]  4:45   DIAGRAM         Scheme: a true mirror and the writing on the tablet
+[56]  4:48   RECONSTRUCTION  A person alone at night in a Roman town - painting
+[57]  4:56   RECONSTRUCTION  Curse tablets in a museum display
+[58]  5:01   DIAGRAM         Scheme: twisting letters to twist fortune, mind, body
+[59]  5:08   DIAGRAM         Map: Greek curses in Sicily, 5th century BC
+[60]  5:13   DIAGRAM         Map: and in Athens, 4th century BC
+[61]  5:15   RECONSTRUCTION  Hands starting the second column - painting
+[62]  5:22   DIAGRAM         Tablet drawing: a second, stronger pass (Rocchetti's suggestion)
+[63]  5:27   DIAGRAM         Tablet drawing: iudex appears only in the second pass
+[64]  5:30   DIAGRAM         Tablet drawing: the judge and his relative
+[65]  5:34   RECONSTRUCTION  A Roman town basilica, first century BC - painting
+[66]  5:38   DIAGRAM         Scheme: magistrate, official list, iudex
+[67]  5:45   RECONSTRUCTION  A sunlit courtyard of a Roman town - painting
+[68]  5:49   DIAGRAM         Scheme: verdict, money penalty, no appeal in small cases
+[69]  5:55   RECONSTRUCTION  A rolled and pierced curse tablet
+[70]  5:59   DIAGRAM         Scheme: curses before and after a trial
+[71]  6:06   RECONSTRUCTION  A ruined Roman basilica at golden hour
+[72]  6:10   DIAGRAM         Map: the only known curse tablet naming a iudex
+[73]  6:17   DIAGRAM         Map: the Vibii in Apulia
+[74]  6:23   RECONSTRUCTION  A street in a Roman country town - painting
+[75]  6:29   RECONSTRUCTION  The Salento: red earth and olive trees
+[76]  6:31   DIAGRAM         Map: southern Italy, regions
+[77]  6:35   DIAGRAM         Map: Campania 13, Bruttium-Lucania 9
+[78]  6:42   DIAGRAM         Map: Taranto, one Greek tablet
+[79]  6:48   DIAGRAM         Map: Manduria, the first Latin one
+[80]  6:53   DIAGRAM         If the date holds: the earliest phase of Latin curse writing
+[81]  7:00   DIAGRAM         Timeline: Greek curses in Sicily, late 6th century BC
+[82]  7:07   DIAGRAM         Timeline: Oscan curses from the 4th century BC
+[83]  7:12   DIAGRAM         Timeline: Latin from the 2nd century BC, first at Pompeii
+[84]  7:18   DIAGRAM         Map: Apulia, empty or not yet found
+[85]  7:23   DIAGRAM         Quotation: absence of evidence and evidence of absence
+[86]  7:29   RECONSTRUCTION  The lead sheet in close-up
+[87]  7:33   DIAGRAM         No date on the tablet: an estimate
+[88]  7:41   RECONSTRUCTION  A folding stool in an empty colonnade at dusk - painting
+[89]  7:46   RECONSTRUCTION  A quiet Roman street at dusk - painting
+[90]  7:48   RECONSTRUCTION  The empty grave pit
+[91]  7:52   RECONSTRUCTION  Grave goods in shadow
+[92]  7:56   DIAGRAM         Tablet drawing: first one column, then the other
+[93]  8:05   DIAGRAM         Tablet drawing: a possibility, not proof
+[94]  8:08   RECONSTRUCTION  Faint scratches in old lead
+[95]  8:11   RECONSTRUCTION  Hands with a stylus - painting
+[96]  8:18   RECONSTRUCTION  A stylus pressed hard into lead - painting
+[97]  8:21   DIAGRAM         The word XEDVI
+[98]  8:25   RECONSTRUCTION  Roman ruins at dusk
+[99]  8:28   RECONSTRUCTION  The lead sheet, final view
+
+--------------------------------------------------------------------------
+HOW THIS FILM WAS MADE
+--------------------------------------------------------------------------
+
+The narration is synthetic speech. Every still is generated or drawn; none
+of the generated images reproduces the real tablet, the real museum, the
+real site, a figure from the paper, or a real person. The grave appears only
+as an empty rock-cut pit with objects; no human remains are shown. The three
+"archive" images of the excavations are generated, not historical
+photographs. The tablet drawings, maps, timelines and schemes are drawn in
+code from the paper's transcription, measurements and text.
+
+The short channel intro after the opening is a generated film sequence
+(Higgsfield, Happy Wan) with composed music and set lettering.
+
+The opening seconds are built to work without sound, and on-screen text is
+set large for viewers watching on a television.
+
+Corrections and questions: the comment thread under the video.

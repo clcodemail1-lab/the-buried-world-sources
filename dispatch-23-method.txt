@@ -1,0 +1,305 @@
+THE BURIED WORLD
+Dispatch 23 - A curse against a judge, written twice
+How this film was made, and what the fact check changed
+
+
+WHY THIS STORY
+
+In a grave at Manduria, in the heel of Italy, excavators in 1958 found a small
+sheet of lead. It went into a museum storeroom and stayed there, listed but
+unread, until 2024. Published on 30 November 2026, it turns out to be a curse:
+three names scratched the ordinary way, then the same names cut again
+backwards, larger and deeper, with a fourth name added and one word that the
+first pass did not have - iudex, judge. It is the first Latin curse tablet
+securely known from Apulia, and, as far as its editor knows, the only one that
+names its target as a judge. It is one find and one idea: that on eleven
+centimetres of lead you can still see a curse being sharpened while it was
+written. The film explains the tablet and marks every point where the reading
+is an interpretation, not a fact.
+
+
+WHAT WAS READ
+
+Rocchetti, A. (2026): "Cursing a iudex and his associates in a new defixio from
+Manduria, Apulia (TAM 112992)." Journal of Roman Archaeology, First View,
+pp. 1-19. doi:10.1017/S1047759426101056. Open access, CC BY 4.0.
+Read in full (the publisher's HTML full text, all sections and footnotes) on
+12 December 2026. [R] below.
+
+Crossref, queried 12 December 2026, each date field separately:
+  published-online 2026-11-30 · created 2026-11-30 · published-print not set
+  (First View: no volume or issue yet). Type journal-article, author
+  Alessandra Rocchetti, pages 1-19, licence CC BY 4.0. Matches the article.
+
+Nothing else was used for the claims in the film. Where the film gives
+general background that the paper does not state in so many words, the line is
+marked "context" below and kept deliberately general.
+
+
+FACT CHECK, BLOCK BY BLOCK
+(Claim | Source | Result.)
+
+[b01] ~2,000 years ago, heel of Italy; three names scratched into lead, then
+  written again backwards, and a fourth added.
+  Source: [R] date "early 1st c. BCE" proposed (see b43); Col. 1 three names
+  left to right; Col. 2 right to left, same three names plus "iudex" and
+  D. Vibius. Manduria lies in the Salento, Italy's "heel".
+  Result: OK. "Scratched" = incised with a pointed stylus [R].
+
+[b02] Curse tablets are well known in the Roman world; many call on the powers
+  below in long formulas; this one has none, only names.
+  Source: context; [R] contrasts it with SD 82 from Sibari, "a more elaborate
+  formulation, invoking unnamed deities", and calls TAM 112992 "a simple list
+  of personal names, with one individual further identified by a judicial
+  title". Result: OK. The film adds the title in b03.
+
+[b03] On the second pass, beside one name, the writer added "iudex".
+  Source: [R] "The title iudex attached to Marcus Vibius ... absent from
+  Col. 1 and occur only in Col. 2." Result: OK.
+
+[b04] Dug up 1958; in a storeroom, unstudied, until 2024 (66 years).
+  Source: [R] excavated 9 May 1958; "remained unstudied in the storerooms of
+  the Museo Archeologico Nazionale di Taranto until 2024". Result: OK.
+  CORRECTION during the check: first draft said "forgotten"; changed to
+  "sat unread", because [R] says it was "duly recorded".
+
+[b05] Manduria, Apulia, ~35 km southeast of Taranto; a Messapian town.
+  Source: [R] "approximately 35 km southeast of Taranto"; "the site of the
+  ancient Messapian settlement". Result: OK.
+
+[b06] Rome took control around 260 BC; in 213 BC Manduria was among the small
+  towns that sided with Hannibal.
+  Source: [R] "Around 260 BCE, Manduria was incorporated into the domains of
+  Rome"; Livy 27.15.4 via [R]: among "the insignificant towns of the
+  Sallentini" that sided with Hannibal in 213 BCE. Result: OK.
+
+[b07] 1955-1960, Nevio Degrassi, first systematic excavations: walls, ditches,
+  graves.
+  Source: [R] "The first systematic excavations at Manduria were conducted
+  between 1955 and 1960 under the direction of Nevio Degrassi ... circuit
+  walls, defensive ditches, and funerary deposits". Result: OK.
+
+[b08] More than 1,200 tombs; rectangular pits cut into the bedrock; many
+  already disturbed by robbers.
+  Source: [R] "rectangular pit graves ... hewn into the local bedrock"; tombs
+  identified "number more than 1,200" and "many ... had already been affected
+  by earlier clandestine activity". Result: OK.
+
+[b09] 9 May 1958, tomb no. 444, in a cemetery inside the circuit of the walls.
+  Source: [R] "recovered from Tomb no. 444 in the necropolis of Contrada
+  Scegno, situated within the circuit of the city walls ... 9 May 1958".
+  Result: OK.
+
+[b10] Grave goods: Messapian jug with tall wheel-shaped handles (trozzella),
+  small cup, weight, perfume flask (unguentarium), two lamps, clay plate; no
+  bones recorded.
+  Source: [R] "a Messapian trozzella, a small one-handled cup, a fragmentary
+  kotyle, a truncated pyramidal weight, an unguentarium, two lamps, and a
+  small clay plate. Unfortunately, no osteological data are available."
+  Unguentaria = "containers for oils and perfumes" [R]. The trozzella is the
+  Messapian jar with high handles carrying small wheels (context).
+  Result: OK. The kotyle is left out for length. [R] notes the trozzella and
+  weight "may suggest" a woman; the film does not say it (too uncertain for a
+  spoken claim) and instead says we do not know who was buried there.
+
+[b11-b13] A thin irregular lead sheet; recorded; into the Taranto museum
+  storerooms; never analysed, published or mentioned; the area was dug at
+  speed in the 1950s-60s, much of it rescue work on private land; one small
+  sheet was easy to pass over (the film's paraphrase of [R]'s explanation).
+  Source: [R] "Although the object was duly recorded in the archaeological
+  documentation, it has never been analyzed, published, or even mentioned in
+  the scholarly literature on Manduria. This omission is best understood in
+  light of the intensity of archaeological activity in the Mandurian area
+  during the 1950s and 1960s"; "rescue interventions due to the presence of
+  privately owned land". Result: OK.
+
+[b14] In 2024 the museum had it examined; Alessandra Rocchetti, Institute of
+  Classical Studies, London; published end of November 2026.
+  Source: [R] "its examination was commissioned by the museum"; author
+  affiliation "Institute of Classical Studies, University of London";
+  Crossref published-online 2026-11-30. Result: OK.
+
+[b15-b16] Bluish grey lead, ~11 x 6 cm; ragged edges as if torn from a larger
+  sheet; one corner crushed and folded back; back blank; "it shows no sign
+  of being rolled up or folded".
+  Source: [R] "bluish gray lead tablet ... 11.27 x 6.34 cm"; "a sheet torn or
+  detached from a larger panel"; "upper right corner ... compressed and
+  folded back upon itself"; reverse "free from any trace of inscription";
+  "no evidence of deliberate folding or rolling". "Many curse tablets were
+  rolled up or folded shut": context; [R] itself describes the Taranto tablet
+  as folded before deposition. Result: OK.
+  CORRECTION during the check: a draft line "Many curse tablets were rolled
+  up or folded shut" was cut for length; a later draft "It was never rolled
+  up" was weakened to "shows no sign of", because [R] says only that there is
+  "no evidence of deliberate folding or rolling".
+
+[b17] Two columns of capitals, letters ~0.5 cm, narrow pointed tool.
+  Source: [R] "two distinct columns"; "average letter height is
+  approximately 0.57 cm"; "a narrow, pointed stylus". Result: OK.
+
+[b18-b20] Col. 1 left to right, upper left: Q. Staedius, M. Atius, M. Vibius;
+  first names abbreviated with a dot; names in the accusative, the case of an
+  object, with the verb never written.
+  Source: [R] transcription "Q STAEDIVM, M ATIVM, M VIBIVM"; "the praenomen
+  is abbreviated and marked with a medial dot"; "names in Col. 1 are in the
+  accusative case"; lists "under the government of an explicit or implied
+  verb of binding or cursing". Result: OK. The film speaks the names in the
+  nominative form for clarity.
+
+[b21-b23] Col. 2 central, right to left; its final letters overlap Col. 1;
+  larger and deeper letters; Col. 2 came second; it repeats the names.
+  Source: [R] "Col. 2, written from right to left, is positioned more
+  centrally. The final letters of Col. 2 overlap those of Col. 1"; "the
+  letters of Col. 2 are more deeply cut and slightly larger"; "Col. 1 ... was
+  executed prior to Col. 2". Result: OK.
+
+[b24] After M. Vibius the word iudex; a fourth name, D. Vibius, probably a
+  relative, perhaps a brother.
+  Source: [R] transcription Col. 2 "SVIDEATS Q / SVITA M / SVI BIV M / XEDVI /
+  SVIBIV D"; "Decimus Vibius was likely related to Marcus Vibius, possibly as
+  a brother". Result: OK.
+
+[b25-b28] Not a professional; Q, D and B each in two strokes; strokes one at a
+  time, angular; unfamiliar with writing on lead; in the reversed column S, D
+  and B still face the normal way; no hired scribe, the writer literate
+  enough to do it alone.
+  Source: [R] "q, d, and b are executed in two separate strokes, with the
+  rounded elements detached from the main verticals"; "executed in a
+  segmented manner, stroke by stroke"; "limited familiarity with writing on
+  this medium"; "the consonants s, d, and b are nonetheless written in their
+  usual left-to-right orientation"; "Rather than a professional scribe of
+  curse tablets, he appears to have been sufficiently literate to undertake
+  the writing of the text himself." Result: OK. The film does not give the
+  writer a sex ([R] uses "he" generically).
+
+[b29-b30] Reversed or twisted letters as a curse technique to confuse or
+  damage the target's fortune, mind or body; attested in 5th-century BC Greek
+  curses from Sicily and later in 4th-century BC Athens.
+  Source: [R] "inversion, twisting, or deformation of letters, intended to
+  analogically confuse, constrain, or damage the targets' fortune, mind, or
+  body"; "5th-c. BCE curses from Selinunte ... and Termini Imerese ... in
+  Sicily, and later in the 4th-c. BCE curses from Athens". Result: OK.
+
+[b31-b32] The writer began the ordinary way, then broke off and started again
+  in a stronger form; "iudex" and D. Vibius appear only in the second pass.
+  Source: [R] "the curse writer may have abruptly abandoned the initial mode
+  of inscription ... the curser may have recognized an alternative and more
+  potent strategy for intensifying the hostile force of the ritual."
+  Result: OK as Rocchetti's suggestion ("she suggests"); flagged again as an
+  interpretation in b46.
+
+[b33-b34] A judge in a private case: not a trained official, a private
+  citizen, often of high status, chosen by a magistrate from an official
+  list; weighs the facts of one dispute; a loss usually meant a money
+  penalty; generally no appeal in small cases.
+  Source: [R] "Roman judges were thus non-professional private citizens,
+  often drawn from the upper strata of society"; "the magistrate selected the
+  judge from an official list"; "a conviction was typically expressed as a
+  monetary penalty, and there was generally no possibility of appeal,
+  especially in cases considered to be of limited importance".
+  Result: OK.
+
+[b35] Curses against opponents in court are well known from Roman Italy:
+  before a trial (binding the tongue) or after a loss.
+  Source: [R] "a well-attested category of curse tablets from the Italian
+  peninsula, in which issues of justice ... appear to have been a central
+  concern"; "Preventative curses ... binding their speech ... Retaliatory
+  curses ... after an adverse outcome". Result: OK.
+
+[b36] No other known curse tablet calls its target "iudex".
+  Source: [R] "At present, TAM 112992 appears to be the only curse among whose
+  targets is an individual explicitly identified as a iudex."
+  Result: OK, phrased as "Rocchetti knows of no other".
+
+[b37] Vibii and Atii well known in central and southern Italy; at least some
+  of the men named may have been people of standing.
+  Source: [R] "Atius and Vibius are well documented in central and southern
+  Italy"; "Both the gens Vibia and the gens Atia ... included figures of
+  considerable standing"; "at least some of the individuals named ... may
+  have belonged to socially prominent groups". Result: OK.
+  CORRECTION during the check: first draft said "families of standing in
+  southern Italy"; [R] places them in central and southern Italy.
+
+[b38-b39] Apulia has almost no curse tablets; Campania and the regions to its
+  south have more than twenty; until now Apulia had one secure example, a
+  Greek tablet from Taranto.
+  Source: [R] corpus of Sanchez Natalias: "22 examples from Campania and
+  Bruttium-Lucania, 13 from the former and 9 from the latter, whereas Apulia
+  remains strikingly underrepresented"; "the only secure regional
+  comparandum is a Hellenistic Greek curse tablet from Taranto, NGCT
+  125-26". Result: OK.
+
+[b40] First Latin curse tablet securely known from Apulia; if the date is
+  right, in the earliest phase of Latin curse writing in Italy.
+  Source: [R] "the first securely attested curse tablet from Apulia written in
+  Latin"; "If its proposed dating to the early 1st c. BCE is accepted, it
+  belongs to the earliest phase of Latin curse writing in Italy."
+  Result: OK.
+
+[b41] Greek curses in Sicily from the late 6th c. BC; Oscan from the 4th;
+  Latin from the 2nd, the earliest from Pompeii.
+  Source: [R] "Greek examples are attested from the late 6th c. BCE" (Sicily);
+  "curse writing ... is attested in Oscan from the 4th c. BCE"; "Latin curse
+  writing appears considerably later, from the 2nd c. BCE, with the earliest
+  known example coming not from Rome but from Pompeii". Result: OK.
+
+[b42] Quote: an absence of evidence should not be mistaken for evidence of
+  absence.
+  Source: [R] "the absence of evidence should not be mistaken for evidence of
+  absence". Result: OK, spoken as a paraphrase-quote ("she writes").
+
+[b43] No date on the tablet; early 1st c. BC is an estimate from the letter
+  forms and the names.
+  Source: [R] "unlikely to predate the 2nd c. BCE"; dating sought "through the
+  paleographical analysis"; onomastics; "the years 90-89 BCE may be regarded
+  as a plausible terminus post quem"; "proposed dating to the early 1st c.
+  BCE". The only dateable grave good (the unguentarium) gives a broad range
+  from the 3rd c. BCE to the early Imperial period. Result: OK.
+
+[b44-b45] The case, the timing (before or after verdict), the writer, and the
+  link to the person in tomb 444 are unknown.
+  Source: [R] "The limitations of the available evidence make it difficult
+  to reconstruct the precise circumstances that gave rise to the curse";
+  "whether as a means of averting an unfavorable outcome or as a response to
+  an adverse judicial decision"; no osteological data. Result: OK.
+
+[b46] That the second column was a deliberate, harsher second attempt is
+  Rocchetti's interpretation of the order of the cuts.
+  Source: [R] "may have abruptly abandoned"; "may have recognized". Result:
+  OK; the order itself (Col. 1 before Col. 2) is stated by [R] as an
+  observation (overlap, depth, size).
+
+[b47-b49] Closing: a person with lead and a sharp point; three names the
+  ordinary way, then turned around, cut deeper, one word added; the case and
+  verdict are lost, the grudge legible.
+  Source: summary of [R] as above. "Grudge" is the film's word for the hostile
+  intent [R] describes ("hostile force of the ritual"). Result: OK.
+
+
+ON-SCREEN GRAPHICS
+
+Drawn by us from [R]'s published transcription and description (table of
+names, layout of the two columns, measurements). They are schematic and are
+labelled so: our drawings do not reproduce the paper's photographs or its
+drawing (Figs 3-5), which are credited to the author and the Museo
+Archeologico Nazionale di Taranto. The map uses real coordinates and shows
+only places named in [R]; region counts are those of [R].
+
+IMAGES
+
+Every non-graphic image is an AI reconstruction (labelled on screen). No
+photograph of the real tablet, the museum, or the site is shown. The grave
+appears only as an empty rock-cut pit with objects; no human remains appear.
+Generated with nano_banana_pro via Higgsfield; prompts are listed in
+dispatch-23/bilder/katalog.py and PROMPTS.md in the production repository.
+
+The short channel intro after the opening (about ten seconds) is a generated
+film sequence (Higgsfield, Happy Wan, from a generated still of a storeroom)
+with composed music and set lettering; it shows no real place or object.
+
+VOICE AND MUSIC
+
+Narration: ElevenLabs, a synthetic British voice. Music composed for this film
+with ElevenLabs. Sound effects from licensed libraries (Sonniss GDC bundles).
+
+Corrections are welcome and will be made out loud.
