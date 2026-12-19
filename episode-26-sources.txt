@@ -1,0 +1,234 @@
+THE BURIED WORLD
+Episode 26 - The Phaistos Disc: Why 241 Signs Can't Be Read
+
+Full source list
+
+Last updated 19 December 2026
+
+
+SOURCES AND LIMITS
+
+This film is about one find: the stamped clay disc that came out of the
+ground at Phaistos, on Crete, on the evening of 3 July 1908. It does not
+offer a reading. It asks why none of the many published readings can be
+proved, and what a real decipherment would need.
+
+The spine of the film is the first publication of the find (Pernier 1909)
+and Evans's account of the same year, both read in the page scans, and the
+specialist literature listed below. The companion file folge-26-method.txt
+(published as episode-26-method.txt) holds the complete fact-check table,
+block by block, and a list of everything we could not verify.
+
+Where the evidence is open, the film says so out loud: the disc has no
+laboratory date; nobody is named as its finder; the accusation of forgery
+is reported from its author's own follow-up note and from the press,
+because the main article could not be opened; several of the readings are
+taken from a secondary list; and the two recent papers at the end (2018 and
+December 2026) are presented with their author's own caution.
+
+
+THE PUBLICATIONS
+
+1. Pernier, L. (1909). Il disco di Phaestos con caratteri pittografici.
+  Ausonia 3 (volume dated 1908), 255-302, plates IX-XIII. Public domain.
+  https://archive.org/details/ausonia03sociuoft  Read: page scans.
+  -- Source of: the find (evening of 3 July 1908, room 8, 0.55 m above the
+  rock, on its edge, the Linear A tablet beside it); the counts; the 45
+  stamps; his conclusion that the disc had fallen from an upper storey.
+
+2. Evans, A. J. (1909). Scripta Minoa I. Oxford. pp. 22-28, 273-293,
+  Table XXIV, Plates XII-XIII. Public domain.
+  https://archive.org/details/scriptaminoawrit01evanuoft  Read: page scans.
+  -- Source of: the sign numbers 1-45; "about 1600 B.C."; "a printed
+  inscription"; the suspicion of an Anatolian origin.
+
+3. Duhoux, Y. (2000). How Not to Decipher the Phaistos Disc: A Review.
+  American Journal of Archaeology 104(3), 597-600. doi:10.2307/507232.
+  Read: full text (open repository copy).
+  -- Source of: the size of the sign set and what it implies; Barber's
+  minimum of about 225 signs (Barber 1974, as reported there); the date
+  range; "suggested decipherments are legion".
+
+4. Palaima, T. G. (2017). Emmett L. Bennett, Jr., Michael G. F. Ventris,
+  Alice E. Kober, Cryptanalysis, Decipherment and the Phaistos Disc. In
+  Aegean Scripts (Incunabula Graeca 105), vol. 2, 771-788. Read: author's PDF.
+  -- Source of: Kober's judgement of 1948; the reading direction; the
+  Linear B material available to the decipherers.
+
+5. Baldacci, G. (2021). The Phaistos Disk - An Enigmatic Artifact in its
+  Cultural Context. The Ancient Near East Today 9(11). Read: archived copy.
+  -- Source of: the date around 1750 BC from recent fieldwork; the comb sign
+  on the bowl and the sealing; the stamped pottery; the argument for
+  authenticity from context.
+
+6. Militello, P. M., and Buscemi, F. (2015). Annuario della Scuola
+  Archeologica di Atene 93, 255-304. Read: publisher's offprint.
+
+7. Davis, B. (2018). The Phaistos Disk: A New Way of Viewing the Language
+  Behind the Script. Oxford Journal of Archaeology 37(4), 373-410.
+  doi:10.1111/ojoa.12151. Read: abstract and the 2026 paper's summary.
+
+8. Davis, B. (2026). Syllabotactic Investigation into the Text on the
+  Phaistos Disk. Annual of the British School at Athens, First View.
+  doi:10.1017/S0068245426100446. Open access. Read: abstract, section 1,
+  conclusion.
+
+9. Giorgi, F. M., and Baldacci, F. (2026). A Cryptanalytic Test of the
+  Phaistos Disc as a Protein Sequence. Cryptography 10(4), 60.
+  doi:10.3390/cryptography10040060. Read: abstract only.
+
+10. Eisenberg, J. M. (2008). The Phaistos Disk: A 100-Year-Old Hoax?
+  Addenda, Corrigenda, and Comments. Minerva, Sept/Oct 2008, 15-16. The
+  main article (July/August 2008) could not be opened.
+
+11. Heraklion Archaeological Museum, exhibit page "The Phaistos Disc".
+  https://heraklionmuseum.gr/en/exhibit/the-phaistos-disc/
+
+Further items (press, reference works, and papers known only from their
+abstracts) are listed in the method file.
+
+
+THE IMAGES
+
+Every view of the disc and its signs in this film is a reproduction printed
+in 1909: plates, figures and pages from Pernier's publication and from
+Evans's Scripta Minoa I, both in the public domain, taken from the Internet
+Archive scans. They are shown without any AI marking and are listed below
+as PHOTOGRAPH with work and plate. No modern photograph of the disc is used.
+
+The site, the excavation of 1908, the workshops, laboratories and libraries
+are AI reconstructions, labelled on screen with the EU marking and "AI
+RECONSTRUCTION". None of them shows a real find, and none shows the disc's
+signs: where a reconstruction shows the disc, it is crusted with earth, and
+where it shows stamps, their faces are turned away.
+
+The maps, charts and diagrams are drawn in code; they are our own
+simplified schematics. No diagram redraws a sign of the disc: signs stand
+as plain squares. The maps carry no real coastline and say so.
+
+
+WHAT THE FILM DOES NOT CLAIM
+
+- That the disc has been read, by anyone.
+- That it can never be read. More text of the same kind would change that.
+- That it was tested and found genuine in a laboratory. Its authenticity is
+  argued from context and comparison.
+- Who found it. The first publication names nobody.
+- That the disc is the first printing.
+- That the disc and Linear A are proven to record the same language.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+PHOTOGRAPH     = reproduction printed in 1909, public domain; no AI marking.
+RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
+DIAGRAM        = drawn in code from the sources; schematic.
+
+[01]  0:00   RECONSTRUCTION  An excavation on a rocky hillside in Crete at dusk, seen from a little distance - reconstruction painting
+[02]  0:08   PHOTOGRAPH      Pernier 1909, Tav. XII: the disc, face A
+[03]  0:17   RECONSTRUCTION  A scholar's desk in a dim study, seen from above at an angle - reconstruction
+[04]  0:24   PHOTOGRAPH      Pernier 1909, Tav. XII: the disc, face A, detail of the stamped signs
+[05]  0:35   DIAGRAM         Question card: why can nobody read it? 241 signs, 45 stamps, 1 text
+[06]  0:38   PHOTOGRAPH      Evans 1909, Plate XIII: the disc, face B
+[07]  0:56   DIAGRAM         Schematic map of Crete: Phaistos and Knossos
+[08]  1:06   RECONSTRUCTION  A young archaeologist in a pale linen suit and straw hat standing on a low ruined wall with a notebook - reconstruction painting
+[09]  1:14   PHOTOGRAPH      Pernier 1909, Tav. IX,1: the building where the disc was found, from the west
+[10]  1:23   PHOTOGRAPH      Pernier 1909, Fig. 1: plan of the find-spot after the 1908 excavation, room 8
+[11]  1:31   DIAGRAM         Section through room 8: the disc on its edge, about 55 cm above the rock (after Pernier 1909)
+[12]  1:41   RECONSTRUCTION  Close view into a small trench of dark ashy earth - reconstruction painting
+[13]  1:48   PHOTOGRAPH      Pernier 1909, Fig. 10: the Linear A tablet fragment found beside the disc
+[14]  1:58   RECONSTRUCTION  Macro photograph on a grey padded foam tray - reconstruction
+[15]  2:03   PHOTOGRAPH      Pernier 1909, p. 261: the sentence that reports the find
+[16]  2:15   DIAGRAM         Diagram: fallen from an upper storey into loose fill (Pernier's conclusion)
+[17]  2:25   PHOTOGRAPH      Pernier 1909, Tav. X,2: the room of the disc and the adjacent cists, from the south-east
+[18]  2:35   RECONSTRUCTION  Dozens of broken pieces of plain and dark-painted ancient pottery laid out in neat rows on a long table covere - reconstruction
+[19]  2:45   DIAGRAM         Timeline of the published dates: about 1750 BC, 1700-1650 BC, about 1600 BC
+[20]  3:00   DIAGRAM         The disc to scale: 158-165 mm across, 16-21 mm thick
+[21]  3:13   RECONSTRUCTION  Close view of two strong hands pressing a ball of fine wet pale clay flat into a thick round cake on a worn wo - reconstruction painting
+[22]  3:20   DIAGRAM         Moving diagram: a spiral line, then cross-strokes that make boxes (schematic)
+[23]  3:29   PHOTOGRAPH      Pernier 1909, Tav. XIII: the disc, face B, detail: signs in their boxes
+[24]  3:36   RECONSTRUCTION  A row of small slender punches lying on a strip of coarse linen on a wooden bench - reconstruction painting
+[25]  3:45   DIAGRAM         Count card: 45 signs, 241 impressions (242 with one lost), 61 boxes
+[26]  3:57   PHOTOGRAPH      Evans 1909, Table XXIV: the signs numbered 1 to 45
+[27]  4:07   PHOTOGRAPH      Evans 1909, Table XXIV, detail
+[28]  4:15   DIAGRAM         Bars: plumed head 19 times, shield 17 times, nine signs once each
+[29]  4:28   PHOTOGRAPH      Pernier 1909, Tav. XII: the disc, face A, detail
+[30]  4:33   PHOTOGRAPH      Evans 1909, Fig. 129: drawing of face B, detail
+[31]  4:39   DIAGRAM         Diagram: the line with five dots at the rim, read as start or as end
+[32]  4:48   DIAGRAM         Moving diagram: reading direction in 1909 and today (schematic)
+[33]  5:00   PHOTOGRAPH      Evans 1909, Fig. 128: drawing of face A
+[34]  5:12   PHOTOGRAPH      Evans 1909, p. 24: 'It is in fact a printed inscription.'
+[35]  5:18   RECONSTRUCTION  Inside a fifteenth-century printing workshop - reconstruction painting
+[36]  5:22   PHOTOGRAPH      Pernier 1909, p. 255: title of the publication
+[37]  5:33   RECONSTRUCTION  Close view - reconstruction painting
+[38]  5:40   RECONSTRUCTION  A long aisle in a museum storeroom - reconstruction
+[39]  5:49   DIAGRAM         Schematic of the Arkalochori axe: 15 signs in 3 columns
+[40]  5:59   DIAGRAM         Text card: a resemblance, not proof of one script
+[41]  6:07   DIAGRAM         Schematic map of Crete: Phaistos, Knossos, Arkalochori, Malia
+[42]  6:15   DIAGRAM         Diagram: the comb sign on the disc, a bowl and a clay sealing (schematic, not a drawing of the sign)
+[43]  6:27   RECONSTRUCTION  Three delicate thin-walled Bronze Age pottery cups and several sherds of the same ware on a grey padded tray - reconstruction
+[44]  6:35   RECONSTRUCTION  Ruined storerooms of a Bronze Age palace - reconstruction
+[45]  6:41   DIAGRAM         Schematic: Crete and south-west Anatolia, Evans's suspicion of 1909
+[46]  6:53   RECONSTRUCTION  A plain fragment of fired reddish clay lying under the lens of a stereo microscope on a laboratory bench - reconstruction
+[47]  7:01   DIAGRAM         Number card: by 1911, read as Greek twice
+[48]  7:13   DIAGRAM         List of readings: Greek, Semitic, Luwian, a game board
+[49]  7:23   RECONSTRUCTION  A dark lecture theatre seen from the back rows - reconstruction
+[50]  7:31   DIAGRAM         Text card: not wrong; unproven and unprovable (paraphrase)
+[51]  7:42   PHOTOGRAPH      Evans 1909, Fig. 129: drawing of face B
+[52]  7:51   RECONSTRUCTION  A heap of unopened plain paper envelopes and thick parcels tied with string spilling across an old wooden desk - reconstruction
+[53]  8:02   DIAGRAM         Number card: 45 different signs
+[54]  8:05   DIAGRAM         Scale: alphabet, syllabary, word-signs, with the disc at 45
+[55]  8:15   DIAGRAM         Diagram: a syllabary; Linear B in a text this short, about 50 signs
+[56]  8:25   DIAGRAM         Grid: 45 signs seen, 10 to 15 never needed
+[57]  8:31   PHOTOGRAPH      Evans 1909, Fig. 128: drawing of face A, detail
+[58]  8:39   PHOTOGRAPH      Pernier 1909, Tav. XI: the disc just freed of its crust
+[59]  8:46   DIAGRAM         Diagram: a short text fits many solutions, a long text only one
+[60]  8:55   DIAGRAM         Moving bars: minimum about 225 signs (Barber 1974), the disc 241
+[61]  9:08   DIAGRAM         Balance: not enough to prove, not enough to disprove
+[62]  9:18   DIAGRAM         Dot field: about 1,800 Linear B inscriptions from Knossos and more than 600 tablets from Pylos, against one disc
+[63]  9:31   RECONSTRUCTION  Wooden drawers in a museum archive pulled half open - reconstruction
+[64]  9:37   DIAGRAM         Diagram: the Rosetta Stone's three texts against the disc's one
+[65]  9:49   RECONSTRUCTION  A woman scholar in the 1940s seen from behind at a plain desk in a small room at night - reconstruction painting
+[66]  10:04  DIAGRAM         Diagram: signs mapped to a chain of amino acids (Giorgi and Baldacci 2026)
+[67]  10:16  RECONSTRUCTION  A woolly mammoth walking alone across a wide frozen steppe under a pale sky - reconstruction painting
+[68]  10:31  PHOTOGRAPH      Evans 1909, Plate XII: the disc, face A
+[69]  10:40  RECONSTRUCTION  An editor's desk in a book-lined office - reconstruction
+[70]  10:51  PHOTOGRAPH      Pernier 1909, Tav. XI, detail of the edge
+[71]  11:03  RECONSTRUCTION  Inside a dating laboratory lit by dim red safelight - reconstruction
+[72]  11:14  RECONSTRUCTION  A museum gallery after closing - reconstruction
+[73]  11:27  RECONSTRUCTION  A present-day excavation trench beside ancient limestone walls - reconstruction
+[74]  11:30  DIAGRAM         Moving timeline: 1908 the disc, 1955 the sealing, 1965 the bowl
+[75]  11:43  DIAGRAM         Moving timeline, second stage: stamped pottery excavated 1950-1966
+[76]  11:55  RECONSTRUCTION  A reading desk in a university library with a few thin plain-covered journal issues and an open notebook with - reconstruction
+[77]  12:04  DIAGRAM         Text card: accepted as genuine from context and comparison, not from a laboratory
+[78]  12:15  RECONSTRUCTION  A single reader seen from behind at a long table in a large quiet reading room - reconstruction
+[79]  12:22  PHOTOGRAPH      Pernier 1909, Fig. 10: the Linear A tablet fragment, side A
+[80]  12:30  DIAGRAM         Diagram: which signs begin a word, end it, stand side by side
+[81]  12:37  DIAGRAM         Diagram: the disc and Linear A, the same language? (Davis 2018)
+[82]  12:51  DIAGRAM         Text card: experimental sound values, not a proof, not a translation (Davis 2026)
+[83]  13:07  RECONSTRUCTION  The ruins of a Bronze Age palace on a ridge at golden hour - reconstruction
+[84]  13:16  DIAGRAM         Text card: not a new idea - more text
+[85]  13:22  RECONSTRUCTION  Close view of an archaeologist's hands with a soft brush clearing dry earth from the curved edge of a plain fr - reconstruction
+[86]  13:34  RECONSTRUCTION  The same small sunken stone room on the Cretan hillside after dark, empty now - reconstruction painting
+[87]  13:37  PHOTOGRAPH      Pernier 1909, Tav. IX,2: the building from the east
+[88]  13:44  PHOTOGRAPH      Pernier 1909: the disc (Tav. XIII) and the tablet found beside it (Fig. 10)
+[89]  13:53  PHOTOGRAPH      Evans 1909, Fig. 11a: the disc, face A
+
+
+WHAT THE IMAGES ARE
+
+Of the 89 shots, 25 are reproductions printed in 1909 (Pernier, Ausonia 3;
+Evans, Scripta Minoa I), public domain, shown as they were printed and
+without AI marking. The 28 generated shots - the site, the excavation of
+1908, workshops, laboratories, libraries - are AI reconstructions of scenes
+of the kind, not published photographs and not a protected site or museum
+image. They are marked on screen with the EU marking in the first fifteen
+seconds and with an "AI RECONSTRUCTION" label on every such shot.
+
+The 36 diagrams are drawn in code from the sources above. They are our own
+simplified schematics; the maps carry no real coastline and say so, and no
+diagram redraws a sign of the disc.
+
+Corrections are welcome and will be made out loud.

@@ -47,6 +47,7 @@ why, rather than quietly absorbing it.
 | 23 | The Footprints That Were Too Old to Exist | [sources](episode-23-sources.txt) | [method](episode-23-method.txt) |
 | 24 | Stonehenge's Altar Stone Isn't Welsh. Nobody Can Find the Quarry. | [sources](episode-24-sources.txt) | [method](episode-24-method.txt) |
 | 25 | Batavia Shipwreck: The Graves That Don't Match the Massacre | [sources](episode-25-sources.txt) | [method](episode-25-method.txt) |
+| 26 | The Phaistos Disc: Why 241 Signs Can't Be Read | [sources](episode-26-sources.txt) | [method](episode-26-method.txt) |
 
 ## Explainers
 

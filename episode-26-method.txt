@@ -1,0 +1,320 @@
+HOW THIS FILM WAS MADE - The Buried World, Episode 26
+"The Phaistos Disc" - Phaistos, Crete
+
+This film is about one find: the stamped clay disc found at Phaistos on the
+evening of 3 July 1908, and the question of why it has never been read.
+
+PICTURES. This film mixes three kinds of image, and the sources file says
+which is which, shot by shot. (1) Real historical reproductions, shown without
+the AI mark: plates, figures and pages from L. Pernier's publication of the
+find (Ausonia 3, 1909) and from A. J. Evans, Scripta Minoa I (1909), both
+public domain, taken from the Internet Archive scans. No modern photograph
+of the disc is used: every view of the disc and its signs in this film is a
+reproduction printed in 1909. (2) AI reconstructions, labelled on screen (EU marking, "AI
+RECONSTRUCTION"): the site, the excavation of 1908, people at work. None of
+them shows a real find; no AI image in this film shows the disc's signs.
+(3) Maps and diagrams drawn in code, our own simplified schematics; five of
+them move (the spiral, the reading direction, two bars, the timeline). The
+moving versions are rendered from the same drawing code and end on the
+still diagram.
+
+SOURCE HIERARCHY. Two primary publications were read in the page scans:
+- L. Pernier, "Il disco di Phaestos con caratteri pittografici", Ausonia 3
+  (volume dated 1908, published 1909), pp. 255-302, plates IX-XIII.
+  https://archive.org/details/ausonia03sociuoft
+- A. J. Evans, Scripta Minoa I (Oxford 1909), pp. 22-28, 273-293, Table XXIV,
+  Plates XII-XIII. https://archive.org/details/scriptaminoawrit01evanuoft
+Specialist literature read in full or in the relevant part:
+- Y. Duhoux, "How Not to Decipher the Phaistos Disc: A Review", American
+  Journal of Archaeology 104(3), 2000, 597-600, doi:10.2307/507232 (open
+  access copy, UCLouvain repository). Crossref: published-print 2000-07-01,
+  published-online not set, created 2007-02-07.
+- T. G. Palaima, "Emmett L. Bennett, Jr., Michael G. F. Ventris, Alice E.
+  Kober, Cryptanalysis, Decipherment and the Phaistos Disc", in Aegean Scripts
+  (Incunabula Graeca 105, Rome 2017), vol. 2, 771-788 (author's PDF).
+- G. Baldacci, "The Phaistos Disk - An Enigmatic Artifact in its Cultural
+  Context", The Ancient Near East Today 9(11), 2021 (ASOR; read in the
+  Internet Archive copy of 25 August 2023, the live page is gone).
+- G. Baldacci, "The Phaistos Disc", in Writing from Invention to Decipherment
+  (Oxford 2024), 155-170, doi:10.1093/oso/9780198908746.003.0009. ABSTRACT
+  ONLY. Crossref: published-print 2024-09-26, created 2024-10-24.
+- P. M. Militello and F. Buscemi, Annuario della Scuola Archeologica di Atene
+  93 (2015), 255-304 (publisher's offprint).
+- B. Davis, "Syllabotactic Investigation into the Text on the Phaistos Disk",
+  Annual of the British School at Athens, First View, 1-34,
+  doi:10.1017/S0068245426100446 (open access). Abstract, section 1,
+  conclusion read. Crossref: published-online 2026-12-02, published-print not
+  set, created 2026-12-02. And his earlier paper, Oxford Journal of
+  Archaeology 37(4), 2018, 373-410, doi:10.1111/ojoa.12151 (metadata and the
+  2026 paper's summary of it; the 2018 text itself was not read).
+- F. M. Giorgi and F. Baldacci, "A Cryptanalytic Test of the Phaistos Disc as
+  a Protein Sequence", Cryptography 10(4), 60, 2026,
+  doi:10.3390/cryptography10040060. ABSTRACT ONLY. Crossref:
+  published-online 2026-08-19, created 2026-08-19.
+- M. Ventris and J. Chadwick, Documents in Mycenaean Greek (Cambridge 1956),
+  pp. 10-11.
+- J. M. Eisenberg, "The Phaistos Disk: A 100-Year-Old Hoax? Addenda,
+  Corrigenda, and Comments", Minerva, Sept/Oct 2008, 15-16.
+- Heraklion Archaeological Museum, exhibit page "The Phaistos Disc",
+  https://heraklionmuseum.gr/en/exhibit/the-phaistos-disc/
+- Press: D. Alberge, "Phaistos Disc declared as fake by scholar", The Times,
+  12 July 2008 (archived copy). Biblical Archaeology Society, "Phaistos Disk
+  Deciphered? Not Likely, Say Scholars", 2014, with signed statements by
+  T. G. Palaima and B. Davis.
+- Dizionario Biografico degli Italiani 82 (2015), "Pernier, Luigi".
+All pages were accessed on 19 December 2026. The working dossier with the
+key sentence for every line is quellen/DOSSIER.md in the production folder.
+
+WHAT WE COULD NOT VERIFY.
+- Eisenberg's main article (Minerva, July/August 2008, pp. 9-24) could not
+  be opened. His arguments are given from his own follow-up note in the next
+  issue and from The Times. If the main article says something different,
+  the film is wrong on that point.
+- P. Hnila, "Notes on the Authenticity of the Phaistos Disk", Anodos 9
+  (2009), 59-66: abstract only.
+- The readings of 1911 (G. Hempl; F. M. Stawell), the Semitic reading
+  (K. Aartun 1992), the Luwian reading (Achterberg, Best, Woudhuizen and
+  others) and the game-board proposal (H. Whittaker 2005) are taken from
+  Wikipedia's list of decipherment claims, not from the publications. SECONDARY.
+- That the meaning of the oblique strokes is unknown, and the frequency of
+  the shield sign (17), rest on Wikipedia's transcription; the count of 19
+  for the plumed head is confirmed by Giorgi and Baldacci 2026 (abstract).
+- Who first established the rim-to-centre reading direction (usually
+  credited to A. Della Seta, 1909): secondary only, so the film names nobody.
+  That the direction is settled, and why (overlapping impressions, noted by
+  M. Ventris in 1940), is from Palaima 2017, pp. 783-784.
+- The year the Arkalochori axe was found (1934 in Wikipedia): not confirmed;
+  the film says "in the 1930s".
+- A statement by the museum or the Greek authorities on thermoluminescence
+  testing: none found. The refusal is known only from Eisenberg, as reported
+  by The Times, and the film says so.
+- A published analysis of the disc's clay: none found, in either direction.
+- Not in the dossier and stated from general reference knowledge: the first
+  names of Elizabeth (E. J. W.) Barber and Duncan Mackenzie; that Linear B
+  was deciphered in 1952 and is Greek; that John Chadwick worked with
+  Ventris on it. That Linear A is undeciphered is from the abstract of Davis
+  2018 (B. Davis, University of Melbourne). Barber 1974 (Archaeological
+  Decipherment) and Kober 1948 (AJA 52) were not read; they are cited as
+  reported by Duhoux 2000 and Palaima 2017.
+- Pronunciations of Greek and Italian names are our own approximations.
+
+WHAT THE FILM DOES NOT CLAIM. It does not say the disc has been read, by
+anyone. It does not say it can never be read. It does not say the disc was
+tested and found genuine in a laboratory; its authenticity is argued from
+context. It does not name the person who found it. It does not say the disc
+is the first printing. It does not say the disc and Linear A are proven to
+record the same language.
+
+Checked on 2026-12-19.
+
+====================================================================
+FACT TABLE - Blocks | Claim | Source | Result
+====================================================================
+
+[b01,b86]
+  Claim : Found on the evening of 3 July 1908 at Phaistos
+  Source: Pernier 1909, p. 261: "la sera del 3 luglio 1908" (read in the
+          page scan). Militello and Buscemi 2015, p. 255; museum page.
+  Result: OK.
+
+[b02,b25]
+  Claim : 241 signs; 242 with one that flaked away; 45 different signs;
+          61 groups, 31 + 30
+  Source: Pernier 1909, p. 287 (123 + 118 signs, 31 + 30 groups); Evans
+          1909, p. 274 ("total number of characters is thus 241"); Duhoux
+          2000, p. 597; museum page. 242: Baldacci 2021; Giorgi and
+          Baldacci 2026. Destroyed sign: Pernier 1909, pp. 271-272.
+  Result: OK. Both counts are spoken. The exact reason for the difference
+          (one destroyed sign on face A, and the count for face B) is our
+          reconstruction, so the film says only "if you add one that
+          flaked away".
+
+[b03,b47-b52]
+  Claim : Dozens of published readings, mutually incompatible; Greek twice
+          by 1911; Semitic, Luwian, Greek again, a game board; 2014 reading
+          as a prayer to a mother goddess on Linear B values; specialists:
+          unproven and unprovable; Chadwick's request
+  Source: Duhoux 2000, p. 597 ("Suggested decipherments are legion";
+          Chadwick 1999 quoted there). Wikipedia list of claims (38 entries
+          by our count) for 1911, Semitic, Luwian, game board: SECONDARY.
+          2014: Biblical Archaeology Society 2014, statements by Palaima
+          and Davis.
+  Result: OK with the secondary items marked above. "Dozens" instead of a
+          number, because no authoritative count exists. Chadwick is
+          paraphrased, not quoted.
+
+[b04,b23,b38]
+  Claim : Signs stamped into wet clay, one stamp per sign, 45 stamps; no
+          second text in this script
+  Source: Pernier 1909, pp. 272, 279 ("quarantacinque punzoni"); Evans
+          1909, p. 274; Duhoux 2000, p. 597 ("the script on the disc seems
+          unique"); Baldacci 2021.
+  Result: OK.
+
+[b07-b08]
+  Claim : Italian mission at Phaistos since 1900; Pernier directing in the
+          field, aged 33, in place of Federico Halbherr
+  Source: Pernier 1909, p. 262 (trial trench of 1900); Evans 1909, p. 22;
+          Baldacci 2021; Dizionario Biografico degli Italiani (born Rome,
+          23 November 1874; led the mission 1906-1909 in Halbherr's place).
+  Result: OK. The biography was read through a summarising fetch, not the
+          raw page. Age is our arithmetic.
+
+[b09-b14]
+  Claim : Building off the north-east corner, at most an annexe; room 8
+          beside plaster-lined cists; near the north-west corner, c. 0.55 m
+          above the rock; dark earth with ash, charcoal, sherds; on edge,
+          tilted north, rosette face up; Linear A tablet fragment a few
+          centimetres to the south-east; obsidian flake, a few cattle
+          bones, some burnt
+  Source: Pernier 1909, pp. 255, 261, 265 (p. 261 read in the page scan);
+          Evans 1909, p. 273; Duhoux 2000, p. 598 (south-east).
+  Result: OK.
+
+[b15]
+  Claim : Pernier names no finder; found during an evening inspection by
+          the local foreman
+  Source: Pernier 1909, p. 261 ("si e rinvenuto un disco"); Baldacci 2021.
+  Result: OK. The foreman's name circulates only in Wikipedia and press
+          and is not used. The story that Pernier was asleep is unsourced
+          hearsay printed by the forgery accuser and is not used.
+
+[b16-b17]
+  Claim : Not a trodden floor; fallen from an upper storey (Pernier);
+          trial trench of 1900; later sherds intruded
+  Source: Pernier 1909, pp. 261-262; Evans 1909, p. 273; Baldacci 2021.
+  Result: OK.
+
+[b18-b19]
+  Claim : Dated by pottery; Pernier: end of the first palace; Evans "about
+          1600 B.C."; recent fieldwork about 1750 BC; museum 1700-1650; no
+          laboratory date published
+  Source: Pernier 1909, p. 265; Evans 1909, p. 273; Baldacci 2021
+          (fieldwork by Militello, 2013 and 2015); museum page. Duhoux 2000
+          gives 1850-1600 for the deposition.
+  Result: OK. "No laboratory date published" = none reported in anything
+          we read.
+
+[b20-b22]
+  Claim : 158-165 mm across, 16-21 mm thick; hand-made, fine clay, fired
+          on purpose; spiral line incised first; cross-strokes divide groups
+  Source: Pernier 1909, pp. 271-272; Baldacci 2021.
+  Result: OK. "About two centimetres" rounds 16-21 mm.
+
+[b24]
+  Claim : Stamp material unknown; Pernier wood or ivory, Evans metal,
+          specialists today metal
+  Source: Pernier 1909, p. 278; Evans 1909, p. 274; Baldacci 2021.
+  Result: OK.
+
+[b26-b28]
+  Claim : Evans's numbering 1-45; later names; labels, not identifications;
+          plumed head 19 times always at one end of a group; shield 17;
+          nine signs once
+  Source: Evans 1909, Table XXIV, p. 276; Unicode character names
+          U+101D0-101FC; Eisenberg 2008 ("the breast or helmet"); Giorgi
+          and Baldacci 2026 (19, always group-initial); Duhoux 2000, p. 599
+          (nine signs once). Shield 17: Wikipedia transcription, recounted.
+  Result: OK.
+
+[b29-b32]
+  Claim : Corrections after stamping; oblique strokes of unknown meaning;
+          five dots as start (Pernier: end); direction first read outwards,
+          now rim to centre
+  Source: Duhoux 2000, p. 597; Pernier 1909, pp. 273-274; Evans 1909,
+          p. 24; museum page.
+  Result: OK. Evans's own drawing of face A shows four dots, not five
+          (Duhoux 2000, p. 597); where that drawing is on screen it is
+          shown as his drawing, not as a record of the dots.
+
+[b33]
+  Claim : Repeated groups like a refrain; museum suggests hymn or
+          incantation
+  Source: Museum page; Pernier 1909, p. 287.
+  Result: OK, marked in the narration as inference.
+
+[b34-b37]
+  Claim : Evans: "a printed inscription"; Pernier named Gutenberg and
+          limited the comparison himself; Duhoux: closer to typewriting
+  Source: Evans 1909, p. 24; Pernier 1909, pp. 278-279; Duhoux 2000, p. 597.
+  Result: OK. Evans is quoted (public domain); Pernier and Duhoux are
+          paraphrased.
+
+[b39-b44]
+  Claim : Arkalochori axe, 15 signs in three columns, resemblance not
+          identity; Malia block 1937; comb sign on a bowl and a sealing
+          from Phaistos; stamped fine ware matches six signs
+  Source: Duhoux 2000, pp. 597, 599; Daidalika project pages (find data
+          only); Baldacci 2021 (bowl F 4718, sealing CMS II.5 no. 246).
+  Result: OK.
+
+[b45-b46]
+  Claim : Evans suspected south-west Anatolia; Mackenzie: clay not Cretan;
+          no clay analysis found; today treated as Minoan
+  Source: Evans 1909, pp. 24, 274; Duhoux 2000, p. 597.
+  Result: OK; "we found no published analysis" is spoken as our finding.
+
+[b54-b58]
+  Claim : 45 signs: too many for an alphabet, too few for word-signs;
+          syllabary; Linear B would show about 50 in a text this long; full
+          set about 55-60; groups are words, with prefixes and endings
+  Source: Duhoux 2000, pp. 597-599; Palaima 2017, p. 783.
+  Result: OK.
+
+[b59-b61]
+  Claim : Barber 1974: unicity distance of 225 signs for a 100-sign
+          syllabary; not enough text to prove or to disprove
+  Source: Duhoux 2000, p. 598; Palaima 2017, p. 779 (quoting Barber).
+  Result: OK, as reported by those two; Barber's book was not read.
+
+[b62-b65]
+  Claim : Linear B: about 1,800 inscriptions from Knossos and 636 tablets
+          from Pylos; earlier material too small; Greek; no bilingual for
+          the disc; Kober 1948
+  Source: Palaima 2017, pp. 778, 781; Ventris and Chadwick 1956, pp. 10-11;
+          Davis in Biblical Archaeology Society 2014.
+  Result: OK. No total sign count for Linear B is given, because we found
+          none we could verify. Kober is paraphrased.
+
+[b66-b67]
+  Claim : 2026 test of the disc as a protein sequence; chance matches,
+          including a woolly mammoth enzyme; 242 signs too few for a unique
+          solution
+  Source: Giorgi and Baldacci 2026, abstract (via Crossref).
+  Result: OK, from the abstract only.
+
+[b68-b72]
+  Claim : Eisenberg 2008: forgery by Pernier, motive, clean edge, fired on
+          purpose, borrowed signs; not peer-reviewed, no epigrapher; asked
+          for thermoluminescence; refusal as reported
+  Source: Eisenberg 2008 (addenda), p. 15; The Times, 12 July 2008.
+  Result: OK as his claims. The refusal is attributed in the narration.
+
+[b74-b77]
+  Claim : Sealing from a deposit excavated 1955; bowl found 1965; stamped
+          ware excavated 1950-1966; Hnila 2009; accepted as authentic from
+          context
+  Source: Baldacci 2021; Hnila 2009 (abstract); Baldacci 2024 (abstract).
+  Result: OK.
+
+[b79-b82]
+  Claim : Linear A unread; Davis 2018: strong statistical support that
+          the disc and Linear A encode the same language; Davis 2026:
+          experimental sound values, no proof, no translation
+  Source: Davis 2026, abstract (via Crossref, read by us) and conclusion
+          ("does not by any means prove").
+  Result: OK.
+
+[b85]
+  Claim : More text is the condition for a testable reading
+  Source: Kober 1948 as quoted by Palaima 2017, p. 781; Palaima in
+          Biblical Archaeology Society 2014.
+  Result: OK. "One more inscription" is our wording of that condition.
+
+[b88-b89]
+  Claim : Disc and neighbouring tablet probably in the same language,
+          neither read; disc in the Heraklion Archaeological Museum; no
+          second disc
+  Source: as b13, b79-b82; museum page; Baldacci 2021.
+  Result: OK. The pairing of the two facts is our framing, not a claim
+          made by Davis about this particular tablet.
