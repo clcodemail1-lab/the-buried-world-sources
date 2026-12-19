@@ -1,0 +1,175 @@
+THE BURIED WORLD - SOURCES
+Dispatch 24 - This 1,200-Year-Old Stone Angel Has Glass Eyes
+
+--------------------------------------------------------------------------
+THE SOURCE
+--------------------------------------------------------------------------
+
+One paper carries this film: Teresa Porciani and Rachel Armitage's study of
+the two carved stones in Holy Trinity Church, Rothwell, West Yorkshire,
+published online on 7 December 2026 in The Antiquaries Journal (open access,
+CC BY 4.0). dispatch-24-method.txt holds the complete, block-by-block
+fact-check table.
+
+1. Porciani, T. & Armitage, S. (2026). An Angel Awakes: Evidence for the
+   Use of Glass Eye Insets in Ninth-Century Northumbria. The Antiquaries
+   Journal, First View, 1-47. doi:10.1017/S0003581526100651
+   https://doi.org/10.1017/S0003581526100651
+  -- Source of: the two stones and their history (recorded 1881, built into
+  the wall of the south aisle, removed in 2000, catalogued in 2008 and dated
+  c. 790-810); the earlier verdicts (Stephens, Irvine, Collingwood); the
+  measurements (19.6 cm high; bead about 4 mm); the observation that the
+  left eye of the angel reflects light held below it; the portable X-ray
+  fluorescence readings (lead: back 23, carved face 19, right eye 98, left
+  eye 266 parts per million; iron present, cobalt and copper not detected);
+  the comparison pieces (Aberlady, the Istanbul peacock); the proposed
+  setting high in a wall; the Old English word heafodgimmas; and the limits
+  of the method stated by the authors themselves.
+  -- Source of the photographs: all photographs of the stones in this film
+  are by Teresa Porciani, from the paper's figures 1-5, 12, 14, 16, 19,
+  23-25 and 27, used under CC BY 4.0, cropped. Figure 19 includes her
+  drawing.
+
+--------------------------------------------------------------------------
+WHAT THIS FILM DOES NOT CLAIM
+--------------------------------------------------------------------------
+
+- That the glass has been sampled or dated. It was measured in place, on
+  the surface, without taking a sample. The kind of glass and its age are
+  unknown.
+- That the beads in the sockets today are certainly the original ones. The
+  authors consider a later, still medieval, replacement possible; the
+  measurement cannot tell the two apart.
+- That lead certainly fixed the eyes. The raised lead reading and a grey
+  rim suggest it; nothing has been analysed in a laboratory.
+- That we know where the stones first stood, or how high. "Set high, seen
+  from below" is the authors' proposal, drawn from the carving itself.
+- That the fire and the fifteenth-century rebuilding are documented events.
+  Both are inferences from the stones and the building.
+- That the generated images show the real church, real people or real
+  comparison pieces. They show the TYPE of thing described and are labelled
+  on screen. The stones themselves appear only in real photographs.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+PHOTOGRAPH     = real photograph by Teresa Porciani from the paper (CC BY
+                 4.0), cropped; no AI label on screen.
+RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
+DIAGRAM        = drawn in code from the source's text; schematic.
+
+[01]  0:00   PHOTOGRAPH      The angel's face in the light of the church (fig. 4a)
+[02]  0:05   RECONSTRUCTION  A carved block low in an old church wall
+[03]  0:10   PHOTOGRAPH      Rothwell 2, face B: the angel with a book (fig. 3)
+[04]  0:15   PHOTOGRAPH      The eyes: two dark hollows (fig. 4a)
+[05]  0:21   PHOTOGRAPH      The left eye socket, close (fig. 23a)
+[06]  0:23   PHOTOGRAPH      The angel lit from below: the eye shines (fig. 4b)
+[07]  0:27   PHOTOGRAPH      The glass bead, bright (fig. 23c)
+[08]  0:31   DIAGRAM         Measure: one bead of about 4 mm in a block 19.6 cm high
+      0:36   INTRO           the channel intro
+[09]  0:47   DIAGRAM         Map: Rothwell, West Yorkshire
+[10]  0:52   DIAGRAM         Map: around 800, the edge of Northumbria
+[11]  1:01   RECONSTRUCTION  A Victorian antiquary with a notebook - painting
+[12]  1:09   RECONSTRUCTION  Two carved blocks at the foot of an aisle wall
+[13]  1:14   RECONSTRUCTION  Flaking plaster over a carved surface
+[14]  1:20   PHOTOGRAPH      Rothwell 1, the smaller stone (fig. 1)
+[15]  1:28   RECONSTRUCTION  Hands making a wax rubbing, 1880s - painting
+[16]  1:31   DIAGRAM         Map: 1882, sketches go to Copenhagen
+[17]  1:38   RECONSTRUCTION  Plaster casts in a museum store
+[18]  1:39   PHOTOGRAPH      Rothwell 2, the long carved face (fig. 2)
+[19]  1:46   DIAGRAM         Timeline: four verdicts on the age of the stones
+[20]  1:52   RECONSTRUCTION  A Norman church doorway with chevron carving
+[21]  1:56   DIAGRAM         Plan: the block built into the wall
+[22]  2:00   DIAGRAM         Plan: the angel faced into the masonry
+[23]  2:05   RECONSTRUCTION  Masons rebuilding an aisle wall, fifteenth century - painting
+[24]  2:08   RECONSTRUCTION  A mason's hands bedding a carved block in mortar - painting
+[25]  2:13   PHOTOGRAPH      Rothwell 1: the pink, burnt surface (fig. 1, detail)
+[26]  2:18   DIAGRAM         Plan: if there was a fire, the angel was out of its reach
+[27]  2:23   PHOTOGRAPH      Both stones on display in the church today (fig. 5)
+[28]  2:29   DIAGRAM         Timeline: twelve hundred years of one stone
+[29]  2:38   DIAGRAM         Two stones, one height
+[30]  2:43   PHOTOGRAPH      Rothwell 1: an arcade with a beast (fig. 12)
+[31]  2:48   PHOTOGRAPH      Rothwell 2: arcades with beasts (fig. 2, detail)
+[32]  2:53   RECONSTRUCTION  Inside a small stone church around 800 - painting
+[33]  2:59   PHOTOGRAPH      The angel: book and wing (fig. 3, detail)
+[34]  3:04   PHOTOGRAPH      The angel with its wings traced (fig. 19; drawing T. Porciani)
+[35]  3:11   PHOTOGRAPH      Rothwell 1: the first arcade (fig. 14)
+[36]  3:17   PHOTOGRAPH      Curls and turned frame (fig. 4a, detail)
+[37]  3:26   PHOTOGRAPH      The deep almond-shaped eye sockets (fig. 4a, detail)
+[38]  3:31   DIAGRAM         The Corpus of Anglo-Saxon Stone Sculpture: no eyes cut like these
+[39]  3:37   RECONSTRUCTION  A torch raking across carved stone
+[40]  3:42   DIAGRAM         Section through the eye: light from above
+[41]  3:48   DIAGRAM         Section through the eye: light from below
+[42]  3:51   PHOTOGRAPH      The left eye under four lightings (fig. 23a-d)
+[43]  3:59   PHOTOGRAPH      The right eye socket: a damaged, cloudy inset (fig. 24)
+[44]  4:02   PHOTOGRAPH      The face, both eyes (fig. 4b)
+[45]  4:06   RECONSTRUCTION  Visitors in a parish church, seen from behind
+[46]  4:10   RECONSTRUCTION  A shelf of large uniform volumes
+[47]  4:13   RECONSTRUCTION  A hand-held X-ray fluorescence analyser on stone
+[48]  4:22   DIAGRAM         Scheme: how X-ray fluorescence works
+[49]  4:28   PHOTOGRAPH      The five areas measured on face B (fig. 25)
+[50]  4:33   DIAGRAM         The left eye: the readings point to glass
+[51]  4:38   DIAGRAM         Lead in parts per million, four areas
+[52]  4:41   PHOTOGRAPH      A grey, shiny rim around the bead (fig. 23d)
+[53]  4:45   DIAGRAM         Section through the eye: perhaps fixed with lead
+[54]  4:48   RECONSTRUCTION  A carver's hands setting a bead into stone - painting
+[55]  4:52   RECONSTRUCTION  A monk writing at a desk - painting
+[56]  5:01   RECONSTRUCTION  Early medieval glaziers at a furnace - painting
+[57]  5:05   DIAGRAM         Colour: cobalt and copper not detected, iron present
+[58]  5:11   RECONSTRUCTION  Lumps of pale blue-green raw glass
+[59]  5:17   PHOTOGRAPH      The drilled eye of a beast (fig. 27)
+[60]  5:24   PHOTOGRAPH      The creature of the second arcade (fig. 16)
+[61]  5:31   DIAGRAM         Aberlady: three sockets with traces of tin
+[62]  5:39   DIAGRAM         Aberlady: the eyes themselves are lost
+[63]  5:42   RECONSTRUCTION  A Byzantine marble peacock in a niche - painting
+[64]  5:51   DIAGRAM         Map: glass eyes in stone, Istanbul and Rothwell
+[65]  5:55   PHOTOGRAPH      The glass bead in the stone, large (fig. 23c)
+[66]  5:57   PHOTOGRAPH      The angel under both lightings, side by side (fig. 4a/b)
+[67]  6:04   DIAGRAM         Elevation: probably set high
+[68]  6:07   DIAGRAM         Elevation: the light comes from underneath
+[69]  6:15   RECONSTRUCTION  A figure raising a candle to a carved band - painting
+[70]  6:20   PHOTOGRAPH      The angel lit from below, closer (fig. 4b)
+[71]  6:23   RECONSTRUCTION  A temple wall carved with angels (the poem Andreas) - painting
+[72]  6:31   RECONSTRUCTION  A stone angel stepping out of the wall (Andreas) - painting
+[73]  6:32   DIAGRAM         The Old English word heafodgimmas
+[74]  6:35   DIAGRAM         heafodgimmas: head-gems
+[75]  6:36   RECONSTRUCTION  Glass beads beside cut gems
+[76]  6:43   RECONSTRUCTION  A stone carver at his bench - painting
+[77]  6:49   DIAGRAM         What the instrument cannot see: sodium
+[78]  6:52   DIAGRAM         Kind of glass and age: unknown
+[79]  7:00   PHOTOGRAPH      The depth of the right socket (fig. 24, detail)
+[80]  7:05   DIAGRAM         Two possibilities: originals or later replacements
+[81]  7:11   DIAGRAM         Timeline: when were the eyes set?
+[82]  7:16   DIAGRAM         Timeline: a modern insertion is unrealistic
+[83]  7:21   DIAGRAM         Map: early medieval glass furnaces found in England
+[84]  7:30   RECONSTRUCTION  A stereo microscope with an empty stage
+[85]  7:34   PHOTOGRAPH      The drilled eye of the beast, again (fig. 27)
+[86]  7:42   PHOTOGRAPH      The creature of the second arcade, whole (fig. 16)
+[87]  7:46   PHOTOGRAPH      The bead, dark (fig. 23b)
+[88]  7:48   PHOTOGRAPH      The broken block (fig. 5, detail)
+[89]  7:53   RECONSTRUCTION  Three figures looking up by rushlight - painting
+[90]  7:57   RECONSTRUCTION  A dark joint in a rubble wall
+[91]  8:02   PHOTOGRAPH      The angel, the whole stone (fig. 3)
+[92]  8:05   PHOTOGRAPH      The shining eye (fig. 4b)
+
+--------------------------------------------------------------------------
+HOW THIS FILM WAS MADE
+--------------------------------------------------------------------------
+
+The narration is synthetic speech. The stones appear only in real
+photographs from the paper (Teresa Porciani, CC BY 4.0, cropped); these
+carry no AI label. Every other still is generated or drawn; none of the
+generated images reproduces the real church, a real person, or a real
+comparison piece, and each is labelled on screen. The maps, timelines,
+plans, sections and charts are drawn in code from the paper's text and
+table 1; maps show places only, without coastlines.
+
+The short channel intro after the opening is a generated film sequence
+(Higgsfield, Happy Wan) with composed music and set lettering.
+
+The opening seconds are built to work without sound, and on-screen text is
+set large for viewers watching on a television.
+
+Corrections and questions: the comment thread under the video.

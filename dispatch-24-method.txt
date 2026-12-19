@@ -1,0 +1,353 @@
+THE BURIED WORLD
+Dispatch 24 - A stone angel with glass eyes
+How this film was made, and what the fact check changed
+
+
+WHY THIS STORY
+
+In the church of Holy Trinity at Rothwell, in West Yorkshire, there is a small
+carved stone of about the year 800. Until the year 2000 it was built into the
+wall of the south aisle, and the end that carries an angel was hidden inside
+the masonry. On 7 December 2026 a paper showed that the angel's deep eye
+sockets are not empty: they hold two glass insets, and the better one, a clear
+sphere about four millimetres across, lights up only when a lamp is held below
+the face. It is the first time glass eyes have been found in place on an early
+medieval stone sculpture in Britain. It is one find and one idea: that the
+angel was made to be seen from below, by firelight, and that its eyes still
+do what its makers intended. The film explains the find and marks every point
+where the paper itself is cautious.
+
+
+WHAT WAS READ
+
+Porciani, T. and Armitage, R. (2026): "An angel awakes: evidence for the use
+of glass eye insets in ninth-century Northumbria." The Antiquaries Journal,
+First View, pp. 1-47. doi:10.1017/S0003581526100651. Open access, CC BY 4.0.
+Read in full (the publisher's HTML full text, all sections, table 1 and
+figure captions) on 18 December 2026. [P] below.
+
+Crossref, queried 18 December 2026, each date field separately:
+  published-online 2026-12-07 - created 2026-12-07 - published-print not set
+  (First View: no volume or issue yet). Type journal-article, authors
+  Porciani and Armitage, licence CC BY 4.0. Matches the article.
+
+One line of general geography (b05) was checked against the Wikipedia entry
+for Rothwell, West Yorkshire, read 18 December 2026. [W] below.
+
+Nothing else was used for the claims in the film. Where the film gives
+general background that the paper does not state in so many words, the line
+is marked "context" below and kept deliberately general.
+
+
+FACT CHECK, BLOCK BY BLOCK
+(Claim | Source | Result.)
+
+[b01] In 2000 a stone angel was lifted out of a church wall in Yorkshire;
+  nobody had seen its face for perhaps five hundred years.
+  Source: [P] "In 2000, the two sculptures were removed from the wall ...
+  finally revealing also the side with the angel on Rothwell 2"; the stones
+  "may have therefore been inserted in the wall sometime in the fifteenth
+  century". Result: OK, with "perhaps" - the fifteenth century is the
+  paper's inference, not a record.
+
+[b02] Catalogued as Anglo-Saxon, around 800; like many figures of that age
+  it seemed to have hollow eyes.
+  Source: [P] Corpus of Anglo-Saxon Stone Sculpture vol. VIII (2008),
+  "dated c 790-810"; "Numerous figural stone carvings from Northumbria ...
+  present drilled pupils"; "no surviving eye insets have been identified in
+  any of the volumes". Result: OK.
+
+[b03] The hollows are not empty; with a light held low the left eye shines.
+  Source: [P] "the angel's hollow eye sockets reveal the presence of two
+  glass insets"; "visible only under particular lighting conditions, with a
+  light held from a low angle"; the better inset is "on the left socket
+  (from the viewer's perspective)". Result: OK. "Left" in the film is always
+  the viewer's left, as in the paper.
+
+[b04] A bead of glass, about four millimetres across.
+  Source: [P] "a small sphere with a diameter of c 4mm". Result: OK.
+
+[b05] Holy Trinity, Rothwell, on the southern edge of Leeds; 1,200 years ago
+  the southern edge of Northumbria, facing Mercia.
+  Source: [P] "the position of Rothwell on the southern border of
+  Northumbria, facing the Mercian kingdom"; [W] Rothwell is "in the
+  south-east of the City of Leeds metropolitan borough ... between Leeds
+  city centre and Wakefield". Result: OK. A first draft called Mercia
+  Northumbria's "rival"; the paper does not say so, and the word was cut.
+
+[b06] 1881: the antiquary John Batty recorded two carved stones in the wall
+  of the south aisle, low down and laid flat.
+  Source: [P] first recorded "by John Batty in 1881"; "set 'into the
+  foundation walls'"; "inserted in the wall of the south aisle"; "set
+  horizontally in the fabric of the wall"; Irvine 1894: "close to ground".
+  Result: OK. "Antiquary" follows the paper's "other antiquaries".
+
+[b07] Both once plastered; the larger uncovered for an unknown time, the
+  smaller found in the previous twenty years.
+  Source: [P] "hidden by a layer of plaster. The larger stone (now
+  Rothwell 2) had been uncovered for 'an unknown period' of time, while the
+  smaller one ... was only discovered in the previous twenty years,
+  following the removal of plaster." Result: OK.
+
+[b08] Batty sent drawings to George Stephens in Copenhagen, who judged the
+  stones Anglo-Saxon and urged their removal.
+  Source: [P] "Early in 1882, Batty contacted the archaeologist George
+  Stephens in Copenhagen, to whom he sent sketches taken from rubbings";
+  "Stephens confirmed an Anglo-Saxon date"; "invited Batty to get permission
+  for the removal of the stones from the wall". Result: OK.
+
+[b09] Permission refused; plaster casts made, now in Leeds City Museum.
+  Source: [P] "permission was 'not granted to take them out'"; "Two plaster
+  casts ... later entered the collection of Leeds City Museum, where they
+  are preserved." Result: OK.
+
+[b10] Others doubted the date; for decades the carvings were called Norman.
+  Source: [P] Irvine 1894 (not pre-Conquest; "old style of Saxon design"
+  persisting "in Norman times"); Collingwood 1915 ("Norman, though the
+  design shows survival of pre-Conquest motifs"). Result: OK.
+
+[b11] Only the long faces could be seen; the angel's end was in the wall.
+  Source: [P] "As the sculptures were still set into the fabric of the
+  church's wall ... the angel on the narrow side of Rothwell 2 ... had not
+  yet been revealed." Result: OK.
+
+[b12] Probably in the wall since the fifteenth century, when the church was
+  remodelled.
+  Source: [P] "may have therefore been inserted in the wall sometime in the
+  fifteenth century"; "the usual fifteenth-century remodelling" (Ryder).
+  Result: OK with "probably".
+
+[b13] The long faces are scorched pink; the angel's side is not; if there
+  was a fire, the angel was already in the wall.
+  Source: [P] "burnt on two faces to give a pinkish grey colour"; "The side
+  with the angel ... does not show signs of burning; if a fire had occurred,
+  it is likely to have happened when the sculptures were inserted in the
+  south wall, hence with the angel hidden in the wall." Result: OK. The film
+  keeps the paper's "if": the fire itself is not independently recorded.
+
+[b14] 2000: stones removed and displayed in the north aisle; 2008: Corpus,
+  c. 790-810.
+  Source: [P] as quoted. Result: OK. "National catalogue" = the Corpus of
+  Anglo-Saxon Stone Sculpture.
+
+[b15] Local sandstone; both just under 20 cm high; rows of arches with
+  creatures.
+  Source: [P] "micaceous sandstone quarried locally"; "Both sculptures are
+  the same height (19.6cm)"; "alternating decorative patterns enclosed
+  within arches". Result: OK.
+
+[b16] Birds with clawed feet, a long-tailed beast, a winged quadruped;
+  probably part of a carved band in an earlier church.
+  Source: [P] description of Rothwell 2 (i-iv); "identified as fragmentary
+  architectural sculptures"; "probably as a frieze placed above head-level";
+  "inside the old church". Result: OK with "probably".
+
+[b17] Angel at a corner: curly hair, wings, square book in both hands;
+  perhaps the symbol of St Matthew, not certain.
+  Source: [P] "placed at the intersection of two walls at a 90 degree
+  angle"; "short and curly hair"; "carries a squared book held with both
+  hands"; Coatsworth "suggested it could be the symbol of St Matthew, but
+  admitted the fragmentary state of the stone makes it impossible to
+  confirm". Result: OK.
+
+[b18] The animals echo Mercian art; the angel's curls and the turned-wood
+  frame point to Lombard Italy and the Carolingian world.
+  Source: [P] zoomorphic motifs "compared to ... objects associated with
+  Mercia"; "other features of the Rothwell angel point to Continental
+  connections" - curly hair "frequently found also on Carolingian art";
+  frames "imitating the aspect of lathe-turned wood, are a popular feature
+  of Lombard stone sculpture ... as well as later Carolingian art".
+  Result: OK. The paper notes curly hair is also common for angels in
+  England; the film says the features "look further away", not that they
+  are foreign.
+
+[b19] Deep almond-shaped sockets under carved lids; more than 400 figures in
+  the catalogue, none with eyes like these.
+  Source: [P] "deep, almond-shaped holes, with softly modelled eyelids";
+  "The first fourteen volumes of CASSS record more than 400 figural
+  sculptures, and none has eye sockets comparable". Result: OK.
+
+[b20] Teresa Porciani examined the angel with a hand-held light; from above
+  nothing shows, the lids shade the sockets.
+  Source: [P] "examined with a portable light held at different angles";
+  "when the light is held above the angel, the insets remain largely
+  obscured, as the protruding eyelids ... prevent light from hitting their
+  surface". Result: OK. A draft said "art historian"; the paper gives no
+  such title, so the film says "researcher".
+
+[b21] From below the left eye lights up: clear, pale sea-green close by,
+  dark from further away.
+  Source: [P] "darker in colour, ranging from black-blue to dark green,
+  when the light is positioned further away ... transparent under close
+  inspection, with a colour ranging from light-blue to pale greenish
+  (aquamarine)". Result: OK.
+
+[b22] The right eye is dull and cloudy; damaged or still under plaster.
+  Source: [P] "The right inset ... appears opaque"; "either derives from
+  damage ... or from the presence of dirt/plaster". Result: OK.
+
+[b23] The parish already knew; nobody had said so in print.
+  Source: [P] "they seem to have passed unnoticed by all except the church's
+  community"; no insets identified in any Corpus volume. Result: OK. This
+  line exists because of the fact check: the film must not claim that
+  nobody had ever noticed.
+
+[b24] 2024, Rachel Armitage (University of Leicester), hand-held X-ray
+  instrument, in the church, eyes not removed.
+  Source: [P] "in situ portable X-ray fluorescence (pXRF) analyses of the
+  insets were undertaken in 2024 by Dr Rachel Armitage (University of
+  Leicester)"; "rapid, non-destructive"; the inset "could not be removed
+  for testing". Result: OK.
+
+[b25] Back of the block, carved face and each eye measured five times; the
+  readings from the left eye point to glass.
+  Source: [P] "Five replicates of each area were analysed"; control areas
+  "on the undecorated surface"; "This high concentration in the left inset
+  ... would indicate the presence of glass." Result: OK, and deliberately
+  cautious. A draft said the left eye gave "a strong signal of silicon".
+  Table 1 does not support that wording (the bare stone reads higher in
+  silicon than the insets), so the film reports the authors' conclusion as
+  their conclusion and gives no figure.
+
+[b26] Both eyes carry more lead than the plain stone; a shiny grey rim
+  around the better eye.
+  Source: [P] Table 1: lead 23 and 19 ppm in the control areas, 266 ppm
+  (left inset), 98 ppm (right inset); "framed by residues of a shiny grey
+  material". Result: OK.
+
+[b27] Perhaps fixed with metal, most likely lead, poured or pressed.
+  Source: [P] "A metal (lead?) was perhaps used also to fix the glass
+  eyes"; "could have been melted and poured into the eye socket ... or
+  wrapped and moulded around the inset". Result: OK with "perhaps".
+
+[b28] Bede, early 700s, describes glaziers from the Continent making
+  windows at Wearmouth and Jarrow.
+  Source: [P] "Bede's account, the Historia Abbatum, describing the making
+  of glass windows, manufactured with the help of glaziers from Francia";
+  "Bede, writing in Northumbria in the early eighth century". Result: OK.
+
+[b29] No cobalt, no copper; the colour may be the natural tint of raw glass
+  from iron in the sand.
+  Source: [P] "no cobalt or copper was detected"; "Raw glass, without the
+  addition of (de)colourisers, tends to be pale green/blue, for the presence
+  of iron in the sand, so it is possible that the glass eyes ... are in fact
+  'colourless'." That cobalt and copper are common glass colourants is
+  context. Result: OK with "may".
+
+[b30] Scholars had long suspected inset eyes; drilled pupils are common in
+  Northumbrian sculpture.
+  Source: [P] "Scholarship had long hypothesised that the drilled eyes of
+  figural stone sculpture may have hosted insets"; "Numerous figural stone
+  carvings from Northumbria (pre-AD 900) present drilled pupils".
+  Result: OK.
+
+[b31] Aberlady, Scotland: tin in the eyes of three birds; insets lost.
+  Source: [P] "presence of tin in the eye sockets of three of the birds";
+  "the insets are now lost". Result: OK.
+
+[b32] Istanbul: a sixth-century stone peacock and a loose green glass inset
+  that fits its eye; nothing from western Europe until now.
+  Source: [P] St Polyeuktos: "a translucent glass inset in this colour,
+  fitting the eye socket, was found nearby"; "Until now, there has been no
+  equivalent discovery of glass eye insets from Latin Europe." Result: OK.
+
+[b33] First glass eyes found in place on early medieval stone sculpture in
+  Britain.
+  Source: [P] Conclusions, first sentence. Result: OK.
+
+[b34] The eyes show the stone was probably set above head height.
+  Source: [P] "This suggests that people in the church were meant to look
+  at the sculpture from below ... probably as a frieze placed above
+  head-level." Result: OK with "probably".
+
+[b35] With a lamp or candle below, the face would come alive; move the
+  light and the eye seems to follow.
+  Source: [P] "they may have been able to see the angel 'coming to life'";
+  "moving it gives the impression of the pupil following and looking back
+  at the viewer". Result: OK ("could have seen").
+
+[b36] The Old English poem Andreas: Christ commands a stone angel on the
+  temple wall to come down and speak.
+  Source: [P] "Christ commanded one of the stone angels carved on the walls
+  of the Temple to descend and talk to the people gathered there. The angel
+  thus became alive". Result: OK.
+
+[b37] Old English poetry calls eyes "head-gems".
+  Source: [P] "some Old English poems describe the eyes as 'head-gems'
+  (heafodgimmas ...)". Result: OK.
+
+[b38] Glass and gems hard to tell apart; blue and green stones stood for
+  heaven and faith; glass was the cheaper jewel.
+  Source: [P] Pliny on glass gems; Bede on sapphire (heaven) and emerald
+  (faith); glass "offering a cheaper (and still highly symbolic)
+  alternative to precious stones". Result: OK.
+
+[b39] The instrument cannot detect sodium, so glass type and rough age stay
+  open.
+  Source: [P] "elements lighter than magnesium are not detected; for
+  example, sodium"; "Further analyses would be necessary to understand the
+  origin of the raw glass ... hence resolve the question of the insets'
+  date." Result: OK.
+
+[b40] Sockets cut for eyes from the start; today's beads could be original
+  or medieval replacements.
+  Source: [P] "The sockets are in fact too deep to have been conceived as
+  mere empty holes"; "it cannot be known for sure if the insets visible
+  today are strictly contemporary with the sculpture or later (but still
+  medieval) replacements". Result: OK.
+
+[b41] In place before the stone went into the wall; a post-2000 addition is
+  called unrealistic.
+  Source: [P] "added before the sculpture was inserted in the church's wall
+  in the fifteenth century"; "Both options are unlikely, and the latter
+  particularly unrealistic." Result: OK, given as the authors' argument.
+
+[b42] Place of manufacture unknown; furnaces only at Glastonbury and
+  Barking; no examination under magnification yet.
+  Source: [P] "they do not confirm a place of manufacture"; furnaces
+  "identified only at Glastonbury Abbey (seventh century), and at Barking
+  Abbey, Essex (ninth century)"; "Observation under magnification ... could
+  determine the reasons". Result: OK. "Of this period" = early medieval.
+
+[b43] The eye of a carved beast on the long face also carries more lead
+  than the bare stone; perhaps the trace of another glass eye.
+  Source: [P] Table 1: lead 194 ppm in the eye of the zoomorphic motif
+  (Rothwell 2, no. ii) against 23 ppm on the back of the slab; "The eye
+  socket of the zoomorphic motif, which may have had glass insets at some
+  point". Result: OK with "perhaps" - no inset survives there.
+
+[b44] One clear bead, four millimetres, in a broken block of sandstone.
+  Source: as b04, b15; the stone is "fragmentary". Result: OK.
+
+[b45] Made to be seen from below by firelight; then perhaps five hundred
+  years facing into the dark.
+  Source: as b12, b34, b35. Result: OK with "what may have been".
+
+[b46] Back in the light in 2000; more than twenty years until someone held
+  a lamp beneath it and wrote it down.
+  Source: [P] removal 2000; analyses 2024; publication 2026. Result: OK.
+  The wording is "write down", not "notice" (see b23).
+
+
+WHAT THE FACT CHECK CHANGED
+
+1. "Nobody had noticed" became "in print, nobody had ever said so". The
+   paper is explicit that the church's own community knew the effect.
+2. The silicon reading is not quoted as proof of glass. The published table
+   is not clear-cut on this point, so the film reports the authors'
+   conclusion in their own cautious terms.
+3. "Rival" (of Mercia) and "art historian" were removed: neither is in the
+   paper.
+4. Every statement about the fifteenth century, the fire, the lead fixing,
+   the original setting and the St Matthew reading carries the paper's own
+   hedge ("probably", "perhaps", "if", "may").
+
+
+PICTURES
+
+The photographs of the Rothwell stones shown in the film are by Teresa
+Porciani, taken from the paper above (figures 1-5, 12, 14, 16, 19, 23-25, 27) and used under CC BY 4.0; some are cropped or set on a dark ground.
+Everything else is either drawn for this film (maps, diagrams, timelines) or
+generated with an AI image model as a reconstruction, and is labelled as
+such on screen. Reconstructions show how a scene may have looked; they are
+not evidence.
