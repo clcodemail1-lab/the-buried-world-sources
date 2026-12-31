@@ -1,0 +1,673 @@
+THE BURIED WORLD
+Dispatch 25 - The 6,000-year-old boomerang from Denmark that nobody can find
+How this film was made, and what the fact check found
+
+
+WHY THIS STORY
+
+In the first years of the twentieth century a curved piece of maple wood,
+415 mm long, came out of a Stone Age camp at Brabrand Sø, just west of
+Aarhus in Denmark. In 1906 Thomsen and Jessen published it as a boomerang
+or throwing stick. A century later the archaeologist whose work on Danish
+Stone Age fishing spears the paper cites throughout read it as something
+plainer: a half-made prong for such a spear. On 21 December 2026 a paper in
+Antiquity went back to the wood: four curved hazel sticks from the same dig
+were examined systematically for the first time, under a microscope, and
+the famous piece was re-read from its old records, because the object
+itself "could not be located for a physical examination". It is one find
+and one question: what do you call a bent stick? The paper does not settle
+it, and the film does not pretend that it does. The film explains the
+question and marks every point where the paper itself is cautious.
+
+
+WHAT WAS READ
+
+Lauritsen, S. M. and Riede, F. (2026): "Throwing sticks in the Danish Late
+Mesolithic." Antiquity, First View, pp. 1-19. doi:10.15184/aqy.2026.10502.
+Open access, CC BY 4.0. Read in full (the publisher's HTML full text:
+abstract, all sections, all ten figure captions and the text descriptions
+of tables 1-3) on 31 December 2026. [P] below.
+
+Limit of that reading: in the text version the three tables exist only as
+the publisher's written descriptions. Apart from the length of the Brabrand
+piece, the individual cells of Table 2 were therefore not read, and no
+figure in the film rests on them.
+
+Crossref, queried 31 December 2026, each date field separately:
+  published-online 2026-12-21 - created 2026-12-21 - published-print not
+  set (First View: no volume or issue yet; pages 1-19). Type
+  journal-article. Title as above. Authors Sofie Marie Lauritsen (Aarhus
+  University; Eberhard Karls Universität Tübingen) and Felix Riede (Aarhus
+  University). Licence CC BY 4.0. Matches the article. The authors' first
+  names and affiliations are taken from Crossref; the text version of the
+  article carries no byline.
+
+The paper mentions Schöningen, Obłazowa and Velsen in one line each. The
+film says more about them (blocks b48-b51), so the two studies the paper
+itself cites for them were opened, on 31 December 2026:
+  [M] Milks, A. et al. (2023): "A double-pointed wooden throwing stick from
+    Schöningen, Germany: Results and new insights from a multianalytical
+    study." PLoS ONE 18(7): e0287719. doi:10.1371/journal.pone.0287719.
+    Open access. Abstract, section 3.2.1 and the passage on throwing
+    distance.
+  [T] Talamo, S. et al. (2025): "Boomerang and bones: Refining the
+    chronology of the Early Upper Paleolithic at Obłazowa Cave, Poland."
+    PLoS One 20(6): e0324911. doi:10.1371/journal.pone.0324911. Open
+    access. Abstract, introduction and discussion.
+
+Two lines of general background were checked on 31 December 2026 against
+reference works:
+  [L] Lex (Den Store Danske), entry "Tybrind Vig boplads", written by Søren
+    H. Andersen, lex.dk (b22).
+  [W] Wikipedia (English), entry "Boomerang" (b16).
+
+Nothing else was used. Quotations are word for word; only typographic
+dashes and quotation marks are written in plain form here, the in-text
+reference markers of the HTML version are left out, and "..." marks an
+omission. Where the film gives general background that the paper does not
+state in so many words, the line is marked "context" below. Where a
+statement is carried by none of the sources read, the table says so.
+
+
+FACT CHECK, BLOCK BY BLOCK
+(Claim | Source | Result.)
+
+[b01] In 1903 a curved blade of maple came out of the mud beside a lake in
+  Denmark; its excavators called it a boomerang; when researchers came to
+  examine it, it could not be found.
+  Source: [P] "in 1903-1904 and again in 1944-1945, excavations at Brabrand
+  Sø"; "It is crafted from maple"; "Initially classified as a boomerang or
+  throwing stick"; "the object could not be located for a physical
+  examination". Result: OK with qualification. The paper dates the dig to
+  1903-1904 and cites Thomsen 1903 as the "original documentation" of the
+  piece; it does not state the year of the find itself. "Mud" and "lake"
+  (Danish sø) are context.
+
+[b02] More than six thousand years old, about as long as a forearm; for
+  decades other scholars accepted the name.
+  Source: [P] "dated to 4350-4270 cal BC"; length 415 mm (see b11);
+  "occasionally reaffirmed as such" by Franz 1928, Clark 1936, Bordes 2014
+  and Klooß 2015. Result: OK. 4350-4270 BC is about 6300 years before 2026,
+  so more than 6000 holds. The forearm is the film's comparison, not the
+  paper's.
+
+[b03] Then a leading specialist in Denmark's Stone Age woodwork called it a
+  half-made prong for a fishing spear.
+  Source: [P] "Andersen (2009, 2013) argues that it resembles a partially
+  worked leister prong"; "Leister prongs are barbed elements of composite
+  fishing spears". Result: OK with qualification. "Leading specialist" is
+  the film's description; the paper only cites Andersen's two publications,
+  repeatedly, as its reference for Danish leister prongs.
+
+[b04] Two researchers went back to the wood: four more curved sticks from
+  the same dig and the records of the missing one.
+  Source: [P] "this study re-evaluates the wooden artefacts from Brabrand
+  Sø"; B1631, B1632, B1633 and B1642; for the boomerang "drawings and
+  descriptions are preserved in the original documentation". Result: OK.
+
+[b05] Brabrand lies just west of Aarhus; 6,300 years ago it was a fjord, an
+  arm of the sea; the camp stood on a low rise in the water, with oak
+  woodland around.
+  Source: [P] "Brabrand Sø - situated west of Aarhus on a hillock within
+  the former fjord surrounded by mixed oak woodland"; "dated to 4350-4270
+  cal BC". Result: OK. 6300 is 4350-4270 BC counted back from 2026 and
+  rounded. "An arm of the sea reaching inland" explains the word fjord
+  (context).
+
+[b06] The Ertebølle culture: the last hunters and fishers of Denmark before
+  farming, known for heaps of discarded shells along the coast.
+  Source: [P] "Preceding the forager-farmer transition, the Late Mesolithic
+  Ertebølle culture (5400-3950 BC) was marked by intensive subsistence
+  practices, a strong marine orientation"; "this period's characteristic
+  shell-middens". Result: OK. "Along the coast" is context.
+
+[b07] Bows, harpoons, nets, lances, antler axes and the earliest pottery in
+  southern Scandinavia.
+  Source: [P] "This included bows, harpoons, nets, leisters, lances and
+  antler axes, alongside flint tools and southern Scandinavia's earliest
+  ceramics". Result: OK. The film leaves the leisters for later.
+
+[b08] Much of it was wood, and at Brabrand the wood survived; waterlogged
+  ground keeps out the air, so wood does not rot.
+  Source: [P] "Exceptional preservation conditions allowed the recovery of
+  a plethora of organic finds". Result: OK for the survival; the
+  explanation (waterlogging, no air) is context. The paper does not
+  describe the mechanism.
+
+[b09] The dig ran through 1903 and 1904, a second campaign followed in the
+  1940s; radiocarbon dates the camp to about 4350-4270 BC.
+  Source: [P] "in 1903-1904 and again in 1944-1945"; "a rich Ertebølle
+  assemblage dated to 4350-4270 cal BC". Result: OK. "cal BC" means
+  calibrated radiocarbon years.
+
+[b10] One object drew attention at once.
+  Source: [P] "The so-called 'Brabrand Boomerang' stands out within the
+  assemblage from Brabrand Sø"; "the most iconic artefact from Brabrand
+  Sø". Result: OK with qualification. That it stands out is the paper's;
+  "at once" is the film's.
+
+[b11] Maple; forty-one and a half centimetres long; wider toward one end,
+  where a hand might hold it; tapering to a point at both tips.
+  Source: [P] "It is crafted from maple (Acer sp. ..."; Table 2, as
+  described by the publisher: "the Brabrand Boomerang has a length of 415
+  mm"; "broadening towards a presumed grip and tapering at both ends"; "The
+  pointed ends of these variants". Result: OK. 415 mm = 41.5 cm.
+
+[b12] One edge is sharp; toward the grip the profile turns round; cracked
+  in two places, only a small part missing.
+  Source: [P] "A defined edge along one side transitions into a rounded
+  profile near the grip. Two fractures are present; only a minor portion
+  appears missing."; "the sharp edge". Result: OK.
+
+[b13] In 1906 the excavators, Thomsen and Jessen, published a drawing and a
+  name: boomerang, or throwing stick.
+  Source: [P] "Initially classified as a boomerang or throwing stick
+  (Thomsen & Jessen 1906)"; figure 2 is credited to "Thomsen & Jessen 1906:
+  42, fig. 15"; the 1906 work is called "the site report". Result: OK with
+  qualification. The paper names Thomsen and Jessen as authors of the site
+  report, not in so many words as the excavators.
+
+[b14] A throwing stick: a length of wood thrown so that it spins; it does
+  not fly point first like a spear.
+  Source: [P] "The term 'throwing stick' denotes hand-thrown projectiles
+  designed to rotate in flight ..., as opposed to spears/javelins, which
+  are designed to be thrown and travel parallel to the long axis of the
+  shaft."; "'simple' weapons such as throwing sticks". Result: OK. "About
+  the simplest hunting weapon" and the image of the wide path through the
+  air are the film's wording.
+
+[b15] A boomerang is a curved or angled throwing stick; some return, others
+  fly on and hit something.
+  Source: [P] "Boomerangs are a morphological and functional sub-class of
+  angled or curved throwing sticks; two functional variants are
+  distinguished: returning ... and non-returning boomerangs". Result: OK.
+
+[b16] The names are a tangle: throwing club, killing stick, rabbit stick,
+  and in Australia words such as kylie; the study uses throwing stick for
+  the family and boomerang for the curved branch.
+  Source: [P] "overlapping labels (e.g. throwing club, killing stick,
+  rabbit stick ...) and culturally specific names (e.g. kylie, lil-lil and
+  wangim"; "This article employs 'throwing stick' as the overarching
+  category, and 'boomerang' as a functional sub-class". [W] "most hunting
+  sticks used by Aboriginal groups in Australia were non-returning", and
+  goes on to say that these are sometimes called kylies. Result: OK. That
+  kylie is an Australian word is from [W]; the paper lists the name without
+  a country.
+
+[b17] So the claim of 1906 was modest: the hunters of Brabrand threw curved
+  sticks at animals.
+  Source: [P] as b13 and b15 ("boomerang or throwing stick"; a boomerang
+  need not return). Result: OK as the film's own summary. The paper does
+  not characterise the 1906 claim as modest.
+
+[b18] The objection came from the rest of the site: fishing people, and a
+  typical wooden find in their camps, Brabrand included, is the leister
+  prong.
+  Source: [P] "a strong marine orientation"; "other wooden implements
+  initially classified as leister prongs"; "Other examples of hazelwood
+  leisters have been documented at Brabrand Sø and at the Mesolithic sites
+  of Møllegabet II, Ronæs Skov and Tybrind Vig". Result: OK with
+  qualification. "Typical" is the film's word for a tool the paper
+  documents at four sites; the paper gives no count.
+
+[b19] A leister is a fishing spear with a head of separate wooden prongs,
+  each with a barb; struck down at an eel in shallow water, the barbs hold
+  it.
+  Source: [P] "Leister prongs are barbed elements of composite fishing
+  spears"; "asymmetrical eel leisters were used seasonally". Result: OK for
+  the construction and the eel; how the strike works and the shallow water
+  are context.
+
+[b20] Each prong is a curved stick; the shortest under twenty centimetres,
+  the longest over fifty; carved from bent branches; found at every stage
+  from rough blank to finished piece.
+  Source: [P] "length (around 190-530mm)"; "from intact branches with a
+  curved shaft widest near the barb"; "preforms preserve manufacturing
+  traces"; "Finished examples". Result: OK with qualification. 190 mm is
+  under 20 cm, 530 mm is over 50 cm. The film simplifies: the paper also
+  knows prongs "from split branches with a straight shaft".
+
+[b21] Four curved sticks were filed that way from the start: three as
+  leister prongs, one as an unfinished tool; only the maple piece got the
+  more exciting name.
+  Source: [P] "Wooden artefacts B1631, B1632 and B1633 were initially
+  identified as leister prongs and B1642 as an unfinished implement".
+  Result: OK.
+
+[b22] Then came the great underwater excavations of the late twentieth
+  century at Ronæs Skov and Tybrind Vig; their excavator, Søren Andersen,
+  published the leister prongs from both in detail.
+  Source: [P] cites "Andersen 2009, 2013" for the leisters of "Ronæs Skov
+  and Tybrind Vig" and names a "'Ronæs Skov' type" after him. [L] "Tybrind
+  Vig boplads, undersøisk stenalderboplads fra Ertebølle-kulturen ...,
+  fundet 1978 ...; det er den største undervandsudgravning i Nordeuropa"
+  (Tybrind Vig settlement, underwater Stone Age settlement of the Ertebølle
+  culture, found 1978; the largest underwater excavation in northern
+  Europe), entry written by Søren H. Andersen. Result: context, partly
+  unverified. The paper gives only the surname, the two years and the two
+  sites. First name, "underwater" and the date are confirmed by [L] for
+  Tybrind Vig only. That Andersen directed both excavations, and that Ronæs
+  Skov was an underwater dig of the same period, is not stated in any
+  source read for this film.
+
+[b23] He saw a blank: a prong started and never finished; the sharp edge
+  would be the beginning of a barb.
+  Source: [P] "resembles a partially worked leister prong"; "In this case,
+  the sharp edge could reflect shaping towards a barb." Result: OK.
+
+[b24] A sober explanation with a parallel: half-worked prongs of a similar
+  shape from Timmendorf in Germany.
+  Source: [P] "a partially worked leister prong akin to finds from
+  Timmendorf-Nordmole I, Germany (c. 6500-5000 BC". Result: OK. "Sober" and
+  "needs no new kind of weapon" are the film's comment.
+
+[b25] For more than a century the choice rested on looking and judgement;
+  nobody had analysed the wood systematically.
+  Source: [P] "Earlier interpretations of these implements relied on
+  qualitative assessments, and no systematic analysis has been conducted to
+  determine their function"; "the first systematic assessment". Result: OK.
+  1906 to 2026.
+
+[b26] Archaeologists picture bows, spears and harpoons; simple weapons are
+  mentioned in passing, if at all.
+  Source: [P] "the presence of simpler tools - while occasionally mentioned
+  in the literature - has been sidelined"; "a wider range of prehistoric
+  weaponry beyond bows, darts and spears". Result: OK with qualification.
+  The paper's own trio is "bows, darts and spears"; harpoons are from its
+  list of Ertebølle equipment (b07).
+
+[b27] Sofie Marie Lauritsen and Felix Riede of Aarhus University; the study
+  appeared in Antiquity in December 2026.
+  Source: Crossref (see above): both authors, Aarhus University,
+  published-online 2026-12-21. [P] "Antiquity , First View , pp. 1 - 19".
+  Result: OK. Lauritsen has a second affiliation (Tübingen), which the film
+  does not mention.
+
+[b28] The Brabrand wood is kept by the National Museum of Denmark; four
+  curved sticks could be studied; the boomerang could not be located.
+  Source: [P] "the National Museum of Denmark for granting access to the
+  Brabrand Sø collection"; "the object could not be located for a physical
+  examination". Result: OK. The film keeps the paper's wording: not
+  located, which is not the same as lost or destroyed.
+
+[b29] Nothing was cut or sampled; the method was to look, measure and
+  photograph, along four sides and at both ends.
+  Source: [P] "non-destructive macro- and microscopic analysis"; "analysed
+  along four planes (A1-A4), with extremities designated points 1 and 2
+  ..., through visual examination and high-resolution photography"; Table
+  1: "Recorded measurements and attributes". Result: OK.
+
+[b30] For the famous piece they had only paper: the excavation report of
+  1903, the drawing of 1906 and one photograph in a later book.
+  Source: [P] "drawings and descriptions are preserved in the original
+  documentation, the site report and subsequent publications (Thomsen 1903;
+  Thomsen & Jessen 1906) and a photograph is published in Evers (2004)".
+  Result: OK with qualification. The paper calls the 1903 text the
+  "original documentation" and the 1906 work the "site report". Whether
+  Evers 2004 is a book cannot be seen from the text read (no reference
+  list).
+
+[b31] Set against finished leister prongs from other sites, the boomerang
+  matches neither in shape nor in working; in the drawing no cut is clearly
+  the start of a barb.
+  Source: [P] "comparison with intact leister prongs ... reveals neither
+  morphological nor technological similarities"; "no definitive processing
+  marks are evident in the published illustrations". Result: OK.
+
+[b32] Maple is rare among Danish leister prongs; a maple throwing stick is
+  known from Wangels in northern Germany, from an older camp.
+  Source: [P] "Maple is also a rare wood type among Danish leisters, but
+  throwing sticks made from Acer sp. wood are documented at Wangels LA 505,
+  Germany (c. 5500-4900 BC". Result: OK. "Northern" is context (the paper
+  says Germany); 5500-4900 BC is older than Brabrand.
+
+[b33] The longer arm is oval, good in the hand; the shorter is flat on one
+  face and curved on the other, which gives lift and speeds the spin.
+  Source: [P] "an elliptical section on the longer blade (enabling better
+  grip) and a plano-convex section on the shorter (enhancing lift and
+  rotational speed)". Result: OK.
+
+[b34] Edges and tips are splintered; that may be impact damage; from a
+  drawing it cannot be settled.
+  Source: [P] "Splintering along the edges and tips may further reflect
+  possible impact damage - small fractures caused by sudden stress - or
+  tip-splitting"; "necessarily limiting the level of inference possible".
+  Result: OK with "may".
+
+[b35] The boomerang lacks what makes a leister prong and shares the key
+  features of a crescent-shaped throwing stick; a judgement about form, not
+  proof that it was thrown.
+  Source: [P] "Overall, the 'Brabrand boomerang' lacks the technological
+  and morphological traits of a leister prong but shares key
+  characteristics with crescent-shaped throwing sticks."; "Although their
+  function cannot be definitively resolved". Result: OK.
+
+[b36] All four are hazel, from branches already bent; deep knots suggest
+  low, shaded branches; worked while fresh.
+  Source: [P] "All artefacts are manufactured from hazel"; "likely derive
+  from naturally curved branches"; "Deep knots - particularly evident on
+  B1631 and B1642 - suggest the selection of lower, shaded branches"; "The
+  absence of biological decay indicates manufacture from fresh wood".
+  Result: OK. The paper says "likely" for the bent branches.
+
+[b37] Photographed, then examined under a digital microscope at about
+  twenty to forty times magnification; the surfaces are covered in tool
+  marks.
+  Source: [P] "a Dino-Lite 2.6 electronic microscope and DinoXcope
+  software, with adjusted magnifications ranging from 21.7x to 38.3x"; "All
+  four artefacts exhibit controlled planing". Result: OK. "About twenty to
+  forty" rounds 21.7 to 38.3.
+
+[b38] Rows of fine parallel lines where a sharp edge planed the wood; small
+  steps where each stroke stopped.
+  Source: [P] "closely spaced parallel marks"; "pronounced stop marks ...
+  forming step-like features along its length". Result: OK.
+
+[b39] On one stick the marks run for more than twenty centimetres and
+  around a knot; on another a patch of bark clings to the bend.
+  Source: [P] "Tool marks on B1631 extend 216mm from point 1, encircling a
+  knot"; "Bark remnants persist at the elbow (plane A1) of B1642". Result:
+  OK. 216 mm is 21.6 cm.
+
+[b40] No wear that can be tied to repeated use on any of the four; lightly
+  used, unfinished or too altered to read: the authors leave all three
+  open.
+  Source: [P] "Diagnostic use-wear indicative of repeated functional use
+  could not be identified on any artefact; ... although light use,
+  curation, unfinished status or obscured functional traces cannot be
+  excluded." Result: OK with qualification. The paper lists four
+  possibilities; the film leaves out "curation".
+
+[b41] The first stick has a clear barb at its elbow; it fits the leister
+  pattern, and the authors say so.
+  Source: [P] on B1631: "corresponding with established typological
+  criteria"; "the presence of a well-defined barb is in accordance with
+  complete leister specimens"; figure 3 shows "features located at the
+  elbow of B1631". Result: OK.
+
+[b42] The second and third have no barb, no thinned tip and no defined
+  shaft; one flat, rounded end, one pointed end, a gentle S-shaped curve.
+  Source: [P] "B1632 and B1633 lack barbs, pronounced distal thinning and
+  clearly defined shaft ends"; "mixed-end morphology - one rounded and
+  flattened, the other pointed"; "the 'S-shaped' subtype". Result: OK.
+
+[b43] That is the outline of a hazel throwing stick from Egolzwil in
+  Switzerland, made a few centuries later; possible and plausible, not
+  proven.
+  Source: [P] "resembling a Neolithic hazel throwing stick from Egolzwil,
+  Switzerland (c. 3950-3450 BC"; "Alternative interpretations are both
+  possible and plausible"; "cannot be conclusively identified as throwing
+  sticks". Result: OK. Against 4350-4270 BC, "a few centuries" covers
+  roughly 300 to 900 years.
+
+[b44] The fourth is fifty-two centimetres long; finished Danish prongs run
+  from fifteen to forty, rough blanks stop at forty-eight and a half; one
+  prong of fifty-three is known from Lithuania.
+  Source: [P] "a 530mm example has been identified at Šventoji, Lithuania";
+  "Finished examples typically range between 150 and 400mm ... and preforms
+  up to 485mm"; "At 520mm, B1642 exceeds this range." Result: OK. The paper
+  says "typically", and adds that among Danish prongs "lengths exceeding
+  300mm are rare".
+
+[b45] Five neat cuts near one tip and a worked knot at the bend that might
+  be a rough barb; the authors allow both readings.
+  Source: [P] "Five transverse linear cut marks at point 2"; "the symmetry
+  and regularity of the cut marks"; "a worked knot at the elbow, possibly a
+  rough barb"; "might cautiously align B1642 with ... 'long' leister
+  variant"; "Classifying B1642 as a throwing stick would likewise place
+  it". Result: OK.
+
+[b46] Weight might have helped: how far a stick flies depends on mass and
+  thickness; but in 1903 the wood was soaked in resin and has shrunk; the
+  original weight cannot be recovered.
+  Source: [P] "Thickness and mass are critical variables in this
+  classification"; "the original mass cannot be reliably estimated from the
+  present weights, as both the original weight and dimensions have been
+  altered by early resin-based conservation treatment (Thomsen 1903) and
+  subsequent shrinkage". Result: OK with qualification. The paper calls
+  mass and thickness critical for the classification (short or long range),
+  not for distance in so many words. "Soaked" and the year are read from
+  "resin-based ... (Thomsen 1903)".
+
+[b47] Almost no wooden weapons survive, and the few that do are easy to
+  file under something else.
+  Source: [P] "under-represented archaeologically due to their organic
+  nature"; "among the most overlooked prehistoric projectile technologies";
+  "The distinction between leister prongs and throwing sticks in
+  archaeological assemblages is not straightforward." Result: OK.
+
+[b48] At Schöningen in Germany, beside the famous wooden spears, lay a
+  spruce stick seventy-seven centimetres long, pointed at both ends, about
+  three hundred thousand years old.
+  Source: [P] "the much older (c. 300 000 BC) double-pointed throwing
+  sticks from Schöningen, Germany". [M] "dated to ca. 300,000 years ago";
+  "These include wooden spears and shorter double-pointed sticks"; "The
+  hominins selected a spruce branch"; "Today the stick measures 77.2 cm in
+  length". Result: OK, but only with [M]: the paper gives the site, the age
+  and the two points; wood, length and the spears are from the study it
+  cites. 77.2 cm is rounded to 77 cm.
+
+[b49] The team that studied it concluded that it was thrown, spinning,
+  perhaps from as far as thirty metres.
+  Source: [M] "an ethnographic review supports a primary function as a
+  throwing stick for hunting"; "potentially from distances of up to 30
+  metres"; "an estimated maximum accuracy distance for the Schöningen
+  throwing sticks to be ca. 30 m". Result: OK with "perhaps", from [M]
+  only; the paper gives no distance. 30 m is an estimate from ethnographic
+  data, not a measured throw.
+
+[b50] In a cave at Obłazowa in Poland lay a crescent carved from mammoth
+  tusk; dating published in 2025 puts it at around forty thousand years;
+  experiments have shown the shape can fly, straight, without returning.
+  Source: [P] "Obłazowa Rock in Poland (c. 40 000 cal BC; Talamo et al.
+  2025)". [T] "a complete mammoth tusk boomerang from Layer VIII of
+  Obłazowa Cave, Poland"; "The mammoth-ivory boomerang, calibrated to
+  42,290-39,280 cal BP with a 95.4% probability"; "experimental work has
+  demonstrated its capability to fly as a non-returning boomerang". Result:
+  OK, but only with [T]: the paper gives place and age in one line. The
+  film's "around forty thousand years" covers both the paper's figure and
+  the range in [T]. "Straight" is the film's gloss on non-returning.
+
+[b51] An oak boomerang from Velsen in the Netherlands is about 2,300 years
+  old; boomerangs trimmed with gold lay in the tomb of Tutankhamun.
+  Source: [P] "Velsen in the Netherlands (c. 300 BC". [T] "an oak returning
+  boomerang, dating from about 300 BC, was discovered at an Iron Age site
+  in Velsen (The Netherlands)"; "twenty boomerangs were discovered in
+  Tutankhamun's tomb with distinctive gold ornamentation". Result: OK, but
+  only with [T] for the oak and for Tutankhamun: neither is in the paper,
+  which mentions Egypt only for "snake sticks" (b53). 300 BC is about 2300
+  years before 2026.
+
+[b52] A survey of recent hunting peoples found throwing sticks in use all
+  around the world; a Stone Age Denmark with none would be the surprise.
+  Source: [P] "a cross-cultural ethnographic and ethnohistoric review
+  stresses its global occurrence (Hrnčíř 2023)"; "The use of throwing
+  sticks is widespread ethnographically". Result: OK for the survey. The
+  second sentence is the film's inference; the paper says only that
+  throwing sticks "are not generally considered part of the Late Mesolithic
+  hunting arsenal".
+
+[b53] Two almost identical curved tools from different sites, filed as axe
+  handles; an oak object with a double bend, shaped like the snake sticks
+  of ancient Egypt.
+  Source: [P] "Two nearly identical tools from Ronæs Skov (eastern Jutland)
+  and Agernæs (on Funen)"; "Originally interpreted as axe-handles"; "a
+  wooden object from Mejlø V, made from oak, ... exhibits traits of the
+  double-curved 'snake sticks' well-documented in ancient Egypt". Result:
+  OK.
+
+[b54] None has a close match among ordinary Danish tools; all resemble
+  throwing sticks recorded elsewhere.
+  Source: [P] "lack clear domestic or international parallels"; "lacks
+  known Danish parallels"; "their morphology closely resembles
+  ethnographically documented throwing sticks". Result: OK.
+
+[b55] Throwing sticks work on small and medium-sized game, and the bones
+  from Brabrand are rich in exactly that.
+  Source: [P] "Ethnographic parallels indicate their effectiveness in
+  hunting small to medium-sized game ..., richly represented in the
+  Brabrand Sø faunal assemblage." Result: OK.
+
+[b56] A hazel branch with a natural bend is a starting point for either
+  tool: the same hands, the same blade, the same first steps.
+  Source: [P] "a morphology natural to curved branches"; "comparable
+  materials, techniques and forms may have operated across functional
+  domains rather than within fixed tool categories". Result: OK with
+  qualification. The idea is the paper's; "the same hands, the same blade,
+  the same first steps" is the film's way of putting it, and the paper says
+  "may".
+
+[b57] Recent research suggests materials and techniques crossed from one
+  craft to another; some sticks may have been reworked or served more than
+  one purpose.
+  Source: [P] "recent work on Mesolithic cross-crafting"; "It may also
+  invite consideration of multifunctionality, reworking and the possible
+  secondary lives of artefacts." Result: OK with "may".
+
+[b58] What was the Brabrand boomerang? At the end of 2026 it has not been
+  decided; the authors say so themselves.
+  Source: [P] "The hypothesis that the most iconic artefact from Brabrand
+  Sø functioned as a boomerang - returning or not - remains unresolved".
+  Result: OK.
+
+[b59] What has changed is the default: the fishing-spear label can no
+  longer be given to every bent stick without checking.
+  Source: [P] "the findings reported here challenge the blanket
+  classification of the wooden implements as leister prongs". Result: OK.
+
+[b60] The next step has not been done: carve copies in maple and hazel to
+  the published measurements, and throw them.
+  Source: [P] "Confirmation of these classifications would, however,
+  necessitate experimental testing."; "Future research should prioritise
+  controlled experimental reconstructions to determine the aerodynamic
+  performance of artefact morphologies." Result: OK with qualification. The
+  call for experiments is the paper's; the recipe (maple and hazel,
+  published measurements) is the film's plain version of it.
+
+[b61] Until then, Denmark's Stone Age boomerang is a drawing from 1906 of
+  an object that could not be found when someone came to measure it.
+  Source: [P] as b13, b28 and b30. Result: OK.
+
+
+WHAT THE FACT CHECK FOUND
+
+1. Four blocks go beyond the paper. Everything the film says about
+   Schöningen beyond site, age and shape (b48, b49), about Obłazowa beyond
+   place and age (b50), and the oak of Velsen and the gold of Tutankhamun
+   (b51) is not in Lauritsen and Riede. It is carried by the two studies
+   they cite, [M] and [T], which were read for that reason.
+2. One block is only partly verified (b22). The paper supports "Andersen
+   2009, 2013" and the two sites. That Søren H. Andersen excavated both,
+   and that Ronæs Skov was an underwater dig of the late twentieth century,
+   was not found in any source read for this film.
+3. The year 1903 for the find itself (b01, and "found in 1903" on screen)
+   is an inference from the dig dates 1903-1904 and from the paper's
+   reference to Thomsen 1903 as the original documentation.
+4. "Leading specialist" (b03), "at once" (b10), "typical" (b18), "the
+   excavators" (b13) and "book" (b30) are the film's words, not the
+   paper's.
+5. Two simplifications: leister prongs were also made from split branches
+   with a straight shaft (b20), and the paper leaves four explanations open
+   for the missing wear, not three (b40).
+6. Every statement about what the sticks were carries the paper's own hedge
+   ("may", "likely", "possible and plausible", "cannot be conclusively
+   identified", "remains unresolved").
+
+
+WHERE THE PAPER ITSELF IS UNEVEN
+
+1. The abstract dates the excavation to "the early nineteenth century"; the
+   body gives 1903-1904 and the conclusion says "the twentieth century".
+   The film follows the body.
+2. The text gives Obłazowa as "c. 40 000 cal BC" and cites Talamo et al.
+   2025, whose own result is 42,290-39,280 cal BP (before present). The
+   film says "around forty thousand years" and shows the range from [T].
+3. The five cut marks on B1642 are "each approximately 25mm long" in the
+   text and lie "within a 25mm area" in the caption of figure 8. The film
+   gives no figure for them.
+4. The Swiss parallel is "Egolzwil" in the text and "Egolzwil 4" in figure
+   1 and Table 2. The film says Egolzwil.
+5. The text refers to Table 3 for thickness and mass; as described, those
+   rows are in Table 2. No figure in the film depends on it.
+
+
+WHAT THE FILM DOES NOT CLAIM
+
+It does not claim that the Brabrand piece is a boomerang, that it returned,
+or that anyone threw it. It does not claim that the object is lost or
+destroyed: the paper says only that it could not be located for
+examination. It does not claim that any of the four hazel sticks was used;
+no use-wear was identified. It does not hide that one of them (B1631) fits
+the fishing-spear pattern. It does not give a weight for any piece, because
+the present weights are not the original ones.
+
+
+NUMBERS SHOWN IN THE DIAGRAMS
+
+Every figure drawn on screen, in the form in which it is drawn, with its
+source. Quotations as above.
+
+  415 mm, 41.5 cm: length of the Brabrand piece. [P] Table 2 as described:
+    "the Brabrand Boomerang has a length of 415 mm".
+  1903, 1904: the first dig; "found in 1903" on screen. [P] "in 1903-1904
+    and again in 1944-1945"; Thomsen 1903. Year of the find itself:
+    inference, see b01.
+  1906: the drawing and the name. [P] "Thomsen & Jessen 1906: 42, fig. 15".
+  5400 BC, 3950 BC: the Ertebølle culture. [P] "Ertebølle culture
+    (5400-3950 BC)".
+  4350-4270 BC: the camp, radiocarbon. [P] "dated to 4350-4270 cal BC".
+  6000, 6300 years: age of the piece, as "more than 6,000" and "about 6,300
+    years". Not in the paper as such: 4350 and 4270 BC are 6375 and 6295
+    years before 2026.
+  20 cm, 50 cm: leister prongs "from under 20 cm to over 50 cm". [P]
+    "length (around 190-530mm)".
+  2009, 2013: Andersen's two publications. [P] "Andersen (2009, 2013)" -
+    cited throughout.
+  2026: the study. Crossref: published-online 2026-12-21.
+  B1631, B1632, B1633, B1642: the four hazel sticks. [P] figure 3: "a)
+    B1631; b) B1632; c) B1633; d) B1642".
+  216 mm: tool marks on B1631 (spoken as "more than twenty centimetres").
+    [P] "Tool marks on B1631 extend 216mm from point 1".
+  3950-3450 BC: the Egolzwil throwing stick. [P] "Egolzwil, Switzerland (c.
+    3950-3450 BC".
+  520 mm: B1642. [P] "At 520mm, B1642 exceeds this range."
+  150-400 mm: finished leister prongs. [P] "Finished examples typically
+    range between 150 and 400mm".
+  485 mm: blanks. [P] "preforms up to 485mm".
+  530 mm: the long prong from Lithuania. [P] "a 530mm example has been
+    identified at Šventoji, Lithuania".
+  77 cm: the Schöningen stick. Not in [P]. [M] "Today the stick measures
+    77.2 cm in length", rounded.
+  30 m: throwing distance, Schöningen. Not in [P]. [M] "potentially from
+    distances of up to 30 metres".
+  300000 years: Schöningen, shown as "about 300,000 years". [P] "c. 300 000
+    BC"; [M] "ca. 300,000 years ago".
+  40000 years: Obłazowa, shown as "about 40,000 years". [P] "c. 40 000 cal
+    BC"; see the range below.
+  42290-39280 years before present: Obłazowa. Not in [P]. [T] "calibrated
+    to 42,290-39,280 cal BP with a 95.4% probability". These are calibrated
+    radiocarbon years before present.
+  2025: the Obłazowa dating. [P] "Talamo et al. 2025"; [T] published June
+    25, 2025.
+  300 BC, 2300 years: Velsen. [P] "Velsen in the Netherlands (c. 300 BC";
+    300 BC is 2325 years before 2026, spoken as "about 2,300". The word
+    "oak" on the same card is from [T], not from [P], although the card
+    credits the paper.
+  2023: the cross-cultural survey and the Schöningen study. [P] "(Hrnčíř
+    2023)"; [M] published July 19, 2023.
+
+
+PICTURES
+
+The six microscope photographs in the film (shots 86-90 and 104) are taken
+from figures 6, 7 and 8 of the paper ("figure by authors", Lauritsen and
+Riede 2026) and used under CC BY 4.0; they are cropped. Figures 1, 2, 3, 9
+and 10 of the paper were not used, because they carry other credits and
+rights (third-party basemap, museum photographs under a different licence,
+redrawn older illustrations). The Brabrand piece itself therefore appears
+only as a schematic drawing made for this film after the published
+description, never as a picture of the object. Everything else is either
+drawn in code for this film (maps, diagrams, outlines, timelines) or
+generated with an AI image model as a reconstruction, and is labelled as
+such on screen. The maps show places only, no coastlines. Reconstructions
+show how a scene may have looked; they are not evidence.

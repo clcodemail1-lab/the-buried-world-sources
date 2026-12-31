@@ -1,0 +1,239 @@
+THE BURIED WORLD - SOURCES
+Dispatch 25 - The 6,000-Year-Old Boomerang From Denmark That Nobody Can Find
+
+--------------------------------------------------------------------------
+THE SOURCE
+--------------------------------------------------------------------------
+
+One paper carries this film, and two more support one passage: Sofie Marie Lauritsen and Felix Riede's study
+of the curved wooden objects from the Ertebolle site of Brabrand, Denmark,
+published in Antiquity in December 2026 (open access, CC BY 4.0).
+dispatch-25-method.txt holds the complete, block-by-block fact-check table.
+
+1. Lauritsen, S. M. & Riede, F. (2026). Antiquity, First View, 1-19.
+   doi:10.15184/aqy.2026.10502
+   https://doi.org/10.15184/aqy.2026.10502
+  -- Source of: the site and its dating; the 1903-04 excavation and the
+  1906 publication by Thomsen and Jessen; the description and measurements
+  of the maple object called a boomerang, and the statement that it could
+  not be located for examination; Andersen's reading of it as a leister
+  prong blank; the examination of the four hazel sticks B1631, B1632, B1633
+  and B1642 (wood, tool marks, absence of use-wear, measurements); the
+  comparison finds (Timmendorf, Wangels, Egolzwil, Sventoji, Schoningen,
+  Oblazowa, Velsen, Tutankhamun's tomb, Ronaes Skov, Agernaes, Mejlo); and
+  the authors' own cautious conclusions.
+  -- Source of the photographs: the six microscope images in this film are
+  from the paper's figures 6, 7 and 8, used under CC BY 4.0, cropped.
+
+The paper mentions Schoningen, Oblazowa and Velsen in one line each. For
+what the film adds about them, the two studies the paper itself cites were
+read:
+
+2. Milks, A. et al. (2023). A double-pointed wooden throwing stick from
+   Schoningen, Germany: Results and new insights from a multianalytical
+   study. PLoS ONE 18(7): e0287719.
+   https://doi.org/10.1371/journal.pone.0287719
+  -- Source of: spruce, 77 cm, found with the spears; thrown spinning,
+  with an ethnographic estimate of up to about 30 metres.
+
+3. Talamo, S. et al. (2025). Boomerang and bones: Refining the chronology
+   of the Early Upper Paleolithic at Oblazowa Cave, Poland. PLoS ONE 20(6):
+   e0324911. https://doi.org/10.1371/journal.pone.0324911
+  -- Source of: the mammoth-tusk crescent and its new dating; the flight
+  experiments; the oak boomerang from Velsen; the gold-trimmed boomerangs
+  from Tutankhamun's tomb.
+
+--------------------------------------------------------------------------
+WHAT THIS FILM DOES NOT CLAIM
+--------------------------------------------------------------------------
+
+- That the Brabrand object was a boomerang. The authors find that it lacks
+  the features of a leister prong and shares those of a crescent-shaped
+  throwing stick. That is a judgement about form, made from a drawing, a
+  report and one published photograph. It is not proof of use.
+- That anyone knows what happened to the object. The paper says only that
+  it could not be located for examination.
+- That the four hazel sticks are throwing sticks. One fits the leister
+  pattern; for two the reading is called possible and plausible, not
+  proven; for the fourth both readings are allowed.
+- That replicas have been thrown. They have not; the film says so.
+- That the drawings in this film reproduce the object. Every outline is
+  schematic, drawn after the published description, and not to scale
+  unless a measurement is shown.
+- That the generated images show the real site, real people or real finds.
+  They show the TYPE of thing described and are labelled on screen.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+PHOTOGRAPH     = microscope image from the paper (Lauritsen & Riede 2026,
+                 CC BY 4.0), cropped; no AI label on screen.
+RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
+DIAGRAM        = drawn in code from the source's text; schematic.
+
+[01]  0:00   RECONSTRUCTION  An excavation on a Danish lakeshore, 1903 - painting
+[02]  0:05   DIAGRAM         Brabrand, Denmark: found in 1903
+[03]  0:13   DIAGRAM         The find and its age: more than 6,000 years
+[04]  0:17   RECONSTRUCTION  Old cloth-bound volumes on a shelf
+[05]  0:20   DIAGRAM         Then the label changed: a leister prong blank?
+[06]  0:31   RECONSTRUCTION  Gloved hands with a digital microscope and an empty mount
+[07]  0:34   DIAGRAM         What the new study had to work with
+[08]  0:40   RECONSTRUCTION  A lake shore at dawn
+      0:46   INTRO           the channel intro
+[09]  0:56   RECONSTRUCTION  A shallow lake in eastern Jutland
+[10]  1:02   DIAGRAM         Map: Brabrand, just west of Aarhus
+[11]  1:12   RECONSTRUCTION  A Stone Age fjord with a camp on a low rise - painting
+[12]  1:18   RECONSTRUCTION  Hunter-fishers at the water - painting
+[13]  1:28   RECONSTRUCTION  A shell midden in section
+[14]  1:33   RECONSTRUCTION  A case of Stone Age hunting and fishing gear
+[15]  1:37   RECONSTRUCTION  Fishing with nets from dugouts - painting
+[16]  1:41   RECONSTRUCTION  A pointed-base clay pot
+[17]  1:45   RECONSTRUCTION  Waterlogged timbers in a trench
+[18]  1:49   DIAGRAM         Section: why waterlogged wood survives
+[19]  1:57   RECONSTRUCTION  The dig of 1903 - painting
+[20]  2:05   DIAGRAM         Timeline: when the camp was in use (c. 4350-4270 BC)
+[21]  2:13   RECONSTRUCTION  Hands lifting a curved piece of wood from the mud - painting
+[22]  2:18   DIAGRAM         The object: maple, 41.5 cm
+[23]  2:22   DIAGRAM         The object: grip and pointed tips
+[24]  2:28   DIAGRAM         The object: one sharp edge, round toward the grip
+[25]  2:32   DIAGRAM         The object: cracked in two places
+[26]  2:37   RECONSTRUCTION  A journal volume of about 1906, open
+[27]  2:43   DIAGRAM         Title card: boomerang, or throwing stick (1906)
+[28]  2:46   RECONSTRUCTION  A hunter throwing a curved stick - painting
+[29]  2:51   DIAGRAM         A throwing stick: a length of wood that spins
+[30]  2:54   DIAGRAM         Spear and throwing stick: two ways of flying
+[31]  3:01   RECONSTRUCTION  Six throwing sticks and boomerangs of different shapes
+[32]  3:06   DIAGRAM         A boomerang is one kind of throwing stick
+[33]  3:08   DIAGRAM         Two flight paths: built to return, built to hit
+[34]  3:14   DIAGRAM         One weapon, a tangle of names
+[35]  3:18   RECONSTRUCTION  An Australian hunting boomerang on red sand
+[36]  3:23   DIAGRAM         How the new study uses the words
+[37]  3:29   RECONSTRUCTION  Two hunters in the reeds - painting
+[38]  3:34   RECONSTRUCTION  A curved stick spinning low over water - painting
+[39]  3:40   RECONSTRUCTION  A wicker fish trap and stakes
+[40]  3:43   RECONSTRUCTION  Night fishing from a dugout - painting
+[41]  3:50   DIAGRAM         The leister: a fishing spear with wooden prongs
+[42]  3:56   RECONSTRUCTION  A wooden leister striking at an eel - painting
+[43]  4:01   DIAGRAM         One prong: under 20 cm to over 50 cm
+[44]  4:07   RECONSTRUCTION  Coppiced hazel in a damp wood
+[45]  4:09   DIAGRAM         Found at every stage of the work
+[46]  4:15   DIAGRAM         How Brabrand's curved sticks were filed
+[47]  4:23   DIAGRAM         Only the maple piece was called a boomerang
+[48]  4:27   RECONSTRUCTION  An underwater excavation
+[49]  4:35   RECONSTRUCTION  Excavation monographs on a desk
+[50]  4:42   DIAGRAM         A second opinion: a blank
+[51]  4:46   DIAGRAM         A second opinion: a prong never finished
+[52]  4:49   DIAGRAM         A second opinion: the sharp edge as the start of a barb
+[53]  4:54   RECONSTRUCTION  A museum drawer of curved wooden prongs
+[54]  4:57   DIAGRAM         Map: a parallel at Timmendorf, Germany
+[55]  5:03   DIAGRAM         Title card: boomerang, or fishing spear
+[56]  5:05   RECONSTRUCTION  A magnifying glass on an old plate of drawings
+[57]  5:10   RECONSTRUCTION  A museum storeroom
+[58]  5:13   RECONSTRUCTION  Dawn over a Stone Age fjord - painting
+[59]  5:16   RECONSTRUCTION  Three hunters with bow and spears - painting
+[60]  5:22   RECONSTRUCTION  A plain bent stick on the forest floor
+[61]  5:26   RECONSTRUCTION  A university campus in Denmark
+[62]  5:34   DIAGRAM         The study: Antiquity, December 2026
+[63]  5:39   RECONSTRUCTION  A museum storeroom, one box drawn forward
+[64]  5:43   DIAGRAM         National Museum of Denmark: four curved sticks
+[65]  5:46   DIAGRAM         The boomerang could not be located
+[66]  5:52   RECONSTRUCTION  A conservation bench with calipers and camera
+[67]  5:58   DIAGRAM         The method: four sides, both ends
+[68]  6:02   RECONSTRUCTION  An excavation notebook of 1903
+[69]  6:09   RECONSTRUCTION  A photograph in a later book
+[70]  6:13   DIAGRAM         The records set against finished prongs
+[71]  6:17   DIAGRAM         Neither the shape nor the working matches
+[72]  6:22   DIAGRAM         No cut that is clearly the start of a barb
+[73]  6:27   RECONSTRUCTION  A planed board of maple with maple leaves
+[74]  6:32   DIAGRAM         Map: a maple throwing stick from Wangels
+[75]  6:39   DIAGRAM         Cross-section: the longer arm is oval
+[76]  6:46   DIAGRAM         Cross-section: the shorter arm, flat below and curved above
+[77]  6:51   DIAGRAM         Cross-section: lift and a faster spin
+[78]  6:55   DIAGRAM         Edges and tips: splintered
+[79]  6:57   RECONSTRUCTION  The splintered end of an old piece of wood
+[80]  7:02   DIAGRAM         The authors' conclusion about the boomerang
+[81]  7:11   DIAGRAM         A judgement about form, not proof of use
+[82]  7:17   DIAGRAM         The four sticks that could be handled
+[83]  7:21   RECONSTRUCTION  A naturally bent hazel branch
+[84]  7:25   RECONSTRUCTION  Fresh hazel and a flint blade
+[85]  7:32   RECONSTRUCTION  A handheld digital microscope
+[86]  7:39   PHOTOGRAPH      Straight and crescent-shaped cut marks on B1631 (fig. 6b)
+[87]  7:42   PHOTOGRAPH      Planing marks and facets on B1631 (fig. 6a)
+[88]  7:46   PHOTOGRAPH      Stop marks on B1632 (fig. 7a)
+[89]  7:49   PHOTOGRAPH      A reworked knot on B1631 (fig. 6c)
+[90]  7:54   PHOTOGRAPH      Bark at the elbow of B1642 (fig. 8d)
+[91]  7:58   DIAGRAM         What the microscope did not find: wear
+[92]  8:01   DIAGRAM         None of the four shows use-wear
+[93]  8:06   DIAGRAM         Three explanations left open
+[94]  8:13   DIAGRAM         Shape has to decide, and the shapes disagree
+[95]  8:18   DIAGRAM         B1631: a barb at the elbow
+[96]  8:21   DIAGRAM         B1631 fits the leister pattern
+[97]  8:25   DIAGRAM         B1632 and B1633: no barb, no thinned tip, no shaft
+[98]  8:30   DIAGRAM         B1632 and B1633: one flat end, one pointed end
+[99]  8:36   DIAGRAM         Map: the same outline at Egolzwil, Switzerland
+[100]  8:43   DIAGRAM         Possible and plausible, not proven
+[101]  8:48   DIAGRAM         B1642: 52 cm long
+[102]  8:52   DIAGRAM         Lengths: finished prongs, blanks, and B1642
+[103]  9:00   DIAGRAM         Lengths: one exception from Lithuania
+[104]  9:07   PHOTOGRAPH      Cut marks near the tip of B1642 (fig. 8a)
+[105]  9:14   DIAGRAM         B1642: the authors allow both readings
+[106]  9:20   RECONSTRUCTION  An old laboratory balance
+[107]  9:27   RECONSTRUCTION  A conservation bench of around 1903
+[108]  9:33   RECONSTRUCTION  Resin-soaked archaeological wood, close
+[109]  9:37   RECONSTRUCTION  Rotten wood dissolving in dry soil
+[110]  9:41   RECONSTRUCTION  A drawer of assorted wooden implements
+[111]  9:45   RECONSTRUCTION  A lakeshore 300,000 years ago - painting
+[112]  9:50   DIAGRAM         Schoningen, Germany: a spruce stick of 77 cm
+[113]  9:59   DIAGRAM         How old: about 300,000 years
+[114]  10:03  RECONSTRUCTION  An early hunter after a throw - painting
+[115]  10:07  DIAGRAM         Thrown, spinning: perhaps 30 metres
+[116]  10:09  RECONSTRUCTION  A cave mouth in a limestone crag
+[117]  10:15  DIAGRAM         Oblazowa Cave, Poland: a crescent of mammoth tusk
+[118]  10:20  DIAGRAM         Oblazowa: around 40,000 years; it can fly straight
+[119]  10:26  DIAGRAM         Velsen, the Netherlands: an oak boomerang
+[120]  10:32  RECONSTRUCTION  A tomb chamber with chests and curved sticks - painting
+[121]  10:38  DIAGRAM         Among recent hunting peoples: throwing sticks worldwide
+[122]  10:43  RECONSTRUCTION  An empty Stone Age shore - painting
+[123]  10:49  RECONSTRUCTION  Three old axe handles
+[124]  10:53  DIAGRAM         Two near-identical tools filed as axe handles
+[125]  10:59  DIAGRAM         Mejlo: an oak object with a double bend
+[126]  11:04  DIAGRAM         Map: other puzzling pieces from the same culture
+[127]  11:07  DIAGRAM         Map: all resemble throwing sticks recorded elsewhere
+[128]  11:11  RECONSTRUCTION  A hare and roe deer at a wood's edge - painting
+[129]  11:15  RECONSTRUCTION  Ducks and geese rising from the reeds - painting
+[130]  11:20  RECONSTRUCTION  A hand holding a bent hazel branch
+[131]  11:25  DIAGRAM         One bent hazel branch, two possible tools
+[132]  11:30  RECONSTRUCTION  Hands shaving a bent branch with a flint blade - painting
+[133]  11:34  RECONSTRUCTION  A Stone Age camp at work - painting
+[134]  11:42  DIAGRAM         Reworked, or used for more than one purpose
+[135]  11:48  DIAGRAM         So what was the Brabrand boomerang?
+[136]  11:51  DIAGRAM         Not decided: the authors say so
+[137]  11:56  RECONSTRUCTION  A printed article on a desk
+[138]  11:58  DIAGRAM         What has changed: the default
+[139]  12:01  RECONSTRUCTION  A drawer of bent wooden pieces with blank labels
+[140]  12:08  RECONSTRUCTION  Two wood blanks on a workbench
+[141]  12:11  RECONSTRUCTION  Hands carving a crescent of wood
+[142]  12:15  RECONSTRUCTION  A person throwing a wooden replica in a field
+[143]  12:16  DIAGRAM         A drawing from 1906
+[144]  12:21  RECONSTRUCTION  A museum storeroom, the aisle
+
+--------------------------------------------------------------------------
+HOW THIS FILM WAS MADE
+--------------------------------------------------------------------------
+
+The narration is synthetic speech. Six microscope images are real, from the
+paper's figures 6-8 (CC BY 4.0, cropped); these carry no AI label. Every
+other still is generated or drawn; none of the generated images reproduces
+the real site, a real person or a real find, and each is labelled on screen.
+The Brabrand object itself appears only as a schematic outline drawn in code
+after the published description. Maps show places only, without coastlines.
+
+The short channel intro after the opening is a generated film sequence
+(Higgsfield, Happy Wan) with composed music and set lettering.
+
+The opening seconds are built to work without sound, and on-screen text is
+set large for viewers watching on a television.
+
+Corrections and questions: the comment thread under the video.
