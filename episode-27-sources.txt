@@ -1,0 +1,244 @@
+THE BURIED WORLD
+Episode 27 - Pompeii Is on This Roman Map. So Is a City Named 250 Years Later
+
+Full source list
+
+Last updated 31 December 2026
+
+
+SOURCES AND LIMITS
+
+This film is about one object: the Tabula Peutingeriana (Vienna, Austrian
+National Library, Cod. 324), a parchment map of the roads of the Roman
+world, copied around the year 1200 from a lost ancient map. It asks two
+questions that are still open: when the original was made, and what it was
+for. It does not answer either.
+
+We did not have access to the body of the two monographs (Talbert 2010,
+Albu 2014), to Rathmann's book, or to Weber's commentary of 1976. The film
+gives each thesis in one sentence, with its author's name and that author's
+own caution, from the publishers' excerpts, from articles and from reviews.
+The companion file folge-27-method.txt (published as episode-27-method.txt)
+holds the complete fact-check table, block by block, and a list of
+everything we could not verify.
+
+
+THE PUBLICATIONS
+
+1. Talbert, R. J. A. (2010). Rome's World: The Peutinger Map Reconsidered.
+  Cambridge University Press. doi:10.1017/CBO9780511686863.
+  Read: publisher's excerpt (introduction, opening of chapter 1) and the
+  author's online database of the map's names.
+  -- Source of: the dimensions; the dating of the copy; the thesis of a
+  display piece of about AD 300, and "no more than conjecture".
+
+2. Albu, E. (2014). The Medieval Peutinger Map: Imperial Roman Revival in a
+  German Empire. Cambridge University Press. doi:10.1017/CBO9781107444997.
+  Read: publisher's excerpt (chapter 1).
+  -- Source of: the Carolingian thesis; the count of about 2,700 places.
+
+3. Dilke, O. A. W. (1987). Itineraries and Geographical Maps in the Early
+  and Late Roman Empires. In Harley and Woodward (eds.), The History of
+  Cartography, vol. 1, 234-257. University of Chicago Press. Open access.
+  Read: full text.
+  -- Source of: the itineraries (Vicarello goblets, Bordeaux pilgrim), the
+  Dura-Europos fragment, the Colmar annals, the mileage figure.
+
+4. Miller, K. (1887/1888). Die Weltkarte des Castorius genannt die
+  Peutingersche Tafel. Ravensburg. Public domain. Read: scan (history,
+  editions, dating).
+  -- Source of: the history of the roll from 1508 to 1863; the editions;
+  the earlier datings; the count of 68,651 miles; and every map image in
+  the film.
+
+5. Rathmann, M. (2011-2012). Neue Perspektiven zur Tabula Peutingeriana.
+  Geographia Antiqua 20-21, 83-102. Read: full text. Also: New Perspectives
+  on the Tabula Peutingeriana II, Orbis Terrarum 18 (2020), first pages.
+  -- Source of: the Hellenistic thesis and its chain of copies.
+
+6. Weber, E. (2017). Review in Tyche 32, 319-321. Read: full text.
+  -- Source of: sheet sizes. Weber's dating (last revision about 435) is
+  reported as Rathmann and the UNESCO form report it.
+
+7. Reviews read in full: Burri on Talbert, Bryn Mawr Classical Review
+  2012.04.14; Romer on Albu, BMCR 2015.08.33; Bekker-Nielsen, BMCR
+  2009.06.07, and The Classical Review 67(2), 2017, 534-536,
+  doi:10.1017/S0009840X17000968; Horst, Imago Mundi 70(1), 2018, 128,
+  doi:10.1080/03085694.2018.1382131; Guenther, Journal of Ancient
+  Civilizations 38/1 (2023), from p. 63.
+
+8. Fodorean, F.-G. (2017). Arheoloski vestnik 68, 337-348. Open access.
+
+9. UNESCO Memory of the World: nomination form Ref. 2006-12 and the
+  register page for the Tabula Peutingeriana.
+
+10. Catholic University of Eichstaett-Ingolstadt, news item of 21 April
+  2026 on multispectral imaging of the map. A press release, not a study.
+
+11. Press, used only where the film says "press": BBC News, 26 November
+  2007; Frankfurter Allgemeine Zeitung, 25 January 2019.
+
+
+THE IMAGES
+
+Every detail of the map in this film comes from Konrad Miller's coloured
+redrawing of 1887/1888, which is in the public domain. It is a corrected
+redrawing based on the engraving of 1753, not a photograph of the
+parchment; the film says so. No photograph of the parchment itself is used.
+
+Four further shots are historical images in the public domain: Hans
+Burgkmair's memorial woodcut of Conrad Celtis, 1507 (National Gallery of
+Art, Washington, CC0); an engraved portrait of Konrad Peutinger, 1795
+(Rijksmuseum, CC0); sheet 1 of the first complete edition of the map,
+Antwerp 1598 (Bibliotheque nationale de France, Gallica); and Jacob van
+Schuppen's portrait of Prince Eugene of Savoy, 1718 (Rijksmuseum). All four
+were taken from Wikimedia Commons. These shots and the map details carry no
+AI marking and are listed below as FACSIMILE.
+
+The libraries, scriptoria, roads and people at work are AI reconstructions,
+labelled on screen with the EU marking and "AI RECONSTRUCTION". None of
+them shows the map's content, and no AI image in this film imitates the map.
+
+The timelines, charts and diagrams are drawn in code; they are our own
+simplified schematics. No diagram redraws the map: sheets stand as empty
+rectangles.
+
+
+WHAT THE FILM DOES NOT CLAIM
+
+- When the original was made. Four dates are under discussion.
+- What the map was for.
+- That travellers used it on the road, or that they did not.
+- That its distances have been tested as a whole. We found no such study.
+- Where and when Celtis obtained it.
+- That the map with Spain and Britain is original. That western end is
+  Miller's reconstruction of 1898.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+FACSIMILE      = historical image in the public domain (a detail of
+                 Miller's redrawing of 1887/88 unless named otherwise);
+                 no AI marking.
+RECONSTRUCTION = generated image, labelled on screen.
+DIAGRAM        = drawn in code from the sources; schematic.
+
+Shots 88-97 are second images inside long blocks; they are listed in
+number order, their time code shows where they stand.
+
+[01]  0:00   FACSIMILE       Miller 1887/88: Italy, the Adriatic and North Africa
+[02]  0:05   FACSIMILE       Miller 1887/88: Rome, enthroned
+[03]  0:11   RECONSTRUCTION  A medieval scribe around the year 1200 seen from behind at a slanted wooden writing desk in a stone scriptoriu - reconstruction painting
+[04]  0:17   FACSIMILE       Miller 1887/88: the Bay of Naples with Pompeis, Oplontis, Herclanum and Stabios
+[05]  0:32   DIAGRAM         Question card: when was it made, what was it for? Pompeii buried 79, Constantinople named after 330, the parchment about 1200
+[06]  0:37   FACSIMILE       Miller 1887/88: the Bosporus and Asia Minor with Constantinopolis
+[07]  0:54   RECONSTRUCTION  The great hall of a baroque court library - reconstruction
+[08]  1:01   DIAGRAM         Diagram: eleven sheets, each 60-70 cm wide and about a foot high (schematic)
+[09]  1:08   DIAGRAM         Moving diagram: one roll until 1863, then eleven separate sheets
+[10]  1:17   DIAGRAM         Number card: 6.72-6.82 m long, about 22 times as long as high
+[11]  1:28   RECONSTRUCTION  A pair of hands in thin white cotton gloves lifting the lid of a wide - reconstruction
+[12]  1:44   FACSIMILE       Miller 1887/88: title of the redrawing, 'Recognovit Conrad Miller 1887'
+[13]  2:02   RECONSTRUCTION  A small island with a Romanesque abbey church and low monastery buildings among trees - reconstruction painting
+[14]  2:14   RECONSTRUCTION  A Dominican friar in a white habit and black cloak seen from behind - reconstruction painting
+[15]  2:32   DIAGRAM         Moving diagram: a grid pulled out into a ribbon (schematic, not to scale)
+[16]  2:41   FACSIMILE       Miller 1887/88: Italy stretched across the map
+[17]  2:48   FACSIMILE       Miller 1887/88: Rome above, Carthage (Chartagine colon.) below
+[18]  2:55   FACSIMILE       Miller 1887/88: the eastern end: India and the island of Taprobane
+[19]  3:03   FACSIMILE       Miller 1887/88: the western edge, where the map breaks off
+[20]  3:07   DIAGRAM         Diagram: eleven surviving sheets and one to four lost ones at the western end
+[21]  3:22   FACSIMILE       Miller 1887/88: road lines with their steps, North Africa
+[22]  3:31   FACSIMILE       Miller 1887/88: stations and distance figures in Campania
+[23]  3:36   FACSIMILE       Miller 1887/88: Lyon: 'Lugduno caput Galliarum usque hic legas'
+[24]  3:44   FACSIMILE       Miller 1887/88: the roads of the far east
+[25]  3:49   DIAGRAM         Number card: about 2,700 settlements, up to about 4,000 entries
+[26]  3:59   FACSIMILE       Miller 1887/88: pictorial symbols in Gaul
+[27]  4:17   FACSIMILE       Miller 1887/88: Antioch, enthroned
+[28]  4:28   DIAGRAM         Moving bars: 68,651 Roman miles (Miller 1887), about 70,000 in later handbooks
+[29]  4:47   FACSIMILE       Miller 1887/88: India, at the edge of the map
+[30]  4:51   FACSIMILE       Miller 1887/88: 'Hic cenocephali nascuntur. - here dog-headed men are born
+[31]  4:57   FACSIMILE       Miller 1887/88: 'Hic Alexander responsum accepit'
+[32]  5:06   FACSIMILE       Miller 1887/88: 'Templ. Augusti' beside Muziris
+[33]  5:17   RECONSTRUCTION  A scholar around the year 1500 in a long dark gown and a soft cap - reconstruction painting
+[34]  5:30   RECONSTRUCTION  Deep wooden pigeonhole shelves in an old monastery library holding many rolled parchments seen end-on and stac - reconstruction
+[35]  5:45   FACSIMILE       Hans Burgkmair, memorial woodcut of Conrad Celtis, 1507 (National Gallery of Art, Washington, CC0)
+[36]  5:51   RECONSTRUCTION  Two scholars in early sixteenth-century gowns at a table in a panelled study - reconstruction painting
+[37]  6:02   DIAGRAM         Quote card: Itinerarium Antonini Pii, the name in Celtis's will of 24 January 1508
+[38]  6:10   FACSIMILE       Portrait of Konrad Peutinger, engraving, 1795 (Rijksmuseum, CC0)
+[39]  6:17   RECONSTRUCTION  An engraver's workshop in Antwerp around 1598 - reconstruction painting
+[40]  6:38   RECONSTRUCTION  An old iron-bound wooden chest standing open in a dusty attic room - reconstruction
+[41]  6:44   RECONSTRUCTION  A nobleman in an early eighteenth-century coat and long wig - reconstruction painting
+[42]  7:00   DIAGRAM         Moving timeline: 1508, 1591, 1598, 1753, 1863, 1888
+[43]  7:14   FACSIMILE       Miller 1887/88: southern Italy, Sicily and Greece
+[44]  7:22   FACSIMILE       Miller 1887/88: Pompeis with its symbol; Herclanum and Stabios as names
+[45]  7:28   FACSIMILE       Miller 1887/88: Oplontis
+[46]  7:42   RECONSTRUCTION  A long straight paved street in the excavated ruins of a Roman town - reconstruction
+[47]  7:49   FACSIMILE       Miller 1887/88: Constantinopolis, enthroned, on the Bosporus
+[48]  8:01   FACSIMILE       Miller 1887/88: 'Ad sanctum Petrum' beside Rome
+[49]  8:17   FACSIMILE       Miller 1887/88: FRANCIA along the Rhine
+[50]  8:28   DIAGRAM         Layer chart: names from the late Republic to late antiquity on a parchment of about 1200
+[51]  8:31   FACSIMILE       Miller 1887/88: the eastern Mediterranean, from Greece to the Levant
+[52]  8:43   DIAGRAM         Timeline: datings proposed before 1887, as listed by Miller
+[53]  8:53   RECONSTRUCTION  A long colonnaded portico in Rome in the time of Augustus, seen along its length - reconstruction painting
+[54]  9:05   DIAGRAM         Text card: Agrippa's map - no evidence of roads on it; perhaps a text
+[55]  9:14   FACSIMILE       Miller 1887/88: Rome: one of the three enthroned cities
+[56]  9:33   RECONSTRUCTION  A very large flat folio volume with a plain dark cloth cover lying closed on a wide reading-room table under a - reconstruction
+[57]  9:46   RECONSTRUCTION  Two late Roman clerks in plain long-sleeved tunics seen from the side at a long table in a pillared hall - reconstruction painting
+[58]  10:00  RECONSTRUCTION  The interior of a late Roman imperial reception hall around the year 300 - reconstruction painting
+[59]  10:12  DIAGRAM         Quote card: 'no more than conjecture' (Talbert 2010, on his own conclusions)
+[60]  10:16  RECONSTRUCTION  Inside a Carolingian monastery scriptorium - reconstruction painting
+[61]  10:31  DIAGRAM         Diagram: Rathmann's chain of copies from about 200 BC to about 1200
+[62]  10:48  RECONSTRUCTION  A scholar's desk seen from above at an angle - reconstruction
+[63]  10:53  DIAGRAM         Moving timeline: four datings of the original, about 200 BC to about 800
+[64]  11:12  RECONSTRUCTION  An ancient Roman road of large worn basalt paving stones running straight through open countryside between umb - reconstruction
+[65]  11:19  DIAGRAM         Quote card: the UNESCO nomination form on the cursus publicus, marked as disputed
+[66]  11:27  FACSIMILE       Miller 1887/88: roads between the Alps and the Danube
+[67]  11:34  RECONSTRUCTION  A Roman traveller in a hooded cloak seen from behind - reconstruction painting
+[68]  11:41  DIAGRAM         Diagram: two itineraries as lists - Cadiz to Rome, Bordeaux to Jerusalem (stations not shown)
+[69]  11:56  DIAGRAM         Diagram: an itinerary against the unrolled map (not to scale)
+[70]  12:04  FACSIMILE       Miller 1887/88: the tangle of distance figures north of Rome
+[71]  12:16  RECONSTRUCTION  Extreme close-up of the edge of a sheet of old cream parchment lying on dark cloth under raking light - reconstruction
+[72]  12:26  RECONSTRUCTION  A Roman courier on horseback seen from behind and far off - reconstruction painting
+[73]  12:42  FACSIMILE       Miller 1887/88: Herclanum - vi - Oplontis - iii - Pompeis
+[74]  12:52  DIAGRAM         Text card: a test of all the distances - not found in the literature we read
+[75]  12:57  DIAGRAM         Diagram: the Dura-Europos fragment (45 x 18 cm) against the Peutinger map, same scale
+[76]  13:17  DIAGRAM         Diagram: two readings - a list of roads that happens to be drawn, or a picture of the world that happens to carry roads
+[77]  13:33  FACSIMILE       Miller 1887/88: the green sea between Italy and Greece
+[78]  13:38  RECONSTRUCTION  Macro photograph of a broad band of old green copper paint on cream parchment - reconstruction
+[79]  13:44  FACSIMILE       Miller 1887/88: islands and sea names in the Aegean
+[80]  13:54  RECONSTRUCTION  A camera on a tall copy stand pointing straight down at a blank sheet of old parchment on a black table - reconstruction
+[81]  14:07  RECONSTRUCTION  A darkened imaging room seen from the doorway - reconstruction
+[82]  14:20  RECONSTRUCTION  An empty reading desk in a university library with a green lamp - reconstruction
+[83]  14:25  FACSIMILE       Miller 1887/88: Rome and central Italy
+[84]  14:38  FACSIMILE       Miller 1887/88: the Bay of Naples
+[85]  14:48  RECONSTRUCTION  Close view of a hand holding a fine brush - reconstruction painting
+[86]  14:55  FACSIMILE       Miller 1887/88: Asia Minor and the Levant
+[87]  15:02  FACSIMILE       Miller 1887/88: the torn western edge
+[88]  0:25   FACSIMILE       Miller 1887/88: Constantinopolis, enthroned, on the Bosporus
+[89]  4:08   FACSIMILE       Miller 1887/88: pictorial symbols along the Rhine and the Danube
+[90]  8:09   FACSIMILE       Miller 1887/88: Aelia Capitolina 'antea dicta Herusalem' and the desert of Sinai
+[91]  9:24   FACSIMILE       Miller 1887/88: Antioch: another of the three enthroned cities
+[92]  1:53   FACSIMILE       Miller 1887/88: Gaul, the Alps and northern Italy in Miller's redrawing
+[93]  6:28   FACSIMILE       The first complete edition, Antwerp 1598 (Welser/Moretus, after Ortelius), sheet 1 (Bibliotheque nationale de France, public domain)
+[94]  2:23   DIAGRAM         Text card: the Colmar entry for 1265, and why it is not this map
+[95]  1:36   DIAGRAM         Text card: 2007, UNESCO Memory of the World; on display for a single day (press reports)
+[96]  6:52   FACSIMILE       Prince Eugene of Savoy, painting by Jacob van Schuppen, 1718 (Rijksmuseum, public domain)
+[97]  12:34  FACSIMILE       Miller 1887/88: roads north of the Alps
+
+
+WHAT THE IMAGES ARE
+
+Of the 97 shots, 46 are historical images in the public domain - details
+of Konrad Miller's redrawing of the map (Ravensburg 1887/1888) and four
+further images named above - shown without AI marking. The 27
+generated shots - libraries, scriptoria, roads, people at work - are AI
+reconstructions of scenes of the kind, not published photographs and not a
+protected library or museum image. They are marked on screen with the EU
+marking in the first fifteen seconds and with an "AI RECONSTRUCTION" label
+on every such shot.
+
+The 24 diagrams are drawn in code from the sources above. They are our own
+simplified schematics, and none of them redraws the map.
+
+Corrections are welcome and will be made out loud.

@@ -1,0 +1,191 @@
+HOW THIS FILM WAS MADE - The Buried World, Episode 27
+"The Peutinger Map" - Vienna, Austrian National Library, Cod. 324
+
+This film is about one object: the Tabula Peutingeriana, a parchment map of
+the roads of the Roman world, painted around the year 1200 as a copy of a
+lost ancient map - and about two questions that are still open: when the
+original was made, and what it was for.
+
+PICTURES. This film mixes three kinds of image, and the sources file says
+which is which, shot by shot. (1) Real historical reproductions, shown without
+the AI mark: Konrad Miller's coloured redrawing of the map (Die Weltkarte des
+Castorius genannt die Peutingersche Tafel, Ravensburg 1887/1888), which is in
+the public domain, and four further public-domain images (a woodcut of
+Celtis, 1507; an engraved portrait of Peutinger, 1795; a sheet of the Antwerp
+edition of 1598; a painted portrait of Prince Eugene, 1718). No photograph of
+the parchment itself is used. Miller's version is a corrected redrawing of the engraving
+of 1753, not a photograph; the film says so (block 12). (2) AI
+reconstructions, labelled on screen (EU marking, "AI RECONSTRUCTION"):
+libraries, scriptoria, people at work. None of them shows the map's content;
+no AI image in this film imitates the map. (3) Maps and diagrams drawn in
+code, our own simplified schematics; some of them move. The moving versions
+are rendered from the same drawing code and end on the still diagram.
+
+SOURCE HIERARCHY. We did NOT have access to the body of the two monographs
+(Talbert 2010, Albu 2014), to Rathmann's book in any edition, to Weber's
+commentary of 1976, or to the library's own catalogue record. What we read:
+- R. J. A. Talbert, Rome's World: The Peutinger Map Reconsidered (Cambridge
+  UP 2010), doi:10.1017/CBO9780511686863 - publisher's excerpt (Introduction
+  pp. 1-9, opening of ch. 1), frontmatter, and his online database of the
+  map's names (Internet Archive copy of 2024). Crossref: published-print
+  2010-08-16, published-online 2013-12-05, created 2013-12-05.
+- E. Albu, The Medieval Peutinger Map (Cambridge UP 2014),
+  doi:10.1017/CBO9781107444997 - publisher's excerpt (ch. 1). Crossref:
+  published-print 2014-08-29, published-online 2014-09-05, created 2014-09-06.
+- O. A. W. Dilke, "Itineraries and Geographical Maps in the Early and Late
+  Roman Empires", in Harley & Woodward (eds.), The History of Cartography,
+  vol. 1 (Chicago 1987), ch. 14, pp. 234-257 (open access, full text).
+- K. Miller, Die Weltkarte des Castorius genannt die Peutingersche Tafel
+  (Ravensburg 1887), archive.org scan (history, editions, dating sections).
+- M. Rathmann, "Neue Perspektiven zur Tabula Peutingeriana", Geographia
+  Antiqua 20-21 (2011-2012), 83-102 (full); the expanded German version
+  (AKAN series, searched); "New Perspectives on the Tabula Peutingeriana II",
+  Orbis Terrarum 18 (2020) (first pages only); Aristeas 22 (2020), pp. 72-80.
+- Reviews read in full: R. Burri on Talbert, Bryn Mawr Classical Review
+  2012.04.14; F. E. Romer on Albu, BMCR 2015.08.33; T. Bekker-Nielsen, BMCR
+  2009.06.07, and "A New Edition of the Peutinger Table", The Classical
+  Review 67(2), 2017, 534-536, doi:10.1017/S0009840X17000968 (Crossref:
+  published-print 2017-10, published-online 2017-05-22, created 2017-05-21);
+  E. Weber, Tyche 32 (2017), 319-321; T. Horst, Imago Mundi 70(1), 2018, 128,
+  doi:10.1080/03085694.2018.1382131 (Crossref: published-print 2018-01-02,
+  published-online 2017-11-15, created 2017-11-21); S. Guenther, Journal of
+  Ancient Civilizations 38/1 (2023), from p. 63 (cited by journal and page;
+  its printed DOI did not resolve at Crossref).
+- F.-G. Fodorean, Arheoloski vestnik 68 (2017), 337-348 (open access).
+- UNESCO Memory of the World: nomination form Ref. 2006-12 (lodged by the
+  Austrian National Library) and the register page.
+- Catholic University of Eichstaett-Ingolstadt, news item of 21 April 2026 on
+  multispectral imaging - an institutional PRESS RELEASE, not a study.
+- Press, used only where named as press: BBC News, 26 November 2007;
+  Frankfurter Allgemeine Zeitung, 25 January 2019.
+All four DOIs above were resolved at Crossref on 31 December 2026 (type,
+journal, volume, pages, authors checked; the three date fields read
+separately). The full working dossier with every variant is kept with the
+production (DOSSIER.md, parts A-I).
+
+WHAT WE COULD NOT CHECK, AND WHAT THE FILM THEREFORE DOES NOT SAY
+- The arguments in the body of Talbert's and Albu's books reach us only
+  through their own introductions and through reviewers. The film gives each
+  thesis in one sentence and adds the author's own caution.
+- Weber's dating (last revision c. 435) is reported as Rathmann and the
+  UNESCO form report it; Weber's own study of 1976 was not opened.
+- Where and when Celtis obtained the roll is undocumented. The film names no
+  town and no year, and gives the theft only as a disagreement (Rathmann:
+  "with some probability"; Miller: no firm basis).
+- The year in which Prince Eugene bought the roll differs between sources
+  (1715, 1717, "apparently 1720"). The film gives only the price.
+- "One step in the road line = one day's travel" appears only in a 2007 BBC
+  interview and in Wikipedia; Miller rejects it. Not in the film.
+- "200,000 km of roads" and "555 cities" circulate widely. We found no
+  scholarly source for the first; the second is a count of symbols, 33 of
+  them unnamed. Not in the film.
+- Whether a temple of Augustus stood at Muziris: no source read confirms it.
+  The film says only that the map draws one.
+- A systematic test of the map's distances: not found. The film says so.
+- The 2026 multispectral campaign: press release and a magazine article only.
+- The display of the original "for one day" in 2007 rests on press reports.
+- The Vicarello goblets and the Bordeaux itinerary are cited from Dilke, not
+  from their own editions.
+
+FACT-CHECK TABLE (checked on 31 December 2026; "b" = block of the script)
+Claim | Source | Result
+b01 nearly seven metres long, about a foot high | Talbert 2010 "672 cm wide by 33 tall"; Miller 1887 6.82 m x 34 cm; Horst 2018 "nearly seven metres" | confirmed; wording chosen because the length varies
+b02 famous as the only Roman road map | BBC 2007 "the only surviving copy of a road map from the late Roman Empire"; Talbert 2010 blurb | confirmed as the popular description; qualified in b03, b75, b83
+b03 painted around 1200, medieval copy of a lost original | Burri 2012 "produced around A.D. 1200"; Talbert 2010 "a copy at several removes of a lost Roman forerunner"; Romer 2015 "ca. 1175-1225" | confirmed
+b04 Pompeii on the map; buried 79 | Talbert database 5B5 "Pompeis"; Rathmann 2020 "destroyed by Mount Vesuvius in AD 79" | confirmed
+b04 Constantinople; name not before 330 | Talbert database 8B1 "Constantinopolis"; Rathmann 2020: name "only existed after AD 330" | confirmed
+b06 eleven sheets of parchment | Talbert 2010 "set of eleven parchment segments"; UNESCO form | confirmed
+b07 Austrian National Library, Cod. 324 | UNESCO form "under the shelfmark Cod. 324"; Horst 2018 | confirmed
+b08 sheets about a foot high, 60-70 cm wide | Weber 2017 "zwischen 60 und 70 cm breit", "ungefaehr 34 cm hoch"; Burri 2012 "58 and 70 cm" | confirmed
+b09 once one roll; separated 1863 for protection | Miller 1887 "1863 wurden die 11 Segmente getrennt"; Dilke 1987 "originally a long, narrow parchment roll" | confirmed
+b10 6.72 to 6.82 m | Talbert 672 cm; Albu 671.7 cm; Dilke 6.75 m; Miller 6.808 m (sum of sheets), 6.82 m (roll) | confirmed as the range of the printed values
+b10 about 22 times as long as high | Albu 2014 "twenty-two times longer than it is high" | confirmed
+b11 original rarely shown, readers get a facsimile | UNESCO form: access "restricted to the facsimile published in 1976"; Talbert 2010 | confirmed
+b11 UNESCO Memory of the World register 2007 | UNESCO register page "Registration Year: 2007" | confirmed
+b11 displayed for a single day (press) | BBC News 26 Nov 2007 "on display for one day" | PRESS ONLY - said as "according to press reports"
+b12 Miller's coloured redrawing, 1888 | Rathmann 2020 "Miller, Ravensburg 1888 (coloured and corrected version of Scheyb's edition)"; title page of the commentary 1887 | confirmed (commentary 1887, map 1888)
+b13 script dates it to c. 1200; place not recorded; Reichenau favoured | Rathmann 2020: Lieb's Reichenau view "has found many supporters"; Burri 2012 "supposedly in the south German region or Alsace" | confirmed as a proposal
+b14 Dominican, 1265, twelve skins; identification rejected, script older | Rathmann 2020 quoting the Annales Colmarienses minores ("in pelles 12"); Dilke 1987 "evidently not"; Miller 1887 | confirmed (Latin text not shown on screen: MGH not opened)
+b15 stretched east-west, squeezed north-south | Albu 2014 "stretched like an east-west ribbon" | confirmed
+b16 Italy about a third of the width | Albu 2014 "lengthened to fill one-third of the map's width" | confirmed
+b17 Rome nearer to Carthage than Naples to Pompeii | Dilke 1987 | confirmed
+b18 eastern end: India, Taprobane | Talbert database 11C4 "Insula Taprobane"; India | confirmed (Taprobane = Sri Lanka: standard identification)
+b18-b19 western end lost: Britain, Iberia, western North Africa | Rathmann 2011-12 "Britannien, Iberien, Westafrika" | confirmed as inference
+b20 one, two, three or four sheets | Miller (one); Rathmann 2011-12 (one or two); Talbert via Burri (three); Rathmann's book via the LGBB review (three or four) | confirmed as a disagreement
+b20 complete version = Miller's reconstruction, 1898 | Burri 2012 n. 4 (Mappae mundi VI, pl. 5); Albu 2014 "In 1898"; Talbert 2010 | confirmed
+b21-b22 red road lines, steps with name and distance | Albu 2014 roads "in red ink"; Miller 1887 "Haken" | confirmed
+b23 mostly Roman miles; leagues announced at Lyon | Dilke 1987; Talbert database 1B5 "Lugduno caput Galliarum usque hic legas" | confirmed
+b24 parasangs in Persian lands | Dilke 1987 "for Persian lands in parasangs" | confirmed (one source, named in the film)
+b25 about 2,700 settlements; up to about 4,000 entries | Albu 2014 "close to 2,700 places"; Fodorean 2017 "around 2700 settlements"; Rathmann "rund 4000 Eintraege"; Horst 2018 "more than 4,000 placenames" | confirmed as the range
+b26 around 550 pictorial symbols | Albu 2014 "more than 550 vignettes"; Bekker-Nielsen 2017 "c. 550 vignettes" | confirmed
+b26 six walled cities incl. Ravenna, Nicaea; Carthage, Ephesus, Alexandria without special sign | Dilke 1987 | confirmed
+b27 three enthroned figures: Rome, Constantinople, Antioch | Dilke 1987; Miller 1887 | confirmed
+b27 twelve named roads from Rome | Dilke 1987 "twelve main roads"; Talbert database | confirmed
+b28 Miller 68,651 Roman miles (1887) | Miller 1887 "zusammen 68651 R. M." | confirmed
+b28 about 70,000 Roman miles, 104,000 km | Dilke 1987 "some 70,000 Roman miles (104,000 km)"; Albu 2014 | confirmed
+b28 not every number assignable | Rathmann 2011-12 | confirmed
+b30 dog-headed men; elephants | Talbert database 8C5 "Hic cenocephali nascuntur"; 11C4 "In his locis elephanti nascuntur" | confirmed
+b31 Alexander's oracle | Talbert database 11B4-5 "Hic Alexander responsum accepit usque quo Alexander" | confirmed
+b32 temple of Augustus drawn at Muziris | Talbert database 11C5 "Templum Augusti", "Muziris" | confirmed as a drawing; a real building NOT FOUND, said so
+b33 Celtis around 1500; where/when/how undocumented | Talbert 2010 "Around 1500, it seems"; Burri 2012 "unknown place and ... unknown moment" | confirmed
+b34 "found in a certain library"; five towns | Miller 1887 (Beatus Rhenanus 1531, "in bibliotheca quadam reperta"; Worms, Speyer, Colmar, Tegernsee, Basel) | confirmed
+b34 theft: Rathmann probable, Miller no basis | LGBB 2017 quoting Rathmann "Mit einiger Wahrscheinlichkeit"; Miller 1887 | confirmed as a disagreement
+b35 will of 24 January 1508; died 4 February (eleven days) | Talbert 2010; Weber 2017 | confirmed; 24 Jan to 4 Feb = 11 days
+b36 left to Peutinger, who already had it; public use in a library | will as printed by Talbert 2010; Dilke 1987 | confirmed
+b37 called "Itinerarium Antonini Pii" | will as printed by Talbert 2010 | confirmed
+b38 privilege 1511, never published | Miller 1887 "Die Tabula hat er nie herausgegeben"; LGBB 2017 (privilege 1511) | confirmed
+b39 1591 fragments, Venice | Miller 1887 "Venetiis apud Aldum 1591" | confirmed
+b39 Antwerp end of 1598; little over half size; Ortelius died 28 June 1598, seven of eight plates | Miller 1887; Talbert 2010 "little over half-size" | confirmed
+b40 rediscovered 1714 | Miller 1887; Talbert 2010 contents "Changes of Ownership (1714-1738)" | confirmed
+b41 via a bookseller to Prince Eugene, 100 ducats | Miller 1887 "um den Preis von 100 Dukaten" | confirmed; year omitted (three variants)
+b41 court library 1738; 230 years after 1508 | Miller 1887; LGBB 2017; ISAW | confirmed; 1738 - 1508 = 230
+b42 1753 only full-size engraving, oiled paper, misreadings | Talbert 2010 frontispiece; Miller 1887 | confirmed
+b42 Miller's version a corrected redrawing of it | Rathmann 2020 | confirmed
+b44 Pompeii with symbol; Herculaneum, Stabiae as names | Talbert database 5B5, 5B4, 5C5 | confirmed
+b45 Oplontis only here; villa at Torre Annunziata from 1964 | Romer 2015 "a hapax legomenon"; Dilke 1987 | confirmed
+b46 buried 79 | Rathmann 2020; Dilke 1987 (with his caveat "except for parts of Pompeii") | confirmed
+b47 Constantinopolis, enthroned figure | Talbert database 8B1; Dilke 1987 | confirmed
+b48 St Peter's; Aelia Capitolina, formerly Jerusalem; Sinai | Talbert database 4B4 "ad sanctum Petrum"; 9C1 "antea dicta Herusalem"; 8C4 "Hic legem acceperunt in monte Syna" | confirmed
+b49 Francia, Alamannia; Gallia Comata as late-Republican term | Talbert database 1A4-1A5; Rathmann 2020 "the late Republican term Gallia Comata" | confirmed
+b50-b51 layers; all agree on mixture | Rathmann 2020 "chronological heterogeneity"; Fodorean 2017 | confirmed
+b52 earlier proposals from Septimius Severus to c. 800 | Miller 1887 (Mannert 1793; Meermann c. 800) | confirmed
+b52 (diagram) Desjardins 353, Scheyb 393, Saxius 435, Meermann c. 800, Mannert: Septimius Severus | Miller 1887 (survey of earlier datings) | confirmed
+b53 Agrippa's map in a portico, classical view | Rathmann 2020; Bekker-Nielsen 2017 "According to the majority view" | confirmed
+b54 no evidence of roads; possibly a text | Rathmann 2011-12 (citing Brodersen) | confirmed
+b55 Miller: three residences, Sept 365 - May 366, Castorius; little support | Miller 1887 "vom Sept. 365 bis Mai 366"; Dilke 1987 "has met with very little support" | confirmed
+b56 Weber, facsimile 1976, last revision c. 435; library follows | Rathmann 2011-12 "um 435", "weitgehend akzeptiert"; UNESCO form "first half of the 5th century" | confirmed via Rathmann and the UNESCO form
+b57 poem, two servants of Theodosius, monuments of the ancients; does not name the map | Miller 1887 "veterum monumenta secuti", "keinen Beweis"; Guenther 2023 (Anth. Lat. 724) | confirmed
+b58 Talbert 2010: c. 300, display, imperial palace | Talbert 2010 "(around A.D. 300)", "some imperial palace" | confirmed
+b59 "no more than conjecture" | Talbert 2010 | confirmed
+b60 Albu: Reichenau under Charlemagne, perhaps the prototype; rejected by most | Romer 2015 quoting Albu p. 54; Bekker-Nielsen 2009 "rejected by most scholars" | confirmed
+b61 Rathmann: age of Eratosthenes, c. 200 BC, ten or more stages; Caspian as gulf | Rathmann 2011-12; Horst 2018 "about 200 BC" | confirmed
+b62 coherent, possibly impossible to substantiate | Guenther 2023 | confirmed
+b63 dating unresolved (2017) | Fodorean 2017 "remains, in my opinion, an unresolved issue" | confirmed; range c. 200 BC to c. 800 AD = about a thousand years
+b65 UNESCO: unique map of the cursus publicus | UNESCO form "the unique preserved map of the road system for the cursus publicus" | confirmed as wording
+b66 Rathmann: not all roads, not all capitals | Rathmann 2011-12 "bereits im Ansatz nicht plausibel" | confirmed
+b67 Romans travelled with itineraries | Rathmann in FAZ 2019 "Listen von Stationen und Distanzen" | confirmed
+b68 Vicarello goblets, Cadiz to Rome; Bordeaux-Jerusalem 333 | Dilke 1987 | confirmed (Dilke only)
+b70 Talbert / Rathmann verdicts | Talbert 2010 "no one was ever seriously expected to plan a long journey"; Rathmann 2011-12 "Kein antiker Reisender" | confirmed
+b71 pinholes; display the minority view | Albu 2014; Romer 2015 "(The artifact has pin holes.)", "minority view" | confirmed
+b72 Dilke: drawn to show main roads; library to BBC 2007 | Dilke 1987; BBC 2007 "intensely practical document" | confirmed (BBC named in the film)
+b73 Oplontis six miles from Herculaneum, three from Pompeii | Dilke 1987 | confirmed
+b74 no systematic test found | - | NOT FOUND, said so in the film
+b75 Dura-Europos fragment, 1923, Black Sea stations in Greek, 45 cm, an original | Dilke 1987 (45 x 18 cm) | confirmed
+b76 five hundred years | 1508 to 2026 = 518 | confirmed
+b78 green copper pigment damages the parchment | Miller 1887 "gruenen (Kupfer-) Farbe" | confirmed
+b79 about a hundred entries no longer legible | KU Eichstaett 21 Apr 2026 | PRESS RELEASE
+b80 2022 hyperspectral trial, island "Antiochia" | KU Eichstaett 21 Apr 2026 | PRESS RELEASE
+b81 April 2026 multispectral campaign, Hamburg, library | KU Eichstaett 21 Apr 2026 | PRESS RELEASE, said so in b82
+b83 the only map of its kind and size that survives | Rathmann 2020 "the only large-size world map surviving from antiquity"; Dilke 1987 | confirmed in this hedged form
+b85 more than eleven hundred years | c. 1200 - 79 = c. 1,120 | confirmed
+
+CORRECTIONS MADE DURING THE CHECK
+- "555 cities" replaced by "around 550 places get a small picture".
+- The year of Prince Eugene's purchase removed (three variants).
+- "Found at Worms in 1494" not used: undocumented.
+- The Latin of the Colmar entry is not shown on screen (spelling variant in
+  the secondary sources, MGH not opened).
+- "The road map of the Roman state post" given as UNESCO's wording, with the
+  objection next to it.
+
+Thumbnail T2 | 22 feet long, one foot high | 6.72-6.82 m = 22.0-22.4 ft; height 33-34 cm (Talbert 2010: 33 cm; Miller 1887 and Weber 2017: about 34 cm) = about 1.1 ft | conversion, checked 31.12.2026 | confirmed
