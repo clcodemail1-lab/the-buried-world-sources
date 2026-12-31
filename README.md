@@ -89,6 +89,7 @@ version cannot quietly become more certain than the original.
 | 22 | A Goat Was Buried Like a Person, Scepter and All | [sources](dispatch-22-sources.txt) | [method](dispatch-22-method.txt) |
 | 23 | Someone Cursed a Roman Judge, Then Wrote His Name Backwards | [sources](dispatch-23-sources.txt) | [method](dispatch-23-method.txt) |
 | 24 | This 1,200-Year-Old Stone Angel Has Glass Eyes | [sources](dispatch-24-sources.txt) | [method](dispatch-24-method.txt) |
+| 25 | The 6,000-Year-Old Boomerang From Denmark That Nobody Can Find | [sources](dispatch-25-sources.txt) | [method](dispatch-25-method.txt) |
 
 ## Marking
 
