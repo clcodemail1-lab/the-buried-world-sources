@@ -49,6 +49,7 @@ why, rather than quietly absorbing it.
 | 25 | Batavia Shipwreck: The Graves That Don't Match the Massacre | [sources](episode-25-sources.txt) | [method](episode-25-method.txt) |
 | 26 | The Phaistos Disc: Why 241 Signs Can't Be Read | [sources](episode-26-sources.txt) | [method](episode-26-method.txt) |
 | 27 | Pompeii Is on This Roman Map. So Is a City Named 250 Years Later | [sources](episode-27-sources.txt) | [method](episode-27-method.txt) |
+| 28 | The Tomb China Won't Open: What We Know Without Digging | [sources](episode-28-sources.txt) | [method](episode-28-method.txt) |
 
 ## Explainers
 
