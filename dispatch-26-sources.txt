@@ -1,0 +1,284 @@
+THE BURIED WORLD - SOURCES
+Dispatch 26 - The Sunken Bronze Age Town That Never Sank
+
+--------------------------------------------------------------------------
+THE SOURCES
+--------------------------------------------------------------------------
+
+Two studies carry this film. The first is the find; the second is the
+method behind the one sentence the first says about sea level.
+dispatch-26-method.txt holds the complete, block-by-block fact-check table.
+
+1. Runjajic, M., Friesem, D. E., Nickelsberg, R., Arkin Shalev, E., Levy,
+   T. E. and Yasur-Landau, A. (2026). Submerged structures illuminate
+   Bronze Age seascape in the Neve Yam Bay, Israel. Antiquity, First View,
+   1-10 (Project Gallery). Open access, CC BY 4.0.
+   https://doi.org/10.15184/aqy.2026.10498
+  -- Source of: the surveys of 2017-2025; the house walls in the southern
+  basin of Tel Nami (where they lie, their depth, the kurkar blocks, the
+  recesses read as possible door sockets, the dating by resemblance to
+  structure C-1 on the tell); the three stone cist tombs; the ten stone
+  anchors and the zone of Bronze Age anchors 1.0-1.5 km north of the tell;
+  the boulder walls and the row of rock-cut holes at the northern
+  promontory, and the statement that they cannot be dated directly; the
+  sentence on sea level; the authors' plan to excavate.
+  -- Source of the photographs: 23 shots in this film are panels from the
+  report's figures 1, 3, 4, 5 and 6, used under CC BY 4.0, cropped. The
+  researchers' own arrows, outlines and scale bars are left in.
+
+2. Yasur-Landau, A., Shtienberg, G., Gambash, G., Spada, G., Melini, D.,
+   Arkin-Shalev, E., Tamberino, A., Reese, J., Levy, T. E. and Sivan, D.
+   (2021). New relative sea-level (RSL) indications from the Eastern
+   Mediterranean: Middle Bronze Age to the Roman period (~3800-1800 y BP)
+   archaeological constructions at Dor, the Carmel coast, Israel.
+   PLoS ONE 16(6): e0251870. Open access, CC BY 4.0.
+   https://doi.org/10.1371/journal.pone.0251870
+  -- Source of: the method (structures built on dry ground as upper limits
+  for the sea); the Iron Age wall at Dor with its base 1.26 m below the
+  survey datum and the 0.75 m the study subtracts; the low sea level of
+  2 to 3 m below today from about 1800 BC to the third century BC; the
+  rise of more than 1 mm a year; the Roman fish pond; the statement that
+  the rise cannot yet be explained; 7 of the 9 new points being upper
+  limits, all of them from Dor.
+
+Read for the background:
+
+3. Artzy, M. (2013). On the Other "Sea Peoples" - the passages on Nami.
+4. Artzy, M. (1990). Pomegranate Scepters and Incense Stand with
+   Pomegranates Found in Priest's Grave. Biblical Archaeology Review 16(1).
+5. Artzy, M. "Nami, Tel", New Encyclopedia of Archaeological Excavations
+   in the Holy Land, vol. 5.
+  -- 3-5: the land excavation of 1986-1992, the two periods of settlement,
+  the cemetery and its bronzes, the end of the town.
+6. Hoeflmayer, F. (2022). Tel Nami, Cyprus, and Egypt: Radiocarbon Dates
+   and Early Middle Bronze Age Chronology. Palestine Exploration Quarterly
+   154(1): 52-69. https://doi.org/10.1080/00310328.2020.1866329
+7. Galili, E. et al. (2024). A 12th-century BCE shipwreck assemblage
+   containing copper ingots, from Neve-Yam, Israel. In: Mediterranean
+   Resilience (Equinox), ch. 8. Read in an uncorrected proof.
+  -- Source of: the copper cargo (86 ingots, 266 kg) and where its ore
+  came from.
+8. Galili, E., Horwitz, L. K., Eshed, V., Rosen, B. and Hershkovitz, I.
+   (2013), on the submerged Neolithic settlements of the Carmel coast.
+   Skyllis 13(2).
+  -- Source of: the drowned Stone Age villages in the same bay, and the
+  opposing position on sea level - that the sea reached its present level
+  in the Middle Bronze Age and has since changed by no more than 0.5 m.
+9. Wachsmann, S. (1998). Seagoing Ships and Seamanship in the Bronze Age
+   Levant, ch. 12; and Votruba, G. (2019), on stone anchor types.
+
+Not obtained, although these sources lean on them: Artzy 1995, Galili 1985
+and 1987, Marcus 1991, Salmon 2001. The method page says where that matters.
+
+--------------------------------------------------------------------------
+WHAT THIS FILM DOES NOT CLAIM
+--------------------------------------------------------------------------
+
+- That a town sank. Nothing in either study describes a collapse, a quake
+  or a wave at this site. The remains are under water because the sea is
+  higher than it was when they were built.
+- That the date of the rise is settled. The film's last step - that most
+  of the rise came about a thousand years after Tel Nami was abandoned -
+  is this film's own inference from putting the two studies side by side.
+  The new report does not say it. It holds only if the curve from Dor is
+  right and applies a few kilometres up the coast; both are open, and the
+  film says so.
+- That the curve from Dor is accepted. Ehud Galili and colleagues hold
+  that the sea on this coast has stood near its present level since the
+  Middle Bronze Age. The film states that position and does not decide.
+- That the remains are dated. Nothing has been excavated. The rooms are
+  dated by their resemblance to a structure on the tell, the tombs by
+  their place beside the cemetery, the anchors by type; the structure at
+  the promontory has no date at all.
+- That the structure at the promontory is a quay. The authors call it a
+  "coastal interface structure" and the holes "possibly postholes".
+- That the drawings are measured. The sketch of the bay is schematic and
+  not to scale; the sea-level curve shows the ranges stated in the text of
+  the 2021 study as bands, not its published data points; sections are
+  exaggerated in height.
+- That the generated images show the real site, real people or real finds.
+  They show the TYPE of thing described and are labelled on screen.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+PHOTOGRAPH     = panel from a figure of the report (Runjajic et al. 2026,
+                 CC BY 4.0), cropped; no AI label on screen.
+RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
+DIAGRAM        = drawn in code from the sources' text; schematic.
+
+[01]  0:00   RECONSTRUCTION  A snorkeller over stone walls in shallow water, from above
+[02]  0:08   PHOTOGRAPH      Rooms on the sea floor, stones outlined by the authors (fig. 3b)
+[03]  0:14   RECONSTRUCTION  A great wave over a harbour town - painting
+[04]  0:19   RECONSTRUCTION  A flooded lane - painting
+[05]  0:25   DIAGRAM         Not sunk by a catastrophe: the town never sank
+[06]  0:28   DIAGRAM         Section: the sea came up - but when?
+[07]  0:36   RECONSTRUCTION  A crescent-shaped sandy bay from the air
+[08]  0:38   RECONSTRUCTION  A tidal notch in a sandstone rock
+[09]  0:42   DIAGRAM         Two readings of one coast (schematic curve)
+      0:46   INTRO           the playlist intro
+[10]  0:56   DIAGRAM         Map: the Carmel coast - Haifa, Neve Yam Bay, Tel Dor
+[11]  1:03   RECONSTRUCTION  A line of flat reefs from the air
+[12]  1:07   PHOTOGRAPH      Tel Nami from the air (fig. 1f)
+[13]  1:14   RECONSTRUCTION  An excavation on a mound beside the sea
+[14]  1:18   RECONSTRUCTION  A storeroom of excavation boxes
+[15]  1:23   DIAGRAM         Timeline: the two periods of settlement at Tel Nami
+[16]  1:34   RECONSTRUCTION  A Bronze Age harbour town - painting
+[17]  1:41   DIAGRAM         From the cemetery: bronze sceptres and incense burners
+[18]  1:51   DIAGRAM         Quotation: the town as an emporium
+[19]  1:56   RECONSTRUCTION  The town burning - painting
+[20]  2:00   RECONSTRUCTION  A ruined town on a sandy hill - painting
+[21]  2:04   RECONSTRUCTION  A shallow sandy sea floor
+[22]  2:07   DIAGRAM         Sketch of the bay: two cargoes on the sea floor
+[23]  2:11   PHOTOGRAPH      The fifteen stone anchors of cargo A (fig. 1c)
+[24]  2:18   DIAGRAM         Cargo B: 86 copper ingots, 266 kg
+[25]  2:23   DIAGRAM         Map: where the copper came from
+[26]  2:31   RECONSTRUCTION  A merchant ship at anchor off the shore - painting
+[27]  2:37   RECONSTRUCTION  A Bronze Age waterfront - painting
+[28]  2:43   DIAGRAM         Section: the missing edge
+[29]  2:45   DIAGRAM         Section: the town on land, the cargoes offshore
+[30]  2:50   DIAGRAM         Section: the edge, under the sea and under sand
+[31]  2:54   DIAGRAM         Map: Pavlopetri
+[32]  2:57   DIAGRAM         Map: drowned Bronze Age towns in Greece and Turkey
+[33]  3:02   DIAGRAM         Map: and on this coast?
+[34]  3:08   DIAGRAM         Map: a geographic gap
+[35]  3:11   RECONSTRUCTION  Sand streaming over the sea floor
+[36]  3:15   RECONSTRUCTION  A winter storm on a sandy beach
+[37]  3:21   RECONSTRUCTION  Stones showing through a blanket of sand, under water
+[38]  3:27   RECONSTRUCTION  Survey equipment on a beach
+[39]  3:30   RECONSTRUCTION  Two snorkellers wading out at sunrise
+[40]  3:35   RECONSTRUCTION  A hand fanning sand from a stone, under water
+[41]  3:38   DIAGRAM         The report: title, authors, date
+[42]  3:43   RECONSTRUCTION  A printed article on a desk
+[43]  3:47   DIAGRAM         The report describes four things
+[44]  3:50   DIAGRAM         Sketch of the bay: 1 - the houses
+[45]  3:58   PHOTOGRAPH      Orthophoto of the strip of walls, upper part (fig. 3a)
+[46]  4:05   RECONSTRUCTION  A block of kurkar sandstone
+[47]  4:07   RECONSTRUCTION  A ridge of kurkar cut by the sea
+[48]  4:13   PHOTOGRAPH      A room with rock cuttings (fig. 3c)
+[49]  4:19   PHOTOGRAPH      Stone plan of the same room (fig. 3)
+[50]  4:22   DIAGRAM         Section: the walls today, 0.4-1.6 m below mean sea level
+[51]  4:28   RECONSTRUCTION  Builders raising a wall on dry ground - painting
+[52]  4:34   DIAGRAM         What is left of a mud-brick house
+[53]  4:38   RECONSTRUCTION  A snorkeller over shallow water, from above
+[54]  4:42   PHOTOGRAPH      Orthophoto of the strip of walls, lower part (fig. 3a)
+[55]  4:46   PHOTOGRAPH      A stone with a rectangular recess (fig. 3d)
+[56]  4:54   RECONSTRUCTION  Excavated house foundations with a doorway
+[57]  4:58   DIAGRAM         Schema: a door socket
+[58]  5:03   RECONSTRUCTION  Hands with a pencil over a printed orthophoto
+[59]  5:08   DIAGRAM         Not dated directly
+[60]  5:11   DIAGRAM         Dated by resemblance to structure C-1
+[61]  5:21   DIAGRAM         Sketch of the bay: 2 - the tombs
+[62]  5:27   PHOTOGRAPH      3D model of tomb 1 (fig. 4a)
+[63]  5:33   PHOTOGRAPH      3D model of tomb 2 (fig. 4a)
+[64]  5:35   PHOTOGRAPH      Stone plans of tombs 1 and 2 (fig. 4a)
+[65]  5:45   DIAGRAM         Section: the cemetery runs on into the sea
+[66]  5:49   DIAGRAM         What is in the tombs: not reported
+[67]  5:52   DIAGRAM         Section: three tombs, 0.5-0.8 m below mean sea level
+[68]  5:56   RECONSTRUCTION  Small waves over flat rock at the waterline
+[69]  5:58   PHOTOGRAPH      A diver measuring a stone anchor (fig. 5)
+[70]  6:02   PHOTOGRAPH      Anchor V, with three holes (fig. 5)
+[71]  6:07   DIAGRAM         Schema: two kinds of Bronze Age stone anchor
+[72]  6:13   PHOTOGRAPH      Anchors IV and VI-X (fig. 5)
+[73]  6:15   DIAGRAM         Sketch of the bay: 3 - the anchors
+[74]  6:20   DIAGRAM         Sketch of the bay: a Bronze Age anchorage
+[75]  6:31   RECONSTRUCTION  Three ships at anchor behind a reef - painting
+[76]  6:32   RECONSTRUCTION  A flat sandstone headland from the air
+[77]  6:37   DIAGRAM         Sketch of the bay: 4 - a structure on the shore
+[78]  6:43   PHOTOGRAPH      The rows of boulders under water (fig. 6a)
+[79]  6:49   PHOTOGRAPH      The second boulder wall (fig. 6b)
+[80]  6:55   PHOTOGRAPH      A boulder with a rectangular socket (fig. 6c)
+[81]  7:02   PHOTOGRAPH      The holes in the rock on land (fig. 6d)
+[82]  7:03   PHOTOGRAPH      Model of the promontory with the row of holes (fig. 6e)
+[83]  7:07   DIAGRAM         Section: a row of holes, from the rock into the sea
+[84]  7:11   DIAGRAM         Quotation: "possibly postholes"
+[85]  7:17   DIAGRAM         Not "a quay": coastal interface structure
+[86]  7:24   DIAGRAM         Quotation: direct dating is not currently possible
+[87]  7:28   DIAGRAM         Section: under water - a clue, not a date
+[88]  7:32   RECONSTRUCTION  A wooden platform on posts at the water - painting
+[89]  7:38   DIAGRAM         Section: all of it under water
+[90]  7:43   RECONSTRUCTION  The edge of the sea on a sandy beach
+[91]  7:45   DIAGRAM         The real question: what happened to the sea?
+[92]  7:51   RECONSTRUCTION  Hands holding a printed article
+[93]  7:53   DIAGRAM         Quotation: the report's one sentence on sea level
+[94]  7:59   DIAGRAM         The earlier study: Yasur-Landau et al. 2021
+[95]  8:06   DIAGRAM         Map: Tel Dor, farther south on the same coast
+[96]  8:11   RECONSTRUCTION  A total station on a rocky shore
+[97]  8:13   RECONSTRUCTION  Waves breaking over low rocks
+[98]  8:15   DIAGRAM         Section, the method: a wall built on dry ground
+[99]  8:20   DIAGRAM         Section, the method: the same wall today
+[100]  8:26   DIAGRAM         Section: the Iron Age wall at Dor, base 1.26 m below the datum
+[101]  8:32   DIAGRAM         From the wall to the sea: 1.26 m and 0.75 m
+[102]  8:38   DIAGRAM         Section: a ceiling, not a reading
+[103]  8:42   DIAGRAM         For a direct reading: something that works only at sea level
+[104]  8:47   RECONSTRUCTION  A rock-cut fish pond with its channel - painting
+[105]  8:51   DIAGRAM         Schema: a fish pond needs the sea at the right height
+[106]  8:56   DIAGRAM         The Roman fish pond at Dor: second century AD
+[107]  8:59   DIAGRAM         The Dor curve: the axes
+[108]  9:03   DIAGRAM         The Dor curve: 2 to 3 m below today
+[109]  9:12   DIAGRAM         The Dor curve: the rise, more than 1 mm a year
+[110]  9:15   DIAGRAM         The Dor curve: roughly where it is now
+[111]  9:20   DIAGRAM         The Dor curve: the cause is not known
+[112]  9:22   RECONSTRUCTION  The front of a glacier
+[113]  9:30   DIAGRAM         Quotation: "cannot be explained so far by a known mechanism"
+[114]  9:35   DIAGRAM         Caution: 7 of the 9 new points are upper limits
+[115]  9:39   DIAGRAM         Caution: all new points come from Dor
+[116]  9:42   RECONSTRUCTION  Two researchers looking out to sea
+[117]  9:45   DIAGRAM         The opposite view: Galili and colleagues
+[118]  9:51   DIAGRAM         The opposite view as a curve
+[119]  10:00  DIAGRAM         Both curves cannot be right
+[120]  10:01  PHOTOGRAPH      Rooms on the sea floor, again (fig. 3b)
+[121]  10:05  DIAGRAM         Section: what a sea that stood still has to explain
+[122]  10:14  PHOTOGRAPH      Tel Nami from the air, again (fig. 1f)
+[123]  10:17  DIAGRAM         Sketch of the bay today
+[124]  10:22  DIAGRAM         Sketch: the same bay, the sea 2.5 m lower
+[125]  10:27  DIAGRAM         Sketch: a sheltered natural bay
+[126]  10:30  DIAGRAM         Sketch: Tel Nami as a low hill on the shore
+[127]  10:35  RECONSTRUCTION  Houses on dry ground above the shore - painting
+[128]  10:39  RECONSTRUCTION  Stone-lined graves in dry sand - painting
+[129]  10:43  RECONSTRUCTION  A row of posts in rock-cut holes - painting
+[130]  10:48  DIAGRAM         Timeline: set the dates side by side
+[131]  10:50  DIAGRAM         Timeline: Tel Nami abandoned soon after 1200 BC
+[132]  10:54  DIAGRAM         Timeline: about 1,000 years to the rise
+[133]  11:00  DIAGRAM         A note on the last step: our inference
+[134]  11:05  DIAGRAM         It holds only if: two conditions, both open
+[135]  11:11  RECONSTRUCTION  The corner of an abandoned room - painting
+[136]  11:14  RECONSTRUCTION  The sea creeping over ruined walls - painting
+[137]  11:17  RECONSTRUCTION  Sand drifting over a line of stones, under water
+[138]  11:19  RECONSTRUCTION  A long straight sandy coast from the air
+[139]  11:25  DIAGRAM         Sketch: a drowned Stone Age village south of the tell
+[140]  11:30  DIAGRAM         Sketch: and a second one to the north
+[141]  11:33  DIAGRAM         Sketch: more than 7,000 years old
+[142]  11:37  PHOTOGRAPH      The rows of boulders, again (fig. 6a)
+[143]  11:40  DIAGRAM         Not a lost city: a missing edge
+[144]  11:43  DIAGRAM         Sketch of the bay: the four finds
+[145]  11:53  RECONSTRUCTION  Undisturbed sand on the sea floor
+[146]  11:55  DIAGRAM         What is still open
+[147]  12:00  DIAGRAM         Where the sea stood: still argued over
+[148]  12:03  RECONSTRUCTION  Two snorkellers walking out of the sea
+[149]  12:06  RECONSTRUCTION  A diver with a suction hose in an excavation frame
+[150]  12:09  RECONSTRUCTION  Sample vials on a laboratory bench
+[151]  12:16  RECONSTRUCTION  Sand sweeping across stones in stormy light, under water
+[152]  12:21  PHOTOGRAPH      Tel Nami from the air, again (fig. 1f)
+[153]  12:23  RECONSTRUCTION  An empty shore at dusk
+
+--------------------------------------------------------------------------
+HOW THIS FILM WAS MADE
+--------------------------------------------------------------------------
+
+The narration is synthetic speech. Twenty-three shots are real: panels from
+figures 1, 3, 4, 5 and 6 of the report (CC BY 4.0, cropped, the authors'
+own markings left in); these carry no AI label. Every other still is
+generated or drawn; none of the generated images reproduces the real site,
+a real person or a real find, and each is labelled on screen. Maps show
+places only, without coastlines; the sketch of the bay is schematic.
+
+The short intro after the opening is a generated film sequence
+(Higgsfield, Happy Wan) with composed music and set lettering.
+
+The opening seconds are built to work without sound, and on-screen text is
+set large for viewers watching on a television.
+
+Corrections and questions: the comment thread under the video.

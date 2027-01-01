@@ -1,0 +1,399 @@
+THE BURIED WORLD
+Dispatch 26 - The sunken Bronze Age town that never sank
+How this film was made, and what the fact check found
+
+
+WHY THIS STORY
+
+On 9 December 2026 the journal Antiquity published a short report from the
+Neve Yam Bay, on the Carmel coast of Israel. Between 2017 and 2025,
+underwater surveys beside the Bronze Age site of Tel Nami recorded house
+walls, three stone cist tombs, ten stone anchors and a structure of
+boulders with a row of rock-cut holes - all of it under 0.4 to 1.6 metres
+of water. It is one find and one question: if nobody builds in the sea,
+where was the sea? The report answers with a single hedged sentence that
+rests on an earlier study at Tel Dor, and that study is contested. The film
+explains the method, says where the two readings of this coast disagree,
+and marks one step as its own inference and not the authors'.
+
+
+WHAT WAS READ
+
+[P] Runjajic, M., Friesem, D. E., Nickelsberg, R., Arkin Shalev, E., Levy,
+    T. E. and Yasur-Landau, A. (2026): "Submerged structures illuminate
+    Bronze Age seascape in the Neve Yam Bay, Israel." Antiquity, First
+    View, pp. 1-10 (Project Gallery). doi:10.15184/aqy.2026.10498. Open
+    access, CC BY 4.0. Read in full (publisher's HTML: abstract, all
+    sections, all six figure captions, reference list) and all six figures
+    looked at, on 1 January 2027.
+    Crossref, queried 1 January 2027, each date field separately:
+    published-online 2026-12-09 - created 2026-12-09 - published-print not
+    set (First View, pages 1-10). Type journal-article. Six authors as
+    above. Matches the article.
+
+[D] Yasur-Landau, A., Shtienberg, G., Gambash, G., Spada, G., Melini, D.,
+    Arkin-Shalev, E., Tamberino, A., Reese, J., Levy, T. E. and Sivan, D.
+    (2021): "New relative sea-level (RSL) indications from the Eastern
+    Mediterranean: Middle Bronze Age to the Roman period (~3800-1800 y BP)
+    archaeological constructions at Dor, the Carmel coast, Israel." PLoS
+    ONE 16(6): e0251870. doi:10.1371/journal.pone.0251870. Open access,
+    CC BY 4.0. Text read on 1 January 2027; Table 1, the figures and the
+    uncertainty formula are images and were not read.
+    Crossref: published-online 2021-06-09 - created 2021-06-09. Matches.
+
+Read for the background on Tel Nami, the two cargoes and the opposing view
+on sea level, on 1 January 2027 (by a research assistant working for this
+film; each marked with how much of it was read):
+[A13] Artzy, M. (2013): "On the Other 'Sea Peoples'", the passages on Nami
+    (pp. 9*-13*), read in full.
+[A90] Artzy, M. (1990): "Pomegranate Scepters and Incense Stand with
+    Pomegranates Found in Priest's Grave." Biblical Archaeology Review
+    16(1). Web reprint; the first part read, the end was cut off.
+[AN] Artzy, M.: "Nami, Tel", New Encyclopedia of Archaeological Excavations
+    in the Holy Land, vol. 5 (supplement). Read in full.
+[WL] Shelby White and Leon Levy Program, grant description "Final
+    publication of Late Bronze IIB Tel Nami, 1986-1992 excavations".
+[H] Hoeflmayer, F. (2022): "Tel Nami, Cyprus, and Egypt: Radiocarbon Dates
+    and Early Middle Bronze Age Chronology." Palestine Exploration
+    Quarterly 154(1): 52-69. doi:10.1080/00310328.2020.1866329. Open
+    access. Crossref: published-online 2021-01-11, print 2022-01.
+[G24] Galili, E. et al. (2024): "A 12th-century BCE shipwreck assemblage
+    containing copper ingots, from Neve-Yam, Israel", in Mediterranean
+    Resilience (Equinox), ch. 8. Read in an uncorrected proof.
+[G13] Galili, E., Horwitz, L. K., Eshed, V., Rosen, B. and Hershkovitz, I.
+    (2013): on the submerged Neolithic settlements of the Carmel coast,
+    Skyllis 13(2). The sections quoted below.
+[W] Wachsmann, S. (1998): Seagoing Ships and Seamanship in the Bronze Age
+    Levant, ch. 12 (stone anchors).
+[V] Votruba, G. (2019), on stone anchor types.
+
+NOT obtained, although the film's sources lean on them: Artzy 1995 (the
+chapter the report cites for "emporium"), Galili 1985 and 1987 (the anchor
+cargo), Marcus 1991 and Salmon 2001 (the land excavation). What the film
+says about them comes through [P] or the works above.
+
+Quotations are word for word; typographic dashes and quotation marks are
+written plain, in-text reference markers are left out, "..." marks an
+omission. "Context" marks general background the sources do not state in
+so many words. Where nothing read carries a statement, the table says so.
+
+
+FACT CHECK, BLOCK BY BLOCK
+(Claim | Source | Result.)
+
+[b01] Surveys 2017-2025; house walls on the sea floor; water under two
+  metres. | [P] "Underwater surveys conducted in 2017-2025"; "Submerged
+  walls ... at depths of 0.4-1.6m below mean sea level". | Supported.
+  "Divers" is the film's word; the report speaks of underwater survey and
+  of video footage. "Houses": the report says "domestic structures" and
+  "rooms".
+[b02] A sunken town suggests a catastrophe. | Context; the film's framing,
+  set up to be taken back in b03. | Not a claim about Tel Nami.
+[b03] The town never sank; the sea rose; on one team's measurements most of
+  the rise came about a thousand years after the site was abandoned. |
+  [P] "Present sea levels may be at least 2m higher than at the end of the
+  Bronze Age"; [D] "These low levels existed up to ~2200 BP (Hellenistic
+  period)"; [A13] "destroyed and abandoned not much later than the first
+  years of the 12th century BCE". | The link between the two dates is the
+  FILM'S INFERENCE, said as such in b53. 2200 years before 1950 is about
+  250 BC, some 950 years after 1200 BC; spoken as "a thousand years".
+[b04] The promise; "the specialists still do not agree". | See b47. |
+  Supported.
+[b05] Neve Yam Bay, Carmel coast, south of Haifa; reefs on the seaward
+  side; Tel Nami a small peninsula at the southern end. | [P] "The area of
+  the Neve Yam Bay, south of Haifa, Israel, is protected from the west by
+  a series of reefs"; "Tel Nami (currently a small peninsula to the south
+  of the bay)". | Supported. "Green" describes the aerial photograph,
+  figure 1f.
+[b06] Excavated by Michal Artzy, University of Haifa, 1986-1992; two
+  periods; Middle Bronze Age c. 2000-1750 BC. | [H] "excavated in the late
+  1980s and early 1990s by the Tel Nami Regional Project, under the
+  direction of Michal Artzy on behalf of Haifa University"; [WL] title
+  "1986-1992 excavations"; [P] "a Middle Bronze Age I (MBI; c. 2000-1750
+  BC) residential site". | Supported, simplified: survey work began in
+  1985 and a short season followed in 1997 [AN]. Radiocarbon dates place
+  the Middle Bronze phases "around 1900 bc" with a destruction by fire in
+  the first half of the 19th century BC [H]; the film gives the report's
+  range.
+[b07] Late Bronze town of the 13th century BC; small and wealthy; bronze
+  sceptres with pomegranates and bronze incense burners in the cemetery;
+  "emporium". | [P] "a thriving Late Bronze Age IIb (LBIIb; c. 1300-1200
+  BC) coastal town interpreted as an emporium (Artzy 1995)"; [A13]
+  resettled "only at the very end of the LB IIB ... the latter part of the
+  13th century BCE", "It is a small site"; [A90] "two bronze scepters
+  complete with heads lay on a skeleton", "we also found bronze incense
+  burners". | Supported. One sceptre is topped by a pomegranate, the other
+  by a pomegranate or a poppy pod [A90]; the film says "pomegranates".
+  "Wealthy" is the film's word for the grave goods. "Emporium" is the
+  report's word, after Artzy 1995, which was not obtained.
+[b08] Destroyed and abandoned soon after 1200 BC, "not to be settled
+  again". | [A13] "destroyed and abandoned not much later than the first
+  years of the 12th century BCE, contemporaneously with the destruction of
+  Ugarit, not to be settled again". | Supported. Who destroyed it is not
+  known.
+[b09] Earlier surveys found the cargoes of two wrecks. | [P] "Previous
+  underwater surveys in the bay exposed two cargoes from Bronze Age
+  wrecks". | Supported.
+[b10] Fifteen stone anchors of a Middle Bronze type named after Byblos;
+  86 copper ingots, about a quarter of a tonne, copper from the desert
+  south of the Dead Sea, lost most probably about when the town ended. |
+  [P] "an MBI cargo (Neve Yam A) with 15 Byblian-style stone anchors ...
+  an LBIIb cargo (Neve Yam B) containing 86 copper ingots"; [G24] "total
+  weight ... is 266 kg", "lead isotope analysis negated Cyprus as a
+  possible origin", "consistent with the 'Araba copper ores, particularly
+  from Wadi Faynan", "dated with high probability to the 12th century
+  BCE". | Supported, with three notes. (1) Later catalogues count sixteen
+  anchors [V]. (2) The report dates the ingot cargo to 1300-1200 BC; the
+  publication it cites for it argues for the 12th century. The film says
+  "at about the time the town ended", which both allow. (3) "Byblian" is a
+  type name, not proof that the ship came from Byblos.
+[b11] A harbour town needs a waterfront. | Context; after [P] "the
+  interface between settlement and harbour facilities". | The film's
+  wording.
+[b12] The waterfront of Tel Nami was missing. | [P] sea-level rise is
+  "submerging parts of Tel Nami ..., obscuring the interface between
+  settlement and harbour facilities". | Supported.
+[b13] Drowned Bronze Age towns are known in Greece and Turkey; Pavlopetri.
+  | [P] "identified in Greece and Turkey, at sites including Pavlopetri
+  ..., Kalamianos ... and Camcalik". | Supported. "The best known" is
+  context.
+[b14] No such harbour landscape identified on the south-eastern shore; "a
+  geographic gap". | [P] "the south-eastern Mediterranean coast represents
+  a geographic lacuna in their identification". | Supported; "gap" for
+  "lacuna".
+[b15] Sand moves, protects and hides. | [P] "Marine sand constantly
+  shifts, serving both as a protective cover for submerged artefacts and
+  to conceal them from archaeological surveys." | Supported. The storm
+  sentence is context.
+[b16] The survey depended on weather and sand movement; University of
+  Haifa. | [P] the survey "benefitted from opportunistic weather
+  conditions and underwater sand movement that temporarily exposed
+  anthropogenic remains"; all six authors give the University of Haifa. |
+  Supported.
+[b17] Antiquity, December 2026; ten pages; a first account; four things. |
+  [P] pp. 1-10, Project Gallery; Crossref 2026-12-09. | Supported. "Four
+  things" follows the report's four sub-headings.
+[b18] Southern basin, 70 m south of an excavated area; about 45 by 5 m. |
+  [P] "An area of approximately 45 x 5m was revealed in the southern basin
+  of Tel Nami, 70m south of excavated area D". | Supported.
+[b19] Kurkar, some blocks worked; in lines that form rooms. | [P] "The
+  walls, made of local aeolianite-cemented sandstone (kurkar), some
+  worked, form part of rectangular or sub-rectangular rooms". | Supported.
+  "Ancient dune sand, cemented hard" explains "aeolianite".
+[b20] Rectangular or nearly; 0.4-1.6 m below mean sea level. | [P] as
+  above. | Supported.
+[b21] Probably stone foundations for mud-brick walls. | [P] "Submerged
+  walls, probably stone foundations for mudbrick walls". | Supported,
+  hedge kept.
+[b22] Filmed with an action camera, stitched into an overhead picture. |
+  [P] fig. 3 "orthophoto generated from GoPro video"; "video footage by R.
+  Nickelsberg". | Supported. "A swimmer" is the film's word.
+[b23] Stones with cut recesses of about 10 by 15 cm; the same on land; may
+  be door sockets. | [P] "stones with neatly cut recesses, roughly 100 x
+  150mm ..., similar to stones discovered in areas D ... and O ..., which
+  may have functioned as door sockets". | Supported, hedge kept.
+[b24] Not dated directly; resemble one building on the tell, dated to the
+  Middle Bronze Age. | [P] the rooms "resemble (in layout and dimensions)
+  structures in area D, particularly structure C-1 ..., dated to the
+  Middle Bronze Age (c. 2000-1550 BC)". | Supported. That nothing was
+  dated directly is the film's reading: the report gives no other dating
+  evidence for the rooms.
+[b25] Three stone cists north-east of the tell, 0.5-0.8 m down, one with
+  its capstone. | [P] "Remains of three stone cists, one retaining its
+  capstone, were found north-east of Tel Nami ..., at 0.5-0.8m bmsl". |
+  Supported.
+[b26] Cist tombs; the cemetery on land has similar ones; "presumably" its
+  continuation. | [P] "These are presumably a continuation of the eastern
+  cemetery, which yielded similar cist tombs". | Supported, hedge kept.
+[b27] Nothing reported about contents. | [P] gives none. | Supported.
+[b28] Ten stone anchors; a slab with a rope hole; some with extra holes
+  for wooden stakes. | [P] "The survey identified 10 anchors"; [W] weight
+  anchors have "a single hole for the hawser", composite anchors
+  "additional piercings for one or two wooden 'arms'". | Supported. Anchor
+  V in figure 5 shows three holes.
+[b29] Plotted with anchors from earlier surveys. | [P] "Plotting the
+  locations of these and other Byblian-, Cypriot- and Uluburun-type
+  anchors mapped during previous surveys". | Supported.
+[b30] An area of Bronze Age maritime activity 1.0-1.5 km north of the
+  tell. | [P] "identified an area of Bronze Age maritime activity
+  1.0-1.5km north of Tel Nami"; fig. 2 "BA anchorages". | Supported.
+  "Again and again" is the film's reading of a cluster. Apart from the
+  Byblos type, Late Bronze and Iron Age stone anchors cannot be told apart
+  [G24]; the film does not say this.
+[b31] About 1.2 km north, a small kurkar promontory, two walls of large
+  boulders under water at its northern face. | [P] "Approximately 1.2km
+  north of the tell, adjacent to the northern face of a small kurkar
+  promontory ... two walls of large boulders". | Supported.
+[b32] 10 by 3 m; 0.5-1.6 m deep; socket about 15 by 15 by 10 cm. | [P]
+  "at a depth of 0.5-1.6m bmsl. Measuring 10 x 3m"; "a rectangular socket
+  (around 150 x 150 x 100mm)". | Supported; the film says "square".
+[b33] A line of square holes from land into the sea. | [P] "the
+  continuation of a line of square holes that extends from land into the
+  sea". | Supported.
+[b34] "Possibly postholes"; not called a quay. | [P] "possibly postholes
+  for a coastal structure"; heading "Coastal interface structure". |
+  Supported. The word "quay" occurs in the report only in the general
+  introduction.
+[b35] Cannot be dated directly; position may indicate the Bronze Age; may
+  have served the rulers of Tel Nami. | [P] "Direct dating of this
+  structure is not currently possible, but its position underwater may
+  indicate a Bronze Age association ..., while its location within the bay
+  may suggest a role in facilitating or controlling activities on behalf
+  of the Tel Nami rulership". | Supported, all three hedges kept.
+[b36] The question is the sea. | The film's turn. | -
+[b37] One sentence; at least two metres; a 2021 study by several of the
+  same researchers. | [P] as in b03, citing Yasur-Landau et al. 2021; [D]
+  shares Yasur-Landau, Arkin Shalev and Levy with [P]. | Supported.
+[b38] Tel Dor, on the same coast. | [D] "Dor, located along the Carmel
+  coast, Israel". | Supported. Dor lies south of Tel Nami (figure 1a of
+  [P]); the film gives no distance.
+[b39] Structures built on land give an upper limit for the sea. | [D]
+  "terrestrial limiting RSL points, meaning structures that were
+  originally built on land with no known connection to the sea, but at
+  present are submerged". | Supported.
+[b40] Early Iron Age wall base at -1.26 m; sea about two metres lower or
+  more. | [D] "Dor 7 is the base of terrestrial wall W16S-240 ... dated
+  ... to the Iron I a-b period, i.e. to the late 12th to the 11th
+  centuries BCE"; "Base elevation of terrestrial wall relative to ILSD:
+  -1.26 m"; "a total of 0.75 m were subtracted from the base elevation". |
+  Supported; -1.26 less 0.75 gives -2.01 m, our arithmetic from the
+  paper's rule. The datum is the Israel Land Survey Datum; mean sea level
+  is 8 cm above it [D].
+[b41] Limits versus direct readings. | [D] upper-limit points against
+  "RSL index points". | Supported.
+[b42] A Roman fish pond fed by a channel; second century AD; sea roughly
+  at today's level. | [D] "the channel feeding the pool with seawater";
+  "active in the 2nd century CE"; "The channel's average elevation
+  relevant to ILSD is +0.176 m +-0.32 m uncertainty". | Supported.
+[b43] About 1800 BC to the third century BC: two to three metres below
+  present. | [D] "RSL from ~3800 y BP up to ~2200 y BP was between -2 to
+  -3 m MSL". | Supported; 3800 and 2200 years before 1950 are 1850 BC and
+  250 BC.
+[b44] Rise of more than a millimetre a year, within two to four centuries.
+  | [D] "a rapid sea-level rise at a rate of over 1 mm/y"; "in the course
+  of 200 to 400 years between the Hellenistic and Roman periods". |
+  Supported.
+[b45] Cause unknown; models do not reproduce it. | [D] "not reproduced by
+  any of the considered models"; "cannot be explained so far by a known
+  mechanism". | Supported.
+[b46] Mostly upper limits; the new points all from one site. | [D] "7 out
+  of the 9 new points are terrestrial limiting RSL points"; "All the new
+  data points are from Dor". | Supported. The curve also uses 13 earlier
+  points from other sites.
+[b47] Galili: present level reached in the Middle Bronze Age, within half
+  a metre since. | [G13] "In the Middle Bronze Age (~4000 BP) the sea
+  reached its present level"; "possible fluctuations of no more than 0.5
+  m"; the same position in [G24]. | Supported. Galili excavated the
+  submerged Neolithic sites of this coast [G13].
+[b48] The two readings exclude each other; the Neve Yam structures bear on
+  it. | The film's reasoning. [P] itself only says the discovery "opens
+  new directions for future study, aimed at reconstructing the Bronze Age
+  seascape, including sea levels". | Not a statement of the authors.
+[b49] The report's map lowers the sea by 2.5 m. | [P] fig. 2a legend:
+  "2.0 m bmsl", "2.5 m bmsl", "proposed coast with sand accumulation with
+  a sea level of 3.0 m bmsl". | Supported; the map shows three levels, the
+  film names the middle one.
+[b50] The reefs become land and form a bay; Tel Nami a hill on the shore.
+  | [P] "a series of reefs that, at lower sea levels, formed a natural
+  bay"; fig. 2a. | Supported for the bay. That the tell then stands on the
+  shore as a low hill is read off figure 2a; [A13] calls it "a hill, part
+  of a sunken kurkar ridge".
+[b51] Rooms a metre or two above the water; tombs on dry ground; the post
+  holes reach a shoreline. | Arithmetic: 2.5 m less 0.4-1.6 m gives 0.9 to
+  2.1 m; less 0.5-0.8 m gives 1.7 to 2.0 m. | The film's arithmetic from
+  the numbers in [P], valid only for a sea 2.5 m lower.
+[b52] Abandoned soon after 1200 BC; the rise began about a thousand years
+  later. | [A13], [D] as in b03. | Supported as stated; see b03.
+[b53] This is the film's inference. | - | Said on screen and in the text.
+[b54] The water came into long-empty rooms. | Follows from b52, under the
+  condition stated in b53. | Conditional, and said so.
+[b55] Neolithic villages: one just south at about three metres, one a
+  kilometre north; more than seven thousand years old. | [P] "submerged
+  Neolithic settlements dating to the early sixth millennium BC (e.g.
+  Habonim North, 250m south of Tel Nami, 2.5-3.5m below current sea level
+  ...; Neve-Yam, 1.2km north, 0-2.0m below current sea level". |
+  Supported. The excavators of Habonim North give 2.5-3.0 m and about 200
+  m (Nickelsberg et al. 2024, doi:10.15184/aqy.2024.32); radiocarbon dates
+  for Neve-Yam run 7580-7270 cal BP [G13]. "Everyone agrees": both [D] and
+  [G13] accept a much lower sea in the Neolithic.
+[b56] Not a lost city; houses, graves, an anchorage, one structure. | [P],
+  the four sub-sections. | Supported. "Lost city" is nobody's claim but
+  the headline's.
+[b57] Not excavated; dates by resemblance; one feature undated; sea level
+  disputed; a beginning. | [P] survey only; b24, b35, b47; "opens new
+  directions for future study". | Supported.
+[b58] Next steps. | The film's own list; [P] names only "future study". |
+  Not a statement of the authors.
+[b59] The walls appear and disappear with the sand. | [P] sand movement
+  "temporarily exposed" the remains. | Supported.
+
+There is no block marked NOT SUPPORTED. Blocks b03, b48, b51-b54 and b58
+contain the film's own reasoning and are marked as such above.
+
+
+NUMBERS SHOWN IN THE DIAGRAMS
+
+Every figure drawn on screen, with its source. Quotations as above.
+
+  2017-2025: the surveys. [P] "In 2017-2025, systematic underwater survey".
+  9 December 2026: the report. Crossref published-online 2026-12-09.
+  c. 2000-1750 BC; 13th century BC: the two periods at Tel Nami. [P]
+    "Middle Bronze Age I (MBI; c. 2000-1750 BC) residential site and a
+    thriving Late Bronze Age IIb (LBIIb; c. 1300-1200 BC) coastal town".
+  1986-1992: the land excavation. [WL], [H].
+  86 ingots, 266 kg: cargo B. [P] "86 copper ingots"; [G24] "total weight
+    ... is 266 kg". "About a quarter of a tonne" is rounding.
+  70 m, about 45 x 5 m: the strip of walls. [P] "An area of approximately
+    45 x 5m was revealed in the southern basin of Tel Nami, 70m south of
+    excavated area D".
+  0.4-1.6 m: depth of the walls. [P] "at depths of 0.4-1.6m below mean sea
+    level".
+  about 10 x 15 cm: the recesses. [P] "roughly 100 x 150mm".
+  c. 2000-1550 BC: structure C-1. [P] "dated to the Middle Bronze Age (c.
+    2000-1550 BC)".
+  0.5-0.8 m: the tombs. [P] "at 0.5-0.8m bmsl".
+  1.0-1.5 km: the anchorage. [P] "an area of Bronze Age maritime activity
+    1.0-1.5km north of Tel Nami".
+  1.2 km, 0.5-1.6 m: the structure at the promontory. [P] "Approximately
+    1.2km north of the tell"; "recorded at a depth of 0.5-1.6m bmsl".
+  1.26 m, 0.75 m, 2.01 m, "about 2 m": the wall at Dor (W16S-240, Dor 7;
+    late 12th to 11th century BC). [D] "Base elevation ... relative to
+    ILSD: -1.26 m"; "a total of 0.75 m were subtracted". The sum is ours.
+  2 to 3 m below today, about 1800 BC to the third century BC: [D] "the
+    period between ~3800 y BP and ~2200 y BP was above -3.0 m MSL and
+    probably closer to -2.0 m MSL". 3800 and 2200 years before 1950 are
+    1850 BC and 250 BC.
+  more than 1 mm a year; 200 to 400 years: the rise. [D] "rate of over 1
+    mm/y"; "in the course of 200 to 400 years between the Hellenistic and
+    Roman periods".
+  second century AD: the fish pond at Dor. [D], see b42.
+  7 of 9: [D] "7 out of the 9 new points are terrestrial limiting RSL
+    points".
+  ~4000 BP, 0.5 m, 2013: the opposing view. [G13] "In the Middle Bronze
+    Age (~4000 BP) the sea reached its present level"; see b47.
+  2.5 m: the lowered sea in the sketch of the bay. [P] fig. 2a, legend
+    "2.5 m bmsl"; see b49.
+  soon after 1200 BC; about 1,000 years: see b03 and b52.
+  2.5-3.5 m, 1.2 km, more than 7,000 years: the Neolithic villages. [P]
+    "early sixth millennium BC ... 2.5-3.5m below current sea level ...
+    Neve-Yam, 1.2km north". The early sixth millennium BC is more than
+    7000 years before 2026; radiocarbon for Neve-Yam 7580-7270 cal BP
+    [G13].
+  Axis marks (2000 BC, 1500 BC, 1000 BC, 500 BC, AD 1, AD 500; 1, 2 and
+    3 m) are scale marks, not data.
+
+
+PICTURES
+
+The photographs, orthophoto and 3D models of the submerged remains, the
+anchors and Tel Nami from the air are taken from figures 1 (panels c and
+f), 3, 4 (panel a), 5 and 6 of the report (credits there: M. Runjajic, R.
+Nickelsberg, E. Arkin Shalev, A. Tamberino) and used under CC BY 4.0,
+cropped to single panels; the researchers' own arrows, letters and scale
+bars are left in. Not used: figure 1 panels a, b, d and e and figure 2
+(third-party basemaps and pictures after Galili et al. 2024), figure 4
+panel b (after Salmon 2001). Everything else is either drawn in code for
+this film (maps, sections, timelines) or generated with an AI image model
+as a reconstruction, and labelled as such on screen. The maps are
+schematic and show no surveyed coastline. Reconstructions show how a
+scene may have looked; they are not evidence.
