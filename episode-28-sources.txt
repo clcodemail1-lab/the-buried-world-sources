@@ -1,0 +1,577 @@
+THE BURIED WORLD
+Episode 28 - The Tomb China Won't Open: What We Know Without Digging
+
+Full source list
+
+Last updated 1 January 2027
+
+
+SOURCES AND LIMITS
+
+This film is about one room: the burial chamber under the mound of the
+First Emperor of Qin at Lintong, near Xi'an, which has never been excavated.
+It asks two questions: what can be known about a room nobody will open, and
+why nobody will open it. It reports what has been measured from outside -
+mercury in soil and air, a geophysical survey, cores drilled at the edges -
+and what has been dug up around the mound. It does not say what is inside.
+
+We did NOT read the primary reports of the survey of 2002-2003 (Liu Shiyi,
+ed., 2005; Duan Qingbo 2005). Everything the film says about the chamber's
+size, depth and state comes from a provincial handbook of 2017 that
+summarises those reports, from the abstract of an English summary, from
+later papers, from a popular-science article by a geophysics institute, and
+from press coverage of the meeting at which the results were presented.
+The film says so before it gives the numbers. What happened at the Ming
+tomb Dingling rests on Chinese press reports and on the excavator's later
+account; the excavation report of 1990 was not seen.
+
+The companion file folge-28-method.txt (published as
+episode-28-method.txt) holds the complete fact-check table, block by
+block, with DOI or web address for every source, and a list of everything
+we could not verify.
+
+
+THE PUBLICATIONS
+
+Early texts (Chinese, read at zh.wikisource.org; English wording in the
+film is our own working translation)
+
+1. Sima Qian, Shiji, chapter 6 (Basic Annals of the First Emperor): the
+  burial passage, read in full. Chapter 8 (Basic Annals of Gaozu): the
+  charge that Xiang Yu dug up the tomb. Checked against E. Chavannes, Les
+  Memoires historiques de Se-ma Ts'ien, vol. 2 (Paris 1897), public domain.
+  -- Source of: the seven sentences; the 700,000; the looting tradition.
+
+2. Ban Gu, Hanshu, chapter 36 (memorial of Liu Xiang) and chapter 51 (Jia
+  Shan). Li Daoyuan, Shuijing zhu, chapter 19.
+  -- Source of: the shepherd and the fire; "several hundred thousand, ten
+  years"; the sixth-century legend of 300,000 men and ninety days.
+
+Mercury
+
+3. Zhao, G., Zhang, W., Duan, Z., Lian, M., Hou, N., Li, Y., Zhu, S.,
+  Svanberg, S. (2020). Mercury as a Geophysical Tracer Gas - Emissions from
+  the Emperor Qin Tomb in Xi'an Studied by Laser Radar. Scientific Reports
+  10, 10414. doi:10.1038/s41598-020-67305-x. Open access. Read: full text.
+  -- Source of: the lidar campaign of 2016 and all its values; the earlier
+  soil values as these authors report them; "100 tons" as an assumption;
+  "believed never to have been opened/looted".
+
+4. Jin, Y., Wang, X., Lu, J., Zhang, C., Duan, Q. (2008). Effects of modern
+  and ancient human activities on mercury in the environment in Xi'an area.
+  Environmental Pollution 153(2), 342-350.
+  doi:10.1016/j.envpol.2007.08.013. Read: abstract only.
+  -- Source of: no significant effect on soil, water or pomegranates.
+
+5. Chang Yong and Li Tong, soil-mercury survey of 1981, published in Kaogu
+  1983(7), 659-663, and in Journal of Geochemical Exploration 23(1), 1985,
+  61-69, doi:10.1016/0375-6742(85)90016-0. NOT read: known to us only
+  through Zhao et al. 2020. The DOI record was checked at Crossref.
+
+The survey of 2002-2003
+
+6. Xu Weimin (ed.), Shaanxi Provincial Gazetteer Office (2017). Shaanxi
+  diwang lingmu zhi [Gazetteer of the imperial tombs of Shaanxi]. Sanqin
+  Press. A handbook that compiles and footnotes the excavation and survey
+  reports; not a primary report. Read: the chapter on the Qin mausoleum.
+  -- Source of: the mound and walls; the pit, chamber, stone wall, stepped
+  rammed-earth wall, ramps and water barrier; "not completely collapsed";
+  most figures for the pits, tombs and cemeteries around the mound.
+
+7. Yuan, B., Liu, S., Lu, G. (2006). An Integrated Geophysical and
+  Archaeological Investigation of the Emperor Qin Shi Huang Mausoleum.
+  Journal of Environmental and Engineering Geophysics 11(2), 73-81.
+  doi:10.2113/JEEG11.2.73. Read: abstract only.
+
+8. Zhao, W., Wang, L. (2024). Archaeological Geophysics in China - A
+  Historical Perspective. In World Archaeo-Geophysics, 93-107. Springer.
+  doi:10.1007/978-3-031-57900-4_4. Read: abstract only.
+  -- Source of: "the largest in Chinese archaeo-geophysics so far".
+
+9. Institute of Geology and Geophysics, Chinese Academy of Sciences (2021).
+  The underground palace of the First Emperor's mausoleum from a
+  geophysical viewpoint (in Chinese). Popular-science article, reposted by
+  Sina Tech, 24 July 2021. Read: full text.
+  -- Source of: radon, resistivity and water readings as inferences; the
+  warning that an anomaly has more than one explanation.
+
+10. Gao Ming, Beijing News, 28 November 2003: report of the acceptance
+  meeting of 27 November 2003. Press. Read: full text.
+
+The pits, the people, the paint
+
+11. Duan Qingbo (2022/2023). Sino-Western Cultural Exchange as Seen through
+  the Archaeology of the First Emperor's Necropolis. Journal of Chinese
+  History 7(1), 21-72. doi:10.1017/jch.2022.25. Open access.
+  -- Source of: the bronze chariots and water birds.
+
+12. Charlton, M., et al. (2026). Iron scale armour from the mausoleum of
+  China's First Emperor and its wider context. Antiquity.
+  doi:10.15184/aqy.2026.10478. Read in full for an earlier film of this
+  channel.
+  -- Source of: about 1,000 figures excavated in Pit 1; the stone-armour
+  pit; cinnabar on iron armour.
+
+13. Ma, Y., et al. (2016). Tracing the locality of prisoners and workers at
+  the Mausoleum of Qin Shi Huang. Scientific Reports 6, 26731.
+  doi:10.1038/srep26731. Read: abstract, introduction, results.
+
+14. Rong, B., et al. (2026). Multi-analytical study of polychrome officer
+  figurines from Qin Mausoleum Pit K0006. npj Heritage Science 14, 318.
+  doi:10.1038/s40494-026-02738-7. Read: introduction and methods.
+
+15. Li et al. (2026), Journal of Cultural Heritage: fingerprints on the
+  terracotta figures. Read: abstract, for an earlier film of this channel.
+
+16. Du Zhongchao and Sun Yuanyuan (2019), Journal of Xianyang Normal
+  University 2019(2) (in Chinese). Emperor Qinshihuang's Mausoleum Site
+  Museum, website, Chinese and English pages.
+
+17. Oginski, B. (2009) and Bathelt, D. (2005), doctoral dissertations,
+  Ludwig-Maximilians-Universitaet Muenchen (edoc.ub.uni-muenchen.de/10574
+  and /5170), on the conservation of the paint. Read: selected chapters.
+
+18. Wu Yongqi, Zhang Tinghao, Petzet, M., Emmerling, E., Blaensdorf, C.
+  (eds.) (2001). The Polychromy of Antique Sculptures and the Terracotta
+  Army of the First Chinese Emperor. ICOMOS Monuments and Sites III. Read:
+  eight pages of the scan.
+  -- Source of: most paint lost before 1974; three fragments treated by
+  electron beam; the conservator's warning about the mound.
+
+19. China Project Annual Report 1999/2000 (Bavarian State Office for the
+  Preservation of Monuments); project pages and press release of 18 March
+  2015, Technical University of Munich.
+  -- Source of: the six kneeling archers; "challenges that lie ahead".
+
+20. Langhals, H., Bathelt, D. (2003). Angewandte Chemie International
+  Edition 42(46), 5676-5681. doi:10.1002/anie.200301633. Abstract only.
+
+The rule, and the muons
+
+21. State Council of the People's Republic of China, notices of 30 March
+  1997 (Guofa [1997] no. 13) and 24 November 1987 (Guofa [1987] no. 101);
+  directive and provisional regulations of 1961; Cultural Relics
+  Protection Law as revised on 8 November 2024. Read in Chinese.
+
+22. Su Ning, Liu Yuanyuan, Wang Li, Cheng Jianping (2022). Muon radiography
+  simulation for underground palace of Qinshihuang Mausoleum. Acta Physica
+  Sinica 71(6), 064201. doi:10.7498/aps.71.20211582. Read: full text.
+
+23. Yu, X., et al. (2024). A proposed PKU-Muon experiment for muon
+  tomography and dark matter search. arXiv:2402.13483. One sentence used.
+
+Press, used only where the film says so or where this list says "press"
+
+24. Beijing News, 1 July 2009 and 7 January 2022 (Book Review, on
+  Dingling); Science and Technology Daily, 21 September 2026; South China
+  Morning Post as printed in The Star, 3 October 2026; Global Times, 22
+  January 2025; Xinhua, 16 September 2017 and 6 October 2019; People's
+  Daily, 2 November 2024; China Daily, 26 May 2017 and 20 February 2024;
+  The Paper, 12 April 2017 and 24 December 2019; National Geographic, June
+  2012; Materials Performance, April 2004; Discover magazine and Business
+  Insider (as examples of popular headlines only).
+
+
+THE IMAGES
+
+The inside of the burial chamber appears in this film only as a painted
+impression of Sima Qian's text (shots 19 and 20), labelled as a
+reconstruction, and never as a photograph. Nobody has seen that room, and
+no picture in this film claims otherwise. Everything the survey says about
+it is shown as a drawn section or plan.
+
+Graves and human remains are shown only as drawn plans (shots 124 and 131).
+
+The views of the mound, the pits, the objects, the laboratories and the
+historical scenes are AI reconstructions unless the list below names them
+as ARCHIVE PHOTO. They were generated, requested as model "nano_banana_pro"
+through Higgsfield and are labelled on screen with the EU marking and "AI
+RECONSTRUCTION". They show scenes of the kind described; they are not
+photographs of the site, of a find or of a person.
+
+The sections, plans, charts and text cards are drawn in code from the
+sources above. They are our own simplified schematics and are not to
+scale. The positions of the pits and tombs around the mound follow only
+the compass directions given in the sources; they are not surveyed.
+
+
+WHAT THE FILM DOES NOT CLAIM
+
+- That anyone has entered or seen the chamber.
+- The chamber's size or depth as a measurement. The figures are models
+  fitted to signals read at the surface; two models of the same survey
+  differ, and the depth is in print in four versions.
+- That the chamber is intact or sealed. "Not completely collapsed" and
+  "no water" are inferences from the surface.
+- That rivers of mercury exist, or how much mercury there is. "100 tons"
+  is an assumption in one paper, with no source given.
+- That the mercury pattern maps the rivers and seas of China.
+- That the tomb was never robbed. The early texts say it was; the
+  instruments suggest it was not.
+- That a law forbids opening it. There is one sentence in a State Council
+  notice of 1997, and it says "for the time being".
+- That muon detectors have measured the mound. There is one simulation.
+- That paint is lost in fifteen seconds. We could not find that study.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+ARCHIVE PHOTO  = real photograph or scan under a free licence; no AI
+                 marking. Author and licence are listed after the shots.
+RECONSTRUCTION = generated image, labelled on screen.
+DIAGRAM        = drawn in code from the sources; schematic, not to scale.
+
+The shot number stands in the corner of the picture. It is also the number
+of the script block ("b") in the fact-check table of the method file.
+
+[01]   0:00   RECONSTRUCTION  Aerial view at first light of the tree-covered burial mound rising from a flat plain - reconstruction
+[02]   0:07   DIAGRAM         Two headline cards marked as claims: 'They opened the tomb' / 'Too scared to open it'
+[03]   0:15   DIAGRAM         Text card: neither is true - no report of anyone entering, no archaeologist we could find on record names fear
+[04]   0:23   DIAGRAM         Section: the mound, the outline of a chamber, three questions - how large, flooded, mercury (schematic)
+[05]   0:33   RECONSTRUCTION  Ground-level view up a straight path between pomegranate trees toward the wooded slope of the burial mound at - reconstruction
+[06]   0:37   RECONSTRUCTION  A bundle of narrow bamboo writing slips tied with cord lying beside an ink stone and a brush on a low dark woo - reconstruction painting
+[07]   0:56   DIAGRAM         Location sketch: Xi'an, about 30 km north-east to Lintong and the mound, Mount Li; ruled 221-210 BC
+[08]   1:12   RECONSTRUCTION  Close view of pomegranate trees with red fruit on the slope of the earthen mound - reconstruction
+[09]   1:21   DIAGRAM         Profile on sloping ground: published heights from 43 to 87 m, 'about 50 m'; which height belongs to which side is our illustration
+[10]   1:31   DIAGRAM         Plan: the mound and the inner and outer walls with their measurements (position of the mound only indicated)
+[11]   1:45   DIAGRAM         Plan: the protected zone of 56.25 sq km as a square of equal area, not its real outline
+[12]   1:49   ARCHIVE PHOTO   Shiji, chapter 6, the two printed pages with the burial of the First Emperor and the description of the tomb; lithographic reprint of 1903 after the palace edition of 1739 (public domain)
+[13]   2:03   DIAGRAM         Timeline: burial 210 BC, Sima Qian about a century later; seven sentences
+[14]   2:10   DIAGRAM         Text card: Shiji, chapter 6 - our working translation from the Chinese
+[15]   2:15   RECONSTRUCTION  Long columns of labourers carrying baskets of earth on shoulder poles across a vast excavation at the foot of - reconstruction painting
+[16]   2:26   RECONSTRUCTION  The bottom of a very deep square earthen shaft seen from above - reconstruction painting
+[17]   2:31   RECONSTRUCTION  A procession of bearers seen from behind carrying lacquered chests and bronze vessels down a long earthen ramp - reconstruction painting
+[18]   2:37   RECONSTRUCTION  A craftsman seen from the side at a workbench fitting a small bronze trigger mechanism into the wooden stock o - reconstruction painting
+[19]   2:42   RECONSTRUCTION  Painted impression of Sima Qian's sentence on the rivers of quicksilver - imagined; nobody has seen this room - reconstruction painting
+[20]   2:51   RECONSTRUCTION  Painted impression of Sima Qian's sentence on the signs of heaven and the lamps - imagined; nobody has seen this room - reconstruction painting
+[21]   3:01   DIAGRAM         Quote card: 'The dead were very many' (Shiji 6, our translation)
+[22]   3:10   RECONSTRUCTION  A massive stone door being lowered in the mouth of an earthen passage - reconstruction painting
+[23]   3:27   RECONSTRUCTION  Labourers planting young trees and grass on the bare slope of a freshly raised earthen mound - reconstruction painting
+[24]   3:31   DIAGRAM         Struck out: pearls for stars, a jewelled ceiling - for the heavens the text names no material
+[25]   3:44   DIAGRAM         Claim card: '700,000 builders, 38 years', struck out; Sima Qian: more than 700,000 sent after 221 BC; Jia Shan: several hundred thousand, ten years
+[26]   3:57   ARCHIVE PHOTO   Pit 1: terracotta soldiers standing in ranks in one corridor between the rammed-earth walls (photo: ProtoplasmaKid, CC BY 4.0)
+[27]   4:00   RECONSTRUCTION  A lone figure in a long robe seen from behind - reconstruction painting
+[28]   4:06   RECONSTRUCTION  A small ancient bronze bell with green patina lying on dark cloth under a museum lamp - reconstruction
+[29]   4:21   DIAGRAM         Text card: the early texts do not say 'untouched' - they say the opposite
+[30]   4:28   RECONSTRUCTION  A walled compound of timber halls burning at night on a plain - reconstruction painting
+[31]   4:41   RECONSTRUCTION  A shepherd seen from behind holding a burning torch at the black mouth of a hole in a hillside - reconstruction painting
+[32]   4:50   DIAGRAM         Number card: 300,000 men, 30 days, fire for 90 days - a sixth-century text; legend
+[33]   5:06   RECONSTRUCTION  A modern surveying instrument on a tripod standing in a dry field - reconstruction
+[34]   5:14   ARCHIVE PHOTO   The bare burial mound above ploughed fields, with Mount Li behind, photographed in 1914 by the Segalen / Gilbert de Voisins / Lartigue mission (public domain)
+[35]   5:20   DIAGRAM         Timeline: 1948, 1962, 1964; March 1974 as an outlook
+[36]   5:31   RECONSTRUCTION  Three farmers in plain twentieth-century work clothes digging a round well shaft in a parched cracked field am - reconstruction painting
+[37]   5:43   RECONSTRUCTION  A pair of hands fitting two fragments of grey fired clay together on a wooden table covered with other sherds - reconstruction
+[38]   5:55   DIAGRAM         Plan: Pit 1, 230 x 62 m; Pits 2 and 3 (1976) dashed, outline and position only indicated
+[39]   6:03   DIAGRAM         Claim card: '8,000 soldiers' is an estimate for all three pits; about 1,000 figures excavated in Pit 1
+[40]   6:15   DIAGRAM         Plan: the army pits outside both walls, about 1.5 km from the mound (schematic)
+[41]   6:26   RECONSTRUCTION  Macro photograph of small bright beads of liquid mercury lying on a dark stone surface - reconstruction
+[42]   6:36   RECONSTRUCTION  Two field geologists seen from behind on the wooded slope of the mound - reconstruction
+[43]   6:47   DIAGRAM         Section: mercury at depth, vapour working up into the soil of the mound (schematic)
+[44]   6:59   DIAGRAM         Number card: up to 1,440 ppb, average 205 ppb - as later authors report the survey of 1981
+[45]   7:15   DIAGRAM         Number card: a later study, maximum 2,204 ppb, as the same authors report it
+[46]   7:27   DIAGRAM         Text card: the background value - original survey not obtained, no figure shown
+[47]   7:38   DIAGRAM         Plan of the mound: a mercury high over the middle, 1981 and again 2002-2003 (schematic)
+[48]   7:47   DIAGRAM         Section: mercury from below, not from the soil of the mound - as a popular summary by a geophysics institute has it
+[49]   8:00   DIAGRAM         Plan of the mound in quarters: strong south-east and south-west, weak north - a newspaper report; 'if this is confirmed'
+[50]   8:19   DIAGRAM         Claim card: 'the mercury maps the rivers and seas of the empire' - a claim, not a finding
+[51]   8:26   DIAGRAM         Section: vapour spreads evenly in a closed chamber; the surface shows where it gets out - 'unwarranted' (Zhao et al. 2020)
+[52]   8:42   RECONSTRUCTION  A plain white box truck parked at night on a field track beside the dark tree-covered mound - reconstruction
+[53]   8:56   DIAGRAM         Diagram: the lidar truck, an ultraviolet beam over the mound, range about 700 m (schematic)
+[54]   9:05   DIAGRAM         Plan: three measuring positions around the mound, 24 July to 12 August 2016 (positions only indicated)
+[55]   9:14   DIAGRAM         Bar chart: background 5-10, western slope 22-23, highest single reading 27 ng per cubic metre
+[56]   9:29   DIAGRAM         Number card: accuracy plus or minus 5 ng per cubic metre; third position, wind above 5 m/s: no hot spot
+[57]   9:39   DIAGRAM         Plan: hot spots in the air and the soil high of the earlier surveys - they correlate, the authors say (schematic)
+[58]   9:51   DIAGRAM         Quote card: 'may be escaping through cracks which developed in the structure over time' (Zhao et al. 2020)
+[59]   10:07  DIAGRAM         Quote card: 'add to the credibility' - not: prove; measured are soil and air
+[60]   10:16  DIAGRAM         Timeline: preparations from 2009, fieldwork 2016, paper June 2020
+[61]   10:30  DIAGRAM         Claim card: '100 tons of mercury' - often said
+[62]   10:35  DIAGRAM         Claim card: '100 tons' is an assumption without a source; derived: about 1 ton lost to the air, about 1 ton in the mound soil, each with its own caveat
+[63]   11:04  DIAGRAM         Text card: nanograms; 'does not contribute in a significant way' (Zhao et al. 2020)
+[64]   11:24  RECONSTRUCTION  The dark silhouette of the tree-covered mound at night under a clear sky with stars - reconstruction
+[65]   11:35  RECONSTRUCTION  A fist-sized lump of bright red cinnabar ore with a rough crystalline surface lying on dark slate - reconstruction
+[66]   11:39  RECONSTRUCTION  A block of excavated soil in a laboratory tray containing rows of small corroded iron armour plates - reconstruction
+[67]   11:48  RECONSTRUCTION  The low dark mouth of an ancient mine tunnel cut into a rock face on a steep forested mountainside - reconstruction
+[68]   12:01  DIAGRAM         Location sketch: Xunyang and the mausoleum, just over 100 km apart (press figure) - a lead, not a proof
+[69]   12:21  DIAGRAM         Balance card: unusual mercury in the hill and in the air above it: yes; how much, in what form, whether it flowed: unknown
+[70]   12:33  RECONSTRUCTION  A line of surveyors seen from a distance walking a straight measuring line across a dry field at dawn toward t - reconstruction
+[71]   12:37  RECONSTRUCTION  A field camp at the foot of the wooded mound in winter - reconstruction
+[72]   12:48  DIAGRAM         List: 22 methods in 8 groups; eight of the things they measured
+[73]   13:04  RECONSTRUCTION  Close view of gloved hands lifting a long narrow steel coring rod out of the ground - reconstruction
+[74]   13:11  DIAGRAM         Date card: Beijing, 27 November 2003; called the largest archaeo-geophysical project in China so far (paraphrase)
+[75]   13:22  DIAGRAM         Source card: not read - the team's primary reports; read - handbook 2017, abstract, later papers, popular-science article, press
+[76]   13:43  DIAGRAM         Diagram: one anomaly curve over two possible bodies - more than one explanation (our illustration)
+[77]   13:51  DIAGRAM         Section: the pit, about 170 x 145 m; a later paper: 140 x 110 m, 30 m deep (schematic)
+[78]   14:02  DIAGRAM         Section: the chamber inside the pit, about 80 x 50 x 15 m; the press: a football pitch (schematic)
+[79]   14:12  DIAGRAM         Section: two chambers, 80 x 50 x 15 m against 50 x 40 x 10 m from a gravity model in the same handbook
+[80]   14:22  DIAGRAM         Depth ladder: 30, 31, 35 and 43 m - four figures in print
+[81]   14:34  DIAGRAM         Text card: models, not measurements
+[82]   14:47  DIAGRAM         Section: a stone wall around the chamber, 8 m thick, 14 m high - 'may exist'
+[83]   14:58  RECONSTRUCTION  A short cylinder of pale grey worked limestone - reconstruction
+[84]   15:10  DIAGRAM         Section: a wall of fine rammed earth inside the mound, around the edge of the pit, some 30 m high (schematic)
+[85]   15:23  DIAGRAM         Detail: nine steps on each side, roof tiles on the upper steps (schematic)
+[86]   15:31  DIAGRAM         Claim card: 'a nine-storey building inside the hill', struck out; a stepped terrace of rammed earth, 'unprecedented', meaning unknown
+[87]   15:45  DIAGRAM         Plan: a ramp on the east, its twin on the west, none north or south
+[88]   16:00  RECONSTRUCTION  Labourers at the bottom of a huge stepped earthen pit bailing water with wooden buckets where a spring wells u - reconstruction painting
+[89]   16:08  DIAGRAM         Plan: the buried water barrier on the east, south and west sides (course only indicated)
+[90]   16:15  DIAGRAM         Section of the barrier: 778 m long, up to 84 m wide, more than 39 m deep, the lower 17 m blue-grey clay
+[91]   16:34  RECONSTRUCTION  Two hands holding a broken core of dense blue-grey clay - reconstruction
+[92]   16:39  DIAGRAM         Question card: collapsed? flooded?
+[93]   16:44  DIAGRAM         Quote card: 'the main body has not completely collapsed' (handbook 2017, our translation) - 'completely' marked
+[94]   16:50  DIAGRAM         Section: radon low over the mound; resistance high above the chamber, read as a void or a wooden structure
+[95]   17:04  DIAGRAM         Section: soundings from the surface suggest no water in the chamber - an inference
+[96]   17:12  DIAGRAM         Section: a weak electrical anomaly, read as possible metal objects
+[97]   17:23  DIAGRAM         Two cards: survey - low radon, few cracks; lidar team - mercury escapes through cracks; few is not none
+[98]   17:39  DIAGRAM         Quote card: 'believed never to have been opened or looted' (Zhao et al. 2020) - 'believed' marked
+[99]   18:00  RECONSTRUCTION  A section of an excavation wall showing a thick layer of brick-red burned earth mixed with black charcoal abov - reconstruction
+[100]  18:10  DIAGRAM         Section, complete: pit, chamber, stepped wall, two ramps, barrier - an outline (schematic; ramps cross the barrier only in the drawing)
+[101]  18:20  RECONSTRUCTION  High aerial view of the tree-covered mound surrounded by orchards and fields - reconstruction
+[102]  18:27  DIAGRAM         Number card: about 500, more than 600, 181 accessory pits (77 inside the walls) - every source counts differently
+[103]  18:44  DIAGRAM         Grid: 55 pits excavated or cleared, of more than 180
+[104]  18:51  ARCHIVE PHOTO   Bronze chariot no. 1, the open chariot with the round canopy and its team of four, as restored and displayed at the mausoleum museum (photo: H2v5o68z, CC0)
+[105]  19:02  RECONSTRUCTION  Crushed and broken sheets and fittings of green corroded bronze lying pressed into yellow soil at the bottom o - reconstruction
+[106]  19:07  DIAGRAM         Number card: 1,061 kg, 1,241 kg; 3,462 parts
+[107]  19:21  DIAGRAM         Plan: the chariot pit, 55 m square, 20 m from the foot of the mound, only part excavated (excavated part only indicated)
+[108]  19:25  ARCHIVE PHOTO   Two kneeling terracotta attendants of the type found beside the animals, here figures from the stable pits, in a museum case (photo: ProtoplasmaKid, CC BY 4.0; wall text blurred)
+[109]  19:36  DIAGRAM         Plan: Shangjiao, a strip of 98 stable pits east of the outer wall (schematic)
+[110]  19:50  ARCHIVE PHOTO   Terracotta figure of a civil official from the mausoleum, head and shoulders, museum display 2019 (photo: Gary Todd, CC0)
+[111]  20:08  DIAGRAM         Figure card: eight plus four figures; 'office of justice' - 'some scholars infer'; never burned
+[112]  20:24  ARCHIVE PHOTO   Headless terracotta figure of a heavily built bare-chested man in a short skirt, from pit K9901, in a museum case (photo: 沈澄心, CC0)
+[113]  20:36  RECONSTRUCTION  A very large ancient bronze tripod cauldron with two upright handles and a green patina standing on a low plin - reconstruction
+[114]  20:48  ARCHIVE PHOTO   Bronze swan and bronze goose from the waterfowl pit K0007, in a museum case (photo: ProtoplasmaKid, CC BY 4.0)
+[115]  21:00  ARCHIVE PHOTO   Seated terracotta figure with outstretched legs, of the type found in the waterfowl pit K0007, in a museum case (photo: ProtoplasmaKid, CC BY 4.0; wall text obscured)
+[116]  21:13  DIAGRAM         Plan: the stone-armour pit 200 m south-east of the mound, about 1.3 hectares, about 1 per cent excavated
+[117]  21:22  ARCHIVE PHOTO   Armour of small limestone plates laced with copper wire, from pit K9801, museum display (photo: Gary Lee Todd, CC0)
+[118]  21:37  DIAGRAM         Overall plan: chariots, menagerie, stables, officials, entertainers, water birds, armoury, army (positions only indicated)
+[119]  21:50  DIAGRAM         Overall plan with our reading: court, offices, pleasures, defence - a reading, not a finding
+[120]  22:00  DIAGRAM         Quote card: 'Palaces and towers, the hundred officials ...' (Shiji 6, our translation)
+[121]  22:10  ARCHIVE PHOTO   Pit 2: collapsed roof timbers and broken terracotta figures as excavated (photo: ProtoplasmaKid, CC BY 4.0)
+[122]  22:26  DIAGRAM         Overall plan: pits entered and burned in red; the chamber with a question mark
+[123]  22:35  RECONSTRUCTION  An empty fallow field with low uneven ground at dusk - reconstruction
+[124]  22:39  DIAGRAM         Drawn plan: Zhaobeihu, 32 graves cleared, 100 skeletons, as many as 14 in one pit (plan symbols only)
+[125]  22:52  DIAGRAM         Grid of 100: three women, two children aged 6 to 12, the rest men
+[126]  22:57  DIAGRAM         Drawing: a tile fragment with scratched writing only indicated - name, home, status; 18 fragments, 19 people
+[127]  23:07  DIAGRAM         Dot chart: 10 of 19 working off debts or fines; homes in the conquered kingdoms of the east
+[128]  23:17  DIAGRAM         Quote card: 'the earliest epitaphs in China'
+[129]  23:22  RECONSTRUCTION  A pair of heavily rusted ancient iron leg shackles joined by a short bar lying on pale soil - reconstruction
+[130]  23:34  RECONSTRUCTION  Extreme close-up of the surface of grey fired clay showing the ridges of a human fingerprint pressed into it - reconstruction
+[131]  23:43  DIAGRAM         Drawn plan: Shangjiao, 17 tombs, 8 opened, 7 skeletons - 5 men, 2 women (which tombs were opened is not true to position)
+[132]  23:59  DIAGRAM         Text card: scholars 'suspect' princes and princesses - the handbook's word
+[133]  24:08  DIAGRAM         Plan: 33 small tombs inside the walls - possibly (position only indicated)
+[134]  24:19  DIAGRAM         Balance card: the text confirmed in spirit, corrected in detail, and what it never mentioned
+[135]  24:32  RECONSTRUCTION  View from the floor of an empty excavation trench along its earthen walls toward the tree-covered mound beyond - reconstruction
+[136]  24:38  ARCHIVE PHOTO   Pit 1: the whole pit with its columns of soldiers under the roof of the exhibition hall (photo: ProtoplasmaKid, CC BY 4.0)
+[137]  24:40  RECONSTRUCTION  A single standing Qin soldier figure of clay painted in full colour - reconstruction painting
+[138]  24:54  RECONSTRUCTION  Extreme close-up of the shoulder of a terracotta figure where a thin dark-brown lacquer skin with remains of r - reconstruction
+[139]  25:11  DIAGRAM         Claim card: 'curls after 15 seconds, flakes off in 4 minutes' - magazine article 2012, one unnamed study; the study: not found
+[140]  25:29  DIAGRAM         Chain: humidity below about 84 per cent - edges curl within a few minutes - paint lost in about a week (the last as a conservator's statement)
+[141]  25:50  ARCHIVE PHOTO   Pit 1, restoration area, 2019: reassembled soldiers wrapped in plastic film and numbered (photo: Gary Lee Todd, CC0)
+[142]  25:53  ARCHIVE PHOTO   Pit 2: the ridged imprints of the collapsed roof beams, with broken figures in the openings below (photo: 沈澄心, CC0)
+[143]  26:14  RECONSTRUCTION  A conservator seen from the side bent over a stereo microscope examining a small fragment of painted lacquer i - reconstruction
+[144]  26:24  DIAGRAM         Layer diagram, method 1: polyethylene glycol takes the place of the water, with an adhesive
+[145]  26:38  DIAGRAM         Layer diagram, method 2: soaked in liquid plastic, hardened by an electron beam
+[146]  26:45  DIAGRAM         Two cards: method 1 - darker, damp look; method 2 - shiny patches, brittle, needs an accelerator
+[147]  26:56  DIAGRAM         Timeline: April to July 1999 six kneeling archers treated; March 2000 stable; October 2000 'severe problems of micro-cracks and detaching'
+[148]  27:16  DIAGRAM         Number card: 3 original fragments - electron beam, by the conference of 1999
+[149]  27:25  DIAGRAM         Two cards: 2017 'basically solved' (museum director); 2015 'challenges that lie ahead' (Munich team)
+[150]  27:40  DIAGRAM         Section: the chamber with a question mark - wood, lacquer, textiles, if the texts are even partly right
+[151]  27:50  DIAGRAM         Text card, paraphrased: most attempts to conserve the lacquer ground failed or had minimal success (conservator, project volume 2001)
+[152]  28:09  RECONSTRUCTION  A long avenue lined with tall weathered stone animal statues leading through bare trees toward low wooded hill - reconstruction
+[153]  28:13  ARCHIVE PHOTO   Dingling, the tomb of the Wanli emperor north of Beijing: the soul tower above the trees (photo: rheins, CC BY 3.0)
+[154]  28:30  DIAGRAM         Source card: Dingling - press reports and the excavator's later account; the report of 1990: not seen
+[155]  28:40  RECONSTRUCTION  Excavators in plain 1950s work clothes seen from behind - reconstruction painting
+[156]  28:52  DIAGRAM         Number card: 2,648 objects by one count, 644 of them textiles and garments
+[157]  29:06  ARCHIVE PHOTO   Dingling, underground palace: the carved marble head of a stone gate under the vault (photo: Gary Todd, CC0)
+[158]  29:14  RECONSTRUCTION  A fragment of ancient silk turned black - reconstruction
+[159]  29:26  RECONSTRUCTION  Long broken planks of dark red lacquered wood lying scattered among rocks and weeds at the bottom of a dry rav - reconstruction painting
+[160]  29:36  DIAGRAM         Text card: 1966
+[161]  29:45  DIAGRAM         Claim card: 'destroyed by air', struck out; destroyed by aftercare and by politics
+[162]  29:58  RECONSTRUCTION  A long aisle between tall grey steel archive shelves filled with plain cardboard folders - reconstruction
+[163]  30:07  DIAGRAM         Text card: 1961 - no such clause in the regulations we read; 1987 - generally not excavated, emperors not mentioned (paraphrase)
+[164]  30:27  DIAGRAM         Date card: State Council notice, 30 March 1997, Guofa [1997] no. 13
+[165]  30:35  DIAGRAM         Quote card: the sentence in Chinese and in our translation - 'for the time being not to be actively excavated'
+[166]  30:47  DIAGRAM         The sentence with three marks: names no tomb; 'for the time being'; 'actively'
+[167]  30:59  DIAGRAM         Text card: 2000, Shaanxi province - prepare for the excavation of an imperial tomb (according to a later newspaper report)
+[168]  31:15  DIAGRAM         Text card: 2009, an unnamed official - 'impossible within a hundred years'
+[169]  31:27  DIAGRAM         Quote card: Wu Yongqi, 2024 - 'Especially imperial tombs: do not touch them in future either'
+[170]  31:44  RECONSTRUCTION  The tree-covered mound at dusk seen across an orchard - reconstruction
+[171]  31:51  DIAGRAM         Section: muons from cosmic rays fall through the mound to a counter below - a shadow picture (schematic)
+[172]  32:07  DIAGRAM         Claim card: 'muon detectors are already mapping the tomb', struck out; one paper, 2022: a simulation
+[173]  32:17  DIAGRAM         Wire model: a computer model of the mound, two ideal detectors, one year of simulated muons
+[174]  32:29  DIAGRAM         Plan of the chamber: put in 80 x 50 m, given back about 86 x 53 m - 'only a preliminary study'
+[175]  32:41  DIAGRAM         Wire model: detectors 80 to 90 m underground, one directly beneath the chamber; dashed shafts are our reading, not the authors'
+[176]  32:58  DIAGRAM         Text card: no report of a real muon measurement found, up to the end of 2026; a paper of 2024 describes the simulation as a measurement
+[177]  33:13  ARCHIVE PHOTO   The burial mound of the First Emperor from the north, 2019, closer view (photo: Scott Edmunds, CC BY 2.0)
+[178]  33:16  DIAGRAM         Section, reprise: a structure 30 m or more down; the barrier still holds
+[179]  33:26  DIAGRAM         Text card: probably not collapsed completely, probably not flooded
+[180]  33:29  DIAGRAM         Bar chart, reprise: 27 against 5-10 ng per cubic metre - tiny in the air, unknown below
+[181]  33:36  DIAGRAM         Overall plan, reprise: much of it reads like a court; much of it looted and burned
+[182]  33:44  ARCHIVE PHOTO   Shiji, chapter 6, the printed page with the description of the tomb: the springs, the officials, the quicksilver; lithographic reprint of 1903 after the palace edition of 1739 (public domain)
+[183]  33:56  DIAGRAM         Two cards: the books say yes, the instruments suggest no - did anyone reach the room?
+[184]  34:04  DIAGRAM         Text card: not because of traps, not because of poison - in anything we found
+[185]  34:15  ARCHIVE PHOTO   Terracotta soldier in close view: red paint surviving on the lacing of the armour (photo: Gary Todd, CC0)
+[186]  34:32  RECONSTRUCTION  Ripe red pomegranates hanging on a branch in the foreground - reconstruction
+[187]  34:40  RECONSTRUCTION  Aerial view of the tree-covered burial mound at sunset - reconstruction
+[188]  34:49  DIAGRAM         Closing card: for the time being
+
+--------------------------------------------------------------------------
+ARCHIVE PHOTOGRAPHS: AUTHOR AND LICENCE
+--------------------------------------------------------------------------
+
+Each file is listed once, with the shots that use it. CC BY requires the
+author to be named; CC0 and public-domain files are named all the same.
+
+begleitgrube_kniende_figuren_vitrine.jpg  (shot 108)
+  Author: ProtoplasmaKid
+  Licence: CC BY 4.0
+  Source: Wikimedia Commons, "File:Guerreros de terracota - 138.jpg"
+  https://commons.wikimedia.org/wiki/File:Guerreros_de_terracota_-_138.jpg
+  Retrieved: 2027-01-01
+
+bronzewagen1_seite.jpg  (shot 104)
+  Author: H2v5o68z
+  Licence: CC0 1.0
+  Source: Wikimedia Commons, "File:Bronze standinig war chariot 5.jpg"
+  https://commons.wikimedia.org/wiki/File:Bronze_standinig_war_chariot_5.jpg
+  Retrieved: 2027-01-01
+
+dingling_anlage_seelenturm.jpg  (shot 153)
+  Author: rheins
+  Licence: CC BY 3.0
+  Source: Wikimedia Commons, "File:明定陵 - Dingling Tomb - 2015.08 - panoramio.jpg"
+  https://commons.wikimedia.org/wiki/File:%E6%98%8E%E5%AE%9A%E9%99%B5_-_Dingling_Tomb_-_2015.08_-_panoramio.jpg
+  Retrieved: 2027-01-01
+
+dingling_steintor.jpg  (shot 157)
+  Author: Gary Todd from Xinzheng, China
+  Licence: CC0 1.0
+  Source: Wikimedia Commons, "File:Stone Gate of Front Hall (9864004254).jpg"; transferred there from Flickr (https://flickr.com/photos/101561334@N08/9864004254)
+  https://commons.wikimedia.org/wiki/File:Stone_Gate_of_Front_Hall_(9864004254).jpg
+  Retrieved: 2027-01-01
+
+farbe_krieger_panzer_todd.jpg  (shot 185)
+  Author: Gary Todd from Xinzheng, China
+  Licence: CC0 1.0
+  Source: Wikimedia Commons, "File:Qin Terracotta Warrior Original Color (9893792705).jpg"; transferred there from Flickr (https://flickr.com/photos/101561334@N08/9893792705)
+  https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Warrior_Original_Color_(9893792705).jpg
+  Retrieved: 2027-01-01
+
+figur_beamter_2019_todd.jpg  (shot 110)
+  Author: Gary Todd
+  Licence: CC0 1.0
+  Source: Wikimedia Commons, "File:2019 Qin Shihuang Terracotta Civil Official.jpg"; transferred there from Flickr (https://flickr.com/photos/101561334@N08/47471984781)
+  https://commons.wikimedia.org/wiki/File:2019_Qin_Shihuang_Terracotta_Civil_Official.jpg
+  Retrieved: 2027-01-01
+
+grube1_korridor_03.jpg  (shot 26)
+  Author: ProtoplasmaKid
+  Licence: CC BY 4.0
+  Source: Wikimedia Commons, "File:Guerreros de terracota - 06.jpg"
+  https://commons.wikimedia.org/wiki/File:Guerreros_de_terracota_-_06.jpg
+  Retrieved: 2027-01-01
+
+grube1_totale_01.jpg  (shot 136)
+  Author: ProtoplasmaKid
+  Licence: CC BY 4.0
+  Source: Wikimedia Commons, "File:Guerreros de terracota - 02.jpg"
+  https://commons.wikimedia.org/wiki/File:Guerreros_de_terracota_-_02.jpg
+  Retrieved: 2027-01-01
+
+grube2_balkendecke_szx.jpg  (shot 142)
+  Author: 沈澄心
+  Licence: CC0 1.0
+  Source: Wikimedia Commons, "File:Terracotta Army - Pit 2 20240806 08.jpg"
+  https://commons.wikimedia.org/wiki/File:Terracotta_Army_-_Pit_2_20240806_08.jpg
+  Retrieved: 2027-01-01
+
+grube2_totale_02.jpg  (shot 121)
+  Author: ProtoplasmaKid
+  Licence: CC BY 4.0
+  Source: Wikimedia Commons, "File:Guerreros de terracota - 40.jpg"
+  https://commons.wikimedia.org/wiki/File:Guerreros_de_terracota_-_40.jpg
+  Retrieved: 2027-01-01
+
+huegel_edmunds_2019.jpg  (shot 177)
+  Author: Scott Edmunds
+  Licence: CC BY 2.0
+  Source: Wikimedia Commons, "File:The burial pyramid - 48043207492.jpg"; transferred there from Flickr (https://flickr.com/photos/30557460@N05/48043207492)
+  https://commons.wikimedia.org/wiki/File:The_burial_pyramid_-_48043207492.jpg
+  Retrieved: 2027-01-01
+
+k0007_schwan_gans_vitrine.jpg  (shot 114)
+  Author: ProtoplasmaKid
+  Licence: CC BY 4.0
+  Source: Wikimedia Commons, "File:Guerreros de terracota - 142.jpg"
+  https://commons.wikimedia.org/wiki/File:Guerreros_de_terracota_-_142.jpg
+  Retrieved: 2027-01-01
+
+k0007_sitzende_figur_vitrine.jpg  (shot 115)
+  Author: ProtoplasmaKid
+  Licence: CC BY 4.0
+  Source: Wikimedia Commons, "File:Guerreros de terracota - 143.jpg"
+  https://commons.wikimedia.org/wiki/File:Guerreros_de_terracota_-_143.jpg
+  Retrieved: 2027-01-01
+
+k9801_steinpanzer_todd.jpg  (shot 117)
+  Author: Gary Lee Todd, Ph.D.
+  Licence: CC0 1.0
+  Source: Wikimedia Commons, "File:Qin Shihuang Stone Armor Suit.jpg"; transferred there from Flickr (https://flickr.com/photos/101561334@N08/46556004245)
+  https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Stone_Armor_Suit.jpg
+  Retrieved: 2027-01-01
+
+k9901_akrobat_vitrine_szx_1.jpg  (shot 112)
+  Author: 沈澄心
+  Licence: CC0 1.0
+  Source: Wikimedia Commons, "File:Pit K9901, Qin Mausoleum 20240806 15.jpg"
+  https://commons.wikimedia.org/wiki/File:Pit_K9901,_Qin_Mausoleum_20240806_15.jpg
+  Retrieved: 2027-01-01
+
+konservierung_grube1_todd_2019_a.jpg  (shot 141)
+  Author: Gary Lee Todd, Ph.D.
+  Licence: CC0 1.0
+  Source: Wikimedia Commons, "File:Terracotta Warriors Restoration Area - 33614786878.jpg"; transferred there from Flickr (https://flickr.com/photos/101561334@N08/33614786878)
+  https://commons.wikimedia.org/wiki/File:Terracotta_Warriors_Restoration_Area_-_33614786878.jpg
+  Retrieved: 2027-01-01
+
+segalen1914_tumulus_b.jpg  (shot 34)
+  Author: Victor Segalen (1878–1919), Augusto Gilbert de Voisins (1877–1939), Jean Lartigue (1886–1940)
+  Licence: Public domain
+  Source: Wikimedia Commons, "File:Recueil. Mission archéologique, Chine, 1914. Lin-t'ong hien (Lintongxian) - lot de photographies - Victor Segalen, Augusto Gilbert de Voisins, Jean Lartigue - btv1b105275412 (11 of 30).jpg"
+  https://commons.wikimedia.org/wiki/File:Recueil._Mission_arch%C3%A9ologique,_Chine,_1914._Lin-t%27ong_hien_(Lintongxian)_-_lot_de_photographies_-_Victor_Segalen,_Augusto_Gilbert_de_Voisins,_Jean_Lartigue_-_btv1b105275412_(11_of_30).jpg
+  Retrieved: 2027-01-01
+
+shiji_qinshihuang_benji_s58_bestattung_anfang.jpg  (shot 12)
+  Author: Sima Qian (c. 145–86 BC); printer anonymous
+  Licence: Public domain
+  Source: Wikimedia Commons, "File:CADAL01027344 二十四史·史記03.djvu"
+  https://commons.wikimedia.org/wiki/File:CADAL01027344_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2%C2%B7%E5%8F%B2%E8%A8%9803.djvu
+  Retrieved: 2027-01-01
+
+shiji_qinshihuang_benji_s59_quecksilber.jpg  (shot 12, shot 182)
+  Author: Sima Qian (c. 145–86 BC); printer anonymous
+  Licence: Public domain
+  Source: Wikimedia Commons, "File:CADAL01027344 二十四史·史記03.djvu"
+  https://commons.wikimedia.org/wiki/File:CADAL01027344_%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2%C2%B7%E5%8F%B2%E8%A8%9803.djvu
+  Retrieved: 2027-01-01
+
+
+
+WHAT THE IMAGES ARE
+
+Of the 188 shots, 118 are diagrams drawn in code from the sources above.
+They are our own simplified schematics, not to scale, and the positions of
+pits and tombs in them are only indicated.
+
+51 shots are AI reconstructions (requested as model "nano_banana_pro", through
+Higgsfield): 34 in photographic style and 17 painted. They are marked on
+screen with the EU marking in the first fifteen seconds and with an "AI
+RECONSTRUCTION" label on every such shot. They are scenes of the kind, not
+published photographs and not protected museum images. The two paintings of
+the chamber (shots 19 and 20) show what a text says, not what anyone saw.
+
+19 shots are real photographs or scans under a free licence (CC0, CC BY
+or public domain), shown without AI marking. Author and licence of each
+file are listed above.
+
+Corrections are welcome and will be made out loud.

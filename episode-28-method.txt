@@ -1,0 +1,516 @@
+HOW THIS FILM WAS MADE - The Buried World, Episode 28
+"The Tomb China Won't Open: What We Know Without Digging"
+The burial chamber of the First Emperor of Qin
+
+Checked on 1 January 2027. The web addresses were opened on that day unless
+a row of the table says otherwise.
+
+This film is about one room: the burial chamber under the mound of the First
+Emperor of Qin at Lintong, near Xi'an. It has never been excavated. The film
+asks what can be known about a room nobody will open, and why nobody will
+open it.
+
+What the film claims: that a large, regular structure lies thirty metres or
+more under the mound, in a pit which its builders cut off from the
+groundwater; that a survey of 2002-2003 inferred, from the surface, that it
+has not completely collapsed and has not flooded; that unusual mercury has
+been measured in the soil of the mound and in the air above it; that the
+pits around the mound were in large part looted and burned in antiquity; and
+that the reason given on record for leaving the chamber closed is the lack
+of means to preserve what is inside - not traps, and not fear.
+
+What it does not claim is listed near the end of this file. In one line: the
+film does not say what is in the room, and it does not treat any figure for
+its size, depth or mercury content as a measurement.
+
+PICTURES. This film mixes three kinds of image, and the sources file
+(folge-28-sources.txt, published as episode-28-sources.txt) says which is
+which, shot by shot.
+188 shots: 118 diagrams, 51 AI reconstructions, 19 archive photographs.
+(1) AI reconstructions, 51 shots, labelled on screen with the EU marking and
+"AI RECONSTRUCTION": the mound, field work, laboratories, objects, and
+painted historical scenes. They were generated through Higgsfield,
+requested as model "nano_banana_pro" (the service reports the jobs as
+"nano_banana_2"). They show scenes of the kind
+described, not the site, the finds or real people.
+(2) Diagrams, 118 shots, drawn in code by us: sections, plans, charts and
+text cards. They are schematic and not to scale. The positions of the pits
+and tombs around the mound follow only the compass directions given in the
+sources; they are indicated, not surveyed. Where a drawing adds something
+the sources do not give (which height belongs to which side of the slope,
+the course of the shafts in the muon diagram), the drawing says "our
+illustration" or "our reading".
+(3) Archive photographs, 19 shots from 19 files, shown without the AI mark.
+All were taken from Wikimedia Commons under a free licence, and the licence
+stated on each file page was read: photographs of the pits, figures and
+display cases by ProtoplasmaKid (CC BY 4.0), of the mound by Scott Edmunds
+(CC BY 2.0), of Dingling by rheins (CC BY 3.0), and by Gary Todd, H2v5o68z
+and 沈澄心 (all CC0); one photograph of the bare mound taken in 1914 by the
+mission of Victor Segalen, Augusto Gilbert de Voisins and Jean Lartigue
+(public domain; print in the Bibliotheque nationale de France); and two
+pages of the Shiji from a lithographic reprint of 1903 (public domain). The
+sources file lists every file with its author, licence and address. Two
+museum-case photographs (shots 108 and 115) were matched to their pits by
+the type of figure, not by an object label; their captions say "of the
+type".
+THE PRINCIPLE: the inside of the burial chamber appears only as a painted
+impression of Sima Qian's text (shots 19 and 20), labelled as a
+reconstruction, and never as a photograph or in photographic style. Nobody
+has seen that room. What the survey says about it is shown only as a drawn
+section. Graves and human remains are shown only as drawn plans (shots 124
+and 131). The events of 1966 at Dingling are a text card.
+
+SOURCE HIERARCHY. What we read, and how much of it.
+
+Read in full text:
+- Sima Qian, Shiji, ch. 6 (burial passage) and ch. 8 (the charge against
+  Xiang Yu); Ban Gu, Hanshu, ch. 36 and ch. 51; Li Daoyuan, Shuijing zhu,
+  ch. 19 - the relevant passages, in Chinese. Chavannes's French translation
+  of Shiji 6 (1897, public domain). All English wording from these texts is
+  our own working translation. No published English translation was opened
+  (Nienhauser, Watson and Dawson are in copyright).
+- Zhao et al. 2020, Scientific Reports (the lidar study).
+- Su et al. 2022, Acta Physica Sinica (the muon simulation).
+- The chapter on the Qin mausoleum in the Shaanxi gazetteer of imperial
+  tombs (2017). This is a handbook that summarises and footnotes the
+  excavation and survey reports. It is not a primary report.
+- Duan 2022 (keyword-searched); Charlton et al. 2026 and Quinn et al. 2017
+  (read for earlier films of this channel).
+- The State Council notices of 1997 and 1987, the directive and regulations
+  of 1961, chapter 3 of the Cultural Relics Protection Law (2024 revision).
+- Two Munich dissertations (Oginski 2009, Bathelt 2005: selected chapters),
+  the China Project annual report 1999/2000 (selected passages), eight
+  pages of ICOMOS Monuments and Sites III (read as scanned images; the
+  conservator's statement in b151 is a paraphrase, not a quotation), project
+  pages and a press release of the Technical University of Munich.
+
+Read only as abstract or summary:
+- Jin et al. 2008; Yuan, Liu, Lu 2006; Zhao & Wang 2024; Langhals & Bathelt
+  2003; Li et al. 2026.
+- Ma et al. 2016: abstract, introduction and results.
+- The popular-science article of the Institute of Geology and Geophysics
+  (2021) is a summary for the public, not the team's report.
+
+Press only:
+- The acceptance meeting of 27 November 2003 (Beijing News).
+- Everything on Dingling: one long newspaper feature (Beijing News Book
+  Review, 2022), further press, and through them the excavator's later
+  account. The excavation report of 1990 was not seen.
+- The statements of officials in 2000, 2009 and 2024; the cinnabar mines of
+  Xunyang; the "15 seconds / 4 minutes" figure.
+
+NOT read, although the film depends on them:
+- The primary reports of the survey of 2002-2003: Liu Shiyi (ed.), the
+  results volume of 2005, and Duan Qingbo's report of 2005. Every figure
+  for the chamber's size, depth and state reaches us second-hand.
+- The original mercury survey (Chang Yong and Li Tong, 1983 and 1985). Its
+  values are given as Zhao et al. 2020 report them.
+- Duan Qingbo's monograph of 2011.
+
+Looked for and NOT FOUND:
+- The study behind "curls after 15 seconds, flakes off in 4 minutes".
+- A background value for mercury in the soil of the area. Figures for it
+  circulate; we could not trace them to a text we were able to read.
+- Any report of a real muon measurement at the mausoleum.
+- A scholarly reference for Sima Qian's dates (two encyclopaedias only).
+- UNESCO's own page for the site could not be opened; nothing here comes
+  from it.
+
+SOURCE KEYS used in the table (DOI or address of the copy we read)
+SHIJI 6 - zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷006
+SHIJI 8 - zh.wikisource.org/wiki/史記/卷008
+HANSHU 36, HANSHU 51 - zh.wikisource.org/wiki/漢書/卷036 and /卷051
+SHUIJING ZHU 19 - zh.wikisource.org/wiki/水經注/19
+CHAVANNES - fr.wikisource.org/wiki/Mémoires_historiques/06
+ZHAO 2020 - doi:10.1038/s41598-020-67305-x
+JIN 2008 - doi:10.1016/j.envpol.2007.08.013 (abstract: pubmed.ncbi.nlm.nih.gov/17892906)
+YUAN 2006 - doi:10.2113/JEEG11.2.73
+ZHAO & WANG 2024 - doi:10.1007/978-3-031-57900-4_4
+SU 2022 - doi:10.7498/aps.71.20211582
+PKU 2024 - arxiv.org/abs/2402.13483
+GAZETTEER 2017 - dfz.shaanxi.gov.cn/zslm/fzzlk/dqcs/201803/P020250630548327427771.pdf
+IGG 2021 - finance.sina.com.cn/tech/2021-07-24/doc-ikqcfnca8730009.shtml
+BJ NEWS 2003 - news.sina.cn/sa/2003-11-28/detail-ikkntiak8701747.d.html
+BJ NEWS 2009 - news.sina.cn/sa/2009-07-01/detail-ikkntian1778891.d.html
+BJ NEWS 2022 - m.bjnews.com.cn/detail/164152401914137.html
+DUAN 2022 - doi:10.1017/jch.2022.25
+CHARLTON 2026 - doi:10.15184/aqy.2026.10478
+MA 2016 - doi:10.1038/srep26731
+RONG 2026 - doi:10.1038/s40494-026-02738-7
+DU & SUN 2019 - www.cssn.cn/lsx/lsx_kgx/202210/t20221024_5552689.shtml
+MUSEUM ZH / MUSEUM EN - www.bmy.com.cn (pit pages; jingtai/bmyweb/about.html)
+OGINSKI 2009 - edoc.ub.uni-muenchen.de/10574
+BATHELT 2005 - edoc.ub.uni-muenchen.de/5170
+ICOMOS III - openarchive.icomos.org/id/eprint/2953
+TUM JB 1999/2000 - www.arc.ed.tum.de/fileadmin/w00cgv/rkk/media_rkk/downloads/JB_1999_2000_klein.pdf
+TUM PAGES - arc.ed.tum.de/en/rkk/archive-emmerling/china-project-bmbf
+TUM 2015 - www.tum.de/en/about-tum/news/press-releases/details/32291
+MP 2004 - www.cup.lmu.de/oc/langhals/qin/0404016.pdf
+NATGEO 2012 - www.nationalgeographic.com/magazine/article/terra-cotta-warriors
+XINHUA 2017 - www.xinhuanet.com/politics/2017-09/16/c_1121673179.htm
+XINHUA 2019 - www.xinhuanet.com/politics/2019-10/06/c_1125074504.htm
+PD 2024 - paper.people.com.cn/rmrb/html/2024-11/02/nw.D110000renmrb_20241102_2-07.htm
+SC 1997 - zh.wikisource.org/wiki/国务院关于加强和改善文物工作的通知 ; www.sz.gov.cn/zfgb/1997/gb119/content/post_10107223.html
+SC 1987 - zh.wikisource.org/wiki/国务院关于进一步加强文物工作的通知
+SC 1961 - zh.wikisource.org (directive of 4 March 1961 and the provisional regulations)
+LAW 2024 - www.news.cn/politics/20241109/38784b69de624e9f81c6022cb4058aa8/c.html
+UNESCO 1004 - whc.unesco.org/uploads/nominations/1004ter.pdf (the Ming and Qing tombs, not the Qin site)
+STDAILY 2026 - www.stdaily.com/web/gdxw/2026-09/21/content_584833.html
+SCMP 2026 - as printed in The Star, 3 October 2026: www.thestar.com.my/aseanplus/aseanplus-news/2026/10/03/online-claims-revive-mercury-mystery-around-tomb-of-first-chinese-emperor
+GT 2025 - globaltimes.cn/page/202501/1327342.shtml
+PAPER 2017 / PAPER 2019 - www.thepaper.cn/newsDetail_forward_1660436 ; m.thepaper.cn/newsDetail_forward_5319572
+CD 2017 - www.chinadaily.com.cn/a/201705/26/WS5a291713a310fcb6fafd37df.html
+DISCOVER / BI - www.discovermagazine.com/the-booby-traps-of-qin-shi-huangs-tomb-fact-fiction-or-something-even-better-44580 ; news.yahoo.com/archeologists-too-scared-open-tomb-122512929.html
+China Daily of 20 February 2024 (b115) is cited by outlet and date; its address is not in our notes.
+
+DOI CHECK. The fourteen DOIs named in this file were resolved at Crossref on
+1 January 2027 and compared by title, journal, volume, pages and authors:
+the nine in the key list above, and 10.1016/0375-6742(85)90016-0,
+10.15184/aqy.2017.126, 10.1002/anie.200301633, 10.1186/s40494-019-0340-4
+and 10.3390/jimaging7120253. All fourteen resolve to the works named. Two
+things the records show: Zhao et al. 2020 cite the English mercury paper of
+1985 as volume 26, and Crossref has it as volume 23(1), pp. 61-69; and
+Crossref files Zhao & Wang 2024 under the series title One World
+Archaeology. A DOI that resolves proves the citation, not that we read the
+paper: see the hierarchy above.
+
+FACT-CHECK TABLE (210 rows; "b" = block of the script and number of the shot)
+Twenty blocks have no row: they are transitions, questions, or summaries of
+their neighbours with nothing of their own to check (b05, b34, b41, b61,
+b70, b88, b92, b100, b101, b118, b123, b134, b135, b136, b141, b152, b157,
+b162, b177, b187).
+"Confirmed via the handbook" means: it stands so in the gazetteer of 2017,
+which cites the reports we could not read.
+CLAIM | SOURCE (DOI / key) | CHECKED ON | RESULT
+b01 the room lies "thirty metres down or more" | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): ceiling "about 30 meters below the present surrounding ground level"; BJ NEWS 2003: 35 m; GAZETTEER 2017: 43 m (gravity model); SU 2022 (doi:10.7498/aps.71.20211582): 31 m (model) | 1 Jan 2027 | variant figures: 30 / 31 / 35 / 43 m, all models; the film gives the lowest and says "or more" (see b80)
+b01 nobody alive has seen it | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "believed never to have been opened/looted"; SCMP 2026: "has never been opened" | 1 Jan 2027 | confirmed by absence: no source read reports an entry
+b02 "Plenty of videos say so" (that it has been opened) | our own record: two video titles we recorded on YouTube on 1 January 2027, "They Just Opened the Sealed Tomb ..." and "Scientists Finally Opened the Sealed Tomb ..." | 1 Jan 2027 | confirmed by our own record; channels not named; kept against the fact check's advice to cut it
+b02 headlines say archaeologists are too afraid | Business Insider via Yahoo: "Archaeologists are too scared to open the tomb ..."; Discover magazine (URLs in the key list: DISCOVER / BI) | 1 Jan 2027 | confirmed as headline framing; press used as example only
+b03 nothing we could find reports anyone entering it | as b01; coring and geophysics only (GAZETTEER 2017, IGG 2021) | 1 Jan 2027 | confirmed by absence in everything read
+b03 no archaeologist we could find on record gives fear as the reason | reasons given by named people: SC 1997; STDAILY 2026 (Wu Yongqi); ZHAO 2020 (doi:10.1038/s41598-020-67305-x); BJ NEWS 2009 | 1 Jan 2027 | confirmed by absence; limited to the sources read
+b04 size roughly known; probably not flooded; mercury rising above it | GAZETTEER 2017; IGG 2021; ZHAO 2020 (doi:10.1038/s41598-020-67305-x) | 1 Jan 2027 | summary of b55, b78, b95; each is qualified there
+b06 seven sentences, written about a century after the burial | SHIJI 6 (burial passage); for the date see b13 | 1 Jan 2027 | confirmed (our count of the Chinese text); date: see b13
+b07 Lintong, about thirty kilometres north-east of Xi'an | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "located in Lintong, 30 km north-east of present-day Xi'an" | 1 Jan 2027 | confirmed
+b07 First Emperor of Qin, ruled a united China 221-210 BC | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "ruled over the vast territory in 221-210 BC" | 1 Jan 2027 | confirmed
+b08 planted with pomegranate trees | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "mostly planted with pomegranate trees" | 1 Jan 2027 | confirmed
+b08 the mound is rammed earth | DUAN 2022 (doi:10.1017/jch.2022.25): tomb mounds built "layer after layer of rammed earth" (general statement); GAZETTEER 2017 on where the soil came from | 1 Jan 2027 | supported in general terms only: no source read describes the make-up of this mound itself
+b08 a flattened pyramid with a small platform on top | GAZETTEER 2017: top platform 24 x 10.4 m | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b09 published heights run from 43 to 87 metres; the ground slopes | GAZETTEER 2017, footnote: 43, 46, 52.5, 76, 77 or 87 m depending on the base point; BJ NEWS 2003 (Duan Qingbo): a drop of 85 m across the precinct | 1 Jan 2027 | confirmed; the slope figure is press only
+b09 one recent paper says about fifty | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "present height of about 50 meters" | 1 Jan 2027 | confirmed
+b10 roughly 350 metres each way at the foot | GAZETTEER 2017: 350 m (N-S) x 345 m (E-W); ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "about 380 x 330 m" | 1 Jan 2027 | variant figures: 350 x 345 / 380 x 330 m; "roughly" chosen
+b10 two rectangular walls of rammed earth; the outer more than 2 km on its long side | GAZETTEER 2017: outer wall 2,188 x 970 m, inner wall 1,355 x 580 m | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b11 protected zone of about 56 square kilometres | MUSEUM EN: "Covering an area of 56.25sq.km"; CHARLTON 2026 (doi:10.15184/aqy.2026.10478): "about 56 km2"; DU & SUN 2019 and BJ NEWS 2003: nearly 60 | 1 Jan 2027 | confirmed; variant figures: 56.25 / about 56 / nearly 60
+b12 almost everything believed about the inside comes from one passage | SHIJI 6; the later texts (HANSHU 36, SHUIJING ZHU 19) build on it | 1 Jan 2027 | our reading of the sources
+b12 Sima Qian, a historian at the court of the Han | encyclopaedias only: worldhistory.org/Sima_Qian; ebsco.com/research-starters/history/sima-qian | 1 Jan 2027 | general reference only: no sinological reference work was opened
+b12 the Han: the dynasty that replaced Qin | same encyclopaedias | 1 Jan 2027 | general reference only
+b13 he wrote about a century after the funeral | same encyclopaedias (Shiji finished c. 94-91 BC); Business Insider: "about 100 years after the emperor's death"; Discover: 123 years | 1 Jan 2027 | general reference only; variant figures, "about a century" chosen
+b13 his whole description of the tomb is seven sentences long | SHIJI 6 | 1 Jan 2027 | confirmed (our count of the Chinese text)
+b14 our own working translation from the Chinese | SHIJI 6; compared with Chavannes 1897 (CHAVANNES) | 1 Jan 2027 | our translation; no published English translation was opened
+b15 work at Mount Li began when the king first came to the throne | SHIJI 6: "始皇初即位，穿治酈山" | 1 Jan 2027 | our translation
+b15 more than 700,000 convicts and conscripts sent after unification | SHIJI 6: "及并天下，天下徒送詣七十餘萬人"; Chavannes: "plus de sept cent mille" | 1 Jan 2027 | our translation ("convicts and conscripts" renders 徒)
+b16 dug through three springs, poured bronze, set the outer coffin | SHIJI 6: "穿三泉，下銅而致槨" | 1 Jan 2027 | our translation
+b17 palaces and towers, the hundred officials, rare things brought in | SHIJI 6: "宮觀百官奇器珍怪徙臧滿之" | 1 Jan 2027 | our translation
+b18 mechanical crossbows, set to shoot anyone who dug near | SHIJI 6: "令匠作機弩矢，有所穿近者輒射之" | 1 Jan 2027 | our translation
+b19 with quicksilver the hundred rivers and the great sea; machines kept it flowing | SHIJI 6: "以水銀為百川江河大海，機相灌輸" | 1 Jan 2027 | our translation
+b19 "the Yangtze, the Yellow River" for Jiang and He | dictionary only: en.wiktionary.org/wiki/江 and /河 | 1 Jan 2027 | our equation of Jiang (江) with the Yangtze and He (河) with the Yellow River; general reference only
+b20 signs of heaven above, layout of the earth below | SHIJI 6: "上具天文，下具地理" | 1 Jan 2027 | our translation
+b20 lamps of "man-fish" fat; nobody knows what that was | SHIJI 6: "以人魚膏為燭，度不滅者久之"; Chavannes leaves "jen-yu"; Dawson (as quoted by Discover): whale; GAZETTEER 2017: giant salamander | 1 Jan 2027 | our translation; the translators disagree
+b21 the childless women of the harem to follow him; "the dead were very many" | SHIJI 6: "皆令從死，死者甚眾" | 1 Jan 2027 | our translation
+b22 middle passage closed, outer gate let down, builders shut in; none came out | SHIJI 6: "閉中羨，下外羨門，盡閉工匠臧者，無復出者" | 1 Jan 2027 | our translation
+b23 trees and grass planted so that it looked like a hill | SHIJI 6: "樹草木以象山" | 1 Jan 2027 | our translation
+b24 no pearls, no jewelled ceiling; for the heavens no material is named; later decoration | SHIJI 6 as b20; SHUIJING ZHU 19: "上畫天文星宿之象" (painted); Discover: "bejeweled and sparkling constellations" | 1 Jan 2027 | confirmed
+b25 the 700,000 are not builders for 38 years; they were sent after 221 BC | SHIJI 6 as b15; the 38 years are a modern span, e.g. ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "constructed during 38 years from 246 BC" | 1 Jan 2027 | confirmed
+b25 another early writer: several hundred thousand, ten years | HANSHU 51 (Jia Shan): "吏徒數十萬人，曠日十年" | 1 Jan 2027 | confirmed; our translation
+b26 not one word about an army of clay | SHIJI 6, burial passage | 1 Jan 2027 | confirmed by absence in the passage
+b27 he was no eyewitness | follows from the date in b13 | 1 Jan 2027 | our inference; general reference only
+b27 he served the dynasty that replaced Qin | as b12 | 1 Jan 2027 | general reference only
+b28 a bronze bell from the site corrects the written record on one office | GAZETTEER 2017: "纠正了《史记》中关于'乐府'出现于汉武帝时期的记载" (the Music Bureau) | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b29 the early texts do not say the tomb lay untouched | SHIJI 8; HANSHU 36; SHUIJING ZHU 19 | 1 Jan 2027 | confirmed
+b30 the charge: Xiang Yu burned the palaces, dug up the tomb, took its goods | SHIJI 8: "項羽燒秦宮室，掘始皇帝冢，私收其財物" | 1 Jan 2027 | confirmed; it is an accusation in a speech, not a narrated event; our translation
+b30 "the founder of the Han" (Liu Bang); Xiang Yu "his rival, the general" | encyclopaedias only: en.wikipedia.org/wiki/Emperor_Gaozu_of_Han; worldhistory.org/Battle_of_Gaixia | 1 Jan 2027 | general reference only
+b31 a Han scholar: a shepherd with a torch set the burial chamber on fire | HANSHU 36 (Liu Xiang): "牧者持火照求羊，失火燒其臧槨" | 1 Jan 2027 | confirmed; our translation
+b32 a sixth-century writer: 300,000 men, thirty days, fire for ninety | SHUIJING ZHU 19 (Li Daoyuan): "以三十萬人三十日運物不能窮"; "火延九十日不能滅" | 1 Jan 2027 | confirmed; "legend" is our judgement; the author's century is general reference only
+b33 "intact" comes from modern instruments, not from the old books | SHIJI 8, HANSHU 36, SHUIJING ZHU 19 against GAZETTEER 2017, IGG 2021, ZHAO 2020 (doi:10.1038/s41598-020-67305-x) | 1 Jan 2027 | our reading of the sources
+b35 kneeling figures 1948; first survey 1962; another figure 1964 | GAZETTEER 2017: "曾在1948年就发现过两件跽坐俑"; "于1962年…展开" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b36 March 1974, drought, farmers of Xiyang, a well, fired clay | MUSEUM ZH: "1974年3月，临潼区西杨村的农民打井时"; XINHUA 2019: "西杨村农民在抗旱打井时" | 1 Jan 2027 | confirmed; the day is not given (29 or 25 March in sources we could not verify)
+b36 about a kilometre and a half east of the mound | MUSEUM EN: "located about 1.5km east"; ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "about 2 km to the east" | 1 Jan 2027 | variant figures: 1.5 / 2 km
+b37 Zhao Kangmin of the county cultural centre collected and pieced the fragments | GAZETTEER 2017 | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b37 15 July: an archaeological team moved onto the site | GAZETTEER 2017: "于1974年7月15日进驻工地" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b38 Pit 1: 230 metres long and 62 wide | MUSEUM ZH: "东西长230米，南北宽62米" | 1 Jan 2027 | confirmed
+b38 two more pits followed in 1976 | MUSEUM ZH; GAZETTEER 2017: Pit 2 April 1976, Pit 3 May 1976 | 1 Jan 2027 | confirmed
+b39 8,000 soldiers is an estimate for all three pits, undug parts included | GAZETTEER 2017; Xinhua (c. 8,000); Quinn et al. 2017 (doi:10.15184/aqy.2017.126): c. 7,000 | 1 Jan 2027 | confirmed; variant figures: 7,000 / 8,000
+b39 about a thousand figures excavated in Pit 1 | CHARLTON 2026 (doi:10.15184/aqy.2026.10478): "approximately 1000 warrior figures excavated in Pit 1" | 1 Jan 2027 | confirmed (read for an earlier film, 29 Nov 2026; DOI record re-checked)
+b40 the army stands outside both walls, a kilometre and a half from the hill | derived from GAZETTEER 2017 (outer wall 970 m wide east-west) and MUSEUM EN (1.5 km east) | 1 Jan 2027 | our derivation from the measurements
+b42 1981: geologists of an institute for geophysical and geochemical exploration sampled the soil for mercury | IGG 2021: "1981年物探化探研究所进行的土壤汞含量测量"; GAZETTEER 2017: "1981年和2002年两次探测" | 1 Jan 2027 | confirmed; "state" institute is our word and is not in the sources read
+b43 mercury evaporates slowly even at ordinary temperatures | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "The high vapor pressure of mercury also at ambient temperatures"; US EPA, epa.gov/mercury | 1 Jan 2027 | confirmed
+b44 published in a Chinese archaeology journal in 1983 and in English in 1985 | ZHAO 2020 (doi:10.1038/s41598-020-67305-x), refs. 19-20 (Kaogu 1983(7); J. Geochemical Exploration 1985); Crossref record doi:10.1016/0375-6742(85)90016-0: vol. 23(1), 61-69 (Zhao cites vol. 26) | 1 Jan 2027 | citation confirmed; neither paper was read
+b44 up to 1,440 parts per billion, average 205 | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "up to 1440 ppb and with an average value of 205 ppb" | 1 Jan 2027 | confirmed as reported by Zhao et al.; the film says "as later authors report them"
+b45 a later study: maximum 2,204 | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "a newer investigation found 2204 ppb and 169 ppb, respectively"; JIN 2008 (doi:10.1016/j.envpol.2007.08.013), abstract: 40.6 to 2204.0 ng/g for all soil samples | 1 Jan 2027 | confirmed as reported by Zhao et al.; the abstract gives 2,204 as the top of all samples, Xi'an included
+b45 "considerably higher than the typical background for the area" | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "considerably higher than typical background values for the area" | 1 Jan 2027 | confirmed
+b46 the background value: we could not trace it | - | 1 Jan 2027 | NOT FOUND - said so in the film; no figure is given
+b47 2002-2003: a clear mercury high over the middle of the mound | GAZETTEER 2017: "两次探测量的成果一致，即在封土堆中部发现了明显的高汞异常" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b48 the analysis was taken to show that the mercury comes from below | IGG 2021: "汞异常来自地宫，而并非封土本身" | 1 Jan 2027 | confirmed as the wording of a popular summary; primary report not read - said so in the film
+b49 a geologist at the meeting: strong south-east and south-west, weak in the north; like the seas off the coast; "if this is confirmed" | BJ NEWS 2003 (Liu Shiyi): "汞分布为东南、西南强，东北、西北弱"; "如果这被证实" | 1 Jan 2027 | confirmed, press only - said so in the film
+b50 a version of that idea circulates as fact | Discover magazine, quoting Chemistry World 2015 (a statement attributed to Duan Qingbo; original not read) | 1 Jan 2027 | confirmed that it circulates; second-hand
+b51 vapour in a closed chamber would spread evenly; such claims are unwarranted | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "such claims would be unwarranted" | 1 Jan 2027 | confirmed
+b52 summer 2016: a truck-mounted lidar beside the mound | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "During the time period July 24 to August 12, 2016" | 1 Jan 2027 | confirmed
+b52 a laser tuned to the ultraviolet wavelength that mercury absorbs | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "mercury absorption wavelength close to 254 nm" | 1 Jan 2027 | confirmed; "ultraviolet" is our word for 254 nm
+b53 concentration along the beam, out to about 700 metres; at night | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): range up to about 700 m; "Most of our measurements were performed at nighttime" | 1 Jan 2027 | confirmed
+b54 three positions, 24 July to 12 August; two authors work at the museum | ZHAO 2020 (doi:10.1038/s41598-020-67305-x), text and affiliations (Zhang Weixing, Hou Ningbin) | 1 Jan 2027 | confirmed
+b55 background 5-10 ng per cubic metre; western slope 22-23 averaged; highest single reading 27 | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "Concentrations up to 27 ng/m3 were observed" | 1 Jan 2027 | confirmed
+b56 stated accuracy plus or minus five | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "estimated to be ± 5 ng/m3" | 1 Jan 2027 | confirmed
+b56 third position, wind of more than five metres a second: no hot spot | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "No evident concentration hotspots were observed in this case"; wind 5.4 m/s | 1 Jan 2027 | confirmed (5.4 m/s); the film makes no comparison with the wind at the other two positions, which is not in our notes
+b57 the hot spots correlate with the high soil values of the earlier surveys | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "show correlation with earlier findings of elevated soil mercury" | 1 Jan 2027 | confirmed
+b58 mercury "may be escaping through cracks which developed in the structure over time" | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "may be escaping through cracks, which developed in the structure over time" | 1 Jan 2027 | confirmed (spoken without the comma)
+b58 findings "add to the credibility of the 2,200-year-old records" | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "our findings add to the credibility of 2200 year-old records" | 1 Jan 2027 | confirmed
+b59 nobody has seen a river of mercury; measured are soil and air | ZHAO 2020 (doi:10.1038/s41598-020-67305-x); GAZETTEER 2017 | 1 Jan 2027 | confirmed by absence
+b60 published June 2020; preparations from 2009, delayed "for different reasons, including legislation" | ZHAO 2020 (doi:10.1038/s41598-020-67305-x); Crossref: published online 26 June 2020 | 1 Jan 2027 | confirmed
+b62 100 tons: in the paper as an assumption, with no source | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "at the amounts as estimated at 100 tons or more" | 1 Jan 2027 | confirmed
+b62 derived: about one ton lost to the air in 2,000 years, about one ton in the mound soil | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "a total loss of mercury to air of the order of 1 ton"; soil: if the mean of 190 ppb held for the whole mound | 1 Jan 2027 | confirmed
+b62 the first rests on an assumption called "extremely uncertain" | ZHAO 2020 (doi:10.1038/s41598-020-67305-x) | 1 Jan 2027 | confirmed
+b63 the measured values are nanograms; no significant contribution to the region's air | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "does not contribute in a significant way" | 1 Jan 2027 | confirmed; the film makes no comparison with a health limit, and none was looked up
+b63 an earlier study: no significant effect on soil, water or pomegranates | JIN 2008 (doi:10.1016/j.envpol.2007.08.013), abstract: "were neither significant nor widespread" | 1 Jan 2027 | confirmed (abstract only)
+b64 nobody has measured the air inside; no archaeologist we found gives mercury as the reason | by absence in SC 1997, STDAILY 2026, ZHAO 2020 (doi:10.1038/s41598-020-67305-x), BJ NEWS 2009 | 1 Jan 2027 | confirmed by absence; a conservator did name the mercury as a problem of opening (b151)
+b65 mercury is made from cinnabar, a red ore | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "could be processed out of cinnabar (HgS) ore since ancient times" | 1 Jan 2027 | confirmed
+b66 a pigment consistent with cinnabar on iron armour from a side tomb | CHARLTON 2026 (doi:10.15184/aqy.2026.10478): "consistent with cinnabar (mercury sulphide)" (tomb M1) | 1 Jan 2027 | confirmed (read for an earlier film, 29 Nov 2026)
+b67 Xunyang, southern Shaanxi: more than a thousand old mining tunnels | GT 2025: "over 1,000 ancient mining tunnels have been identified" | 1 Jan 2027 | confirmed, press only - said so in the film
+b68 the archaeologist who led the work is reported to have argued that most of the mercury came from there | GT 2025, on Duan Qingbo's monograph of 2011 (not read) | 1 Jan 2027 | confirmed, press only
+b68 in 2026 other voices urged caution; nothing links the mercury to a mine | SCMP 2026, citing Fengmian News of 21 September 2026 | 1 Jan 2027 | confirmed, press only
+b69 unusual mercury in the hill and the air above it; amount, form and flow unknown | b44-b59 | 1 Jan 2027 | our summary
+b71 end of 2002: the national high-technology programme took on archaeology for the first time | BJ NEWS 2003: "该项目为国家'863计划'之一"; "于去年底启动" | 1 Jan 2027 | confirmed, press only
+b72 twenty-two methods in eight groups | GAZETTEER 2017: "共动用8大类22种方法"; IGG 2021 lists them | 1 Jan 2027 | confirmed; the eight quantities the film names are among the methods but are not the eight groups
+b73 narrow cores around the edges, not into the chamber | GAZETTEER 2017 (cores of the wall, the barrier, the stone slabs); YUAN 2006 (doi:10.2113/JEEG11.2.73), abstract: "corroborated by subsequent excavation" | 1 Jan 2027 | confirmed as far as the handbook goes: no source read reports a core into the chamber
+b74 called the largest archaeo-geophysical project in China so far | ZHAO & WANG 2024 (doi:10.1007/978-3-031-57900-4_4), abstract: "the largest in Chinese archaeo-geophysics so far" | 1 Jan 2027 | confirmed (abstract only)
+b74 results presented in Beijing on 27 November 2003 | BJ NEWS 2003 | 1 Jan 2027 | confirmed, press only
+b75 we could not read the team's primary reports; the five kinds of source used | see SOURCE HIERARCHY above | 1 Jan 2027 | a statement about our own reading
+b76 an anomaly can be explained in more than one way | IGG 2021: "它对异常的解释存在多解性" | 1 Jan 2027 | confirmed, popular summary
+b77 the pit: about 170 metres by 145 | GAZETTEER 2017: "开挖范围主体约东西长170米、南北宽145米"; BJ NEWS 2003: the same | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b77 a later paper: 140 by 110, thirty metres deep | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "a size of about 140 x 110 x 30 m3" | 1 Jan 2027 | confirmed; variant figures: 170 x 145 / 140 x 110 m
+b78 the chamber: about 80 metres long, 50 wide, 15 high | GAZETTEER 2017: "高15米、东西长约80米、南北宽约50米"; ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "80 x 50 x 15 m3" | 1 Jan 2027 | confirmed via the handbook; primary report not read; a model, not a measurement
+b78 the press compared it to a football pitch | BJ NEWS 2003: "大小相当于一个标准足球场" | 1 Jan 2027 | confirmed, press only
+b79 same page, same handbook: a gravity model of about 50 by 40 metres, ten high | GAZETTEER 2017: "墓室东西长约50米，南北宽约40米，埋深约43米，高约10米" | 1 Jan 2027 | confirmed via the handbook; primary report not read; variant figures: 80 x 50 x 15 / 50 x 40 x 10 m
+b80 depths in print: 35 m; ceiling about 30 m; 43 m; 31 m in a later model | BJ NEWS 2003: "距离地平面35米深"; ZHAO 2020 (doi:10.1038/s41598-020-67305-x) as b01; GAZETTEER 2017 as b79; SU 2022 (doi:10.7498/aps.71.20211582): 31 m to the top of the chamber | 1 Jan 2027 | variant figures, each confirmed at its source; the 35 m is press only
+b81 models fitted to signals read at the surface; they agree on something large, not on its size | b77-b80 | 1 Jan 2027 | our reading of the sources
+b82 a stone wall about eight metres thick and fourteen high; "may exist" | GAZETTEER 2017: "高约14米、厚度8米"; "可能存在" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b83 worked stone slabs from around fifty metres below the surface of the mound | GAZETTEER 2017: "距封土下56米、48米、52米处均发现人为加工的石质板材" | 1 Jan 2027 | confirmed via the handbook; primary report not read; 56, 48 and 52 m rounded to "around fifty"
+b83 the stone is not local: hills north of the Wei river | GAZETTEER 2017: "其产地在渭河以北的山上" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b84 inside the mound a wall of fine rammed earth around the edge of the pit, some thirty metres high | GAZETTEER 2017: outer 168 x 142 m, inner 124 x 107 m, about 30 m high | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b85 nine steps on each side; roof tiles on the upper steps | GAZETTEER 2017: "均为渐次收缩的台阶状，各为9级"; "发现了筒瓦、板瓦遗物" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b86 popular: a nine-storey building; handbook: a stepped terrace, unprecedented, meaning unknown | IGG 2021: "封土堆中存在九层高楼"; GAZETTEER 2017: "台阶式墙状夯土台"; "前所未有的考古发现…现在还无法预知" | 1 Jan 2027 | confirmed
+b87 east ramp known, a twin found on the west, none north or south; "five eastern passages" corrected | GAZETTEER 2017: "发现地宫的西向墓道"; "没有发现…南北墓道"; BJ NEWS 2003: "除了东、西各一条墓道外，其余则是一些陪葬坑" | 1 Jan 2027 | confirmed; the correction is press only
+b89 a buried barrier on the east, south and west cuts the tomb off from the groundwater | GAZETTEER 2017: "使得不同深度的外围潜水不能进入地宫" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b90 778 m long; up to 84 m wide at the top; more than 39 m deep; lower 17 m blue-grey clay | GAZETTEER 2017: "此段阻水渠全长778米，最宽处上口宽达84米"; 39.4 m; "下层为厚17米…青膏泥夯层"; BJ NEWS 2003: about a thousand metres | 1 Jan 2027 | confirmed via the handbook; primary report not read; variant length in the press
+b91 after two thousand years the barrier still holds water back | GAZETTEER 2017: "两千年来阻排水渠的阻水效果仍然存在" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b93 "the main body has not completely collapsed" | GAZETTEER 2017: "主体尚未完全坍塌" | 1 Jan 2027 | our translation; confirmed via the handbook; primary report not read
+b94 radon low over the mound; high resistance above the chamber read as a void or a wooden structure | IGG 2021: "推断墓室主体尚未坍塌"; "存在空洞或者木质结构" | 1 Jan 2027 | confirmed, popular summary; an inference
+b95 soundings from the surface suggest the chamber has not taken in water | GAZETTEER 2017: "墓室尚未进水"; IGG 2021: "推断地宫尚未进水" | 1 Jan 2027 | confirmed; an inference - said so in the film
+b96 a weak electrical anomaly read as possible metal objects | GAZETTEER 2017: "墓室中可能存有金属制品"; IGG 2021 | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b97 low radon = few cracks; the lidar team explains its mercury by cracks; not hermetically sealed | IGG 2021 against ZHAO 2020 (doi:10.1038/s41598-020-67305-x) | 1 Jan 2027 | our reading of two sources
+b98 a recent paper: believed never to have been opened or looted | ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "which is believed never to have been opened/looted" | 1 Jan 2027 | confirmed
+b99 the outer works were certainly broken into and burned | MUSEUM ZH (pit K9901): "经火焚坍塌"; GAZETTEER 2017 (pit K9801): "地下全为红烧土和黑木炭" | 1 Jan 2027 | confirmed
+b102 totals: about five hundred; more than six hundred; 181 accessory pits, 77 inside the walls | MUSEUM EN: "approximately 500 satellite tombs and pits"; CHARLTON 2026 (doi:10.15184/aqy.2026.10478): more than 500; GAZETTEER 2017: "600余处"; "已经发现181座…陵园外104座，陵园内77座" | 1 Jan 2027 | variant figures, each confirmed at its source
+b103 one Chinese overview: 55 pits dug or cleared | DU & SUN 2019: "已经发掘清理的55座陪葬坑中" | 1 Jan 2027 | confirmed
+b104 December 1980, twenty metres west of the mound, nearly eight metres down: two bronze chariots | MUSEUM ZH: "1980年12月…封土西侧20米、距现地表7.8米深" | 1 Jan 2027 | confirmed
+b105 half life size; crushed by the earth but never disturbed | MUSEUM ZH; GAZETTEER 2017 | 1 Jan 2027 | confirmed
+b106 1,061 and 1,241 kilograms; the second of 3,462 parts; gold and silver fittings | DUAN 2022 (doi:10.1017/jch.2022.25): "The former weighs 1,061 kg, and the latter weighs 1,241 kg"; GAZETTEER 2017: "其大小零件3462个" | 1 Jan 2027 | confirmed
+b107 the pit is 55 metres square; only part has been dug | GAZETTEER 2017: "长和宽各55米，面积达3025平方米" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b108 31 pits in three rows; seventeen with animals in tile coffins, kneeling keepers | GAZETTEER 2017: "发现了31个陪葬坑，分三行排列" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b109 Shangjiao: a strip almost two kilometres long, 98 pits, horses and kneeling figures; stable-office marks | GAZETTEER 2017: "共发现98座"; strip 50 m x more than 1,900 m | 1 Jan 2027 | confirmed via the handbook; primary report not read; "grooms" is our word for the kneeling figures
+b110 south-west corner inside the inner wall, found 2000: twelve figures (eight, four), a wooden chariot, about twenty horses | MUSEUM ZH: "陶俑12件，可分为袖手俑（8件）和御手俑（4件）"; GAZETTEER 2017: "共葬马约20匹"; RONG 2026 (doi:10.1038/s40494-026-02738-7): "excavated from July to December 2000" | 1 Jan 2027 | confirmed
+b111 usually called officials; one proposal: the office of justice; "some scholars infer"; never burned | GAZETTEER 2017: "有学者推断为…廷尉机构"; "少见的未被焚烧过的陪葬坑" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b112 south-east, between the walls, found 1999: half-naked men, one over 2.2 metres | MUSEUM ZH: "1999年3月，在秦始皇帝陵封土东南部内外城垣之间"; GAZETTEER 2017 | 1 Jan 2027 | confirmed
+b113 read as performers; a bronze cauldron of 212 kilograms, the largest known from Qin | GAZETTEER 2017: "重212公斤，是迄今为止所知最大的秦鼎" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b114 about 900 m north-east of the outer wall, F-shaped: 46 bronze birds - 20 swans, 6 cranes, 20 geese | GAZETTEER 2017: "位于陵园外城东北约900米处"; "青铜天鹅20件、青铜鹤6件、青铜凫雁20件"; DUAN 2022 (doi:10.1017/jch.2022.25): "Forty-six life-size, painted bronze waterfowl were unearthed" | 1 Jan 2027 | confirmed
+b115 fifteen clay figures; the excavator: musicians; a curator in 2024: keepers | DUAN 2022 (doi:10.1017/jch.2022.25): "a musical troupe composed of fifteen performers"; China Daily, 20 February 2024: "the figures were keepers, who trained the birds" | 1 Jan 2027 | confirmed; the second reading is press only
+b116 200 m south-east of the mound; about 1.3 hectares; roughly one per cent dug | GAZETTEER 2017: "位于秦始皇陵封土堆东南约200米处"; CHARLTON 2026 (doi:10.15184/aqy.2026.10478): about 1.3 ha, about 1 per cent; DU & SUN 2019: 13,689 m2 | 1 Jan 2027 | confirmed
+b117 by the most recent count 87 suits of armour and 43 helmets, stone, laced with copper wire | CHARLTON 2026 (doi:10.15184/aqy.2026.10478): 87 corselets, 43 helmets; GAZETTEER 2017: "石质铠甲约90领，石质头盔36顶" | 1 Jan 2027 | variant figures: 87 and 43 / about 90 and 36
+b117 "hard to see how anyone could have fought in armour of stone" | - | 1 Jan 2027 | our own remark; no source
+b119 the pits as a model of the emperor's world | - | 1 Jan 2027 | our reading - marked as such in the film
+b120 it fits Sima Qian's line about palaces, towers and officials | SHIJI 6 as b17 | 1 Jan 2027 | our reading
+b121 many pits broken into and burned: acrobats, armoury, birds, army | MUSEUM ZH (K9901): "经火焚坍塌"; GAZETTEER 2017 (K0007: looted, burned, collapsed; army pits) | 1 Jan 2027 | confirmed
+b121 the earth in the armour pit is burned red and full of charcoal | GAZETTEER 2017: "地下全为红烧土和黑木炭" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b122 the story of Xiang Yu's soldiers fits the outer works at least | b30 against b121 | 1 Jan 2027 | our reading
+b124 Zhaobeihu: more than a hundred graves located, 32 cleared, 100 skeletons, up to 14 in one pit | GAZETTEER 2017: "已清理的32座墓内挖出人骨架100具" (103 graves); DU & SUN 2019: 114 | 1 Jan 2027 | confirmed via the handbook; primary report not read; variant figures: 103 / 114 graves
+b125 almost all men in their twenties and thirties; three women; two children of six to twelve | GAZETTEER 2017 | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b126 eighteen tile fragments naming nineteen people, home and status | GAZETTEER 2017: "共有19个人的名字" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b127 ten of the nineteen were working off debts or fines; homes in the conquered east | GAZETTEER 2017: "19人中有10人是服居赀劳役" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b128 called the earliest epitaphs in China | GAZETTEER 2017 | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b129 another site: a haphazard mass grave, iron leg shackles | MA 2016 (doi:10.1038/srep26731): "buried haphazardly in a mass grave and some in iron leg shackles" | 1 Jan 2027 | confirmed
+b129 a diet that may point to an origin in southern China | MA 2016 (doi:10.1038/srep26731), abstract: "possible evidence" | 1 Jan 2027 | confirmed in this hedged form
+b130 79 fingerprints; about a fifth estimated to be juvenile | Li et al. 2026, Journal of Cultural Heritage, abstract: 79 prints; 22.3 per cent | 1 Jan 2027 | confirmed for an earlier film on 24 Oct 2026; not re-opened; no DOI in our notes
+b131 Shangjiao: seventeen tombs, eight opened, seven skeletons - five men, two women; most died by violence | GAZETTEER 2017: "共发现7具骨架，其中女性2人、男性5人" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b132 suspected princes and princesses; "suspect" is the handbook's word | GAZETTEER 2017: "因此学者怀疑是公子和公主" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b133 33 small tombs inside the walls, possibly concubines; nobody identified | GAZETTEER 2017: "33座中小型墓，可能是后宫中陪葬的嫔妃墓" | 1 Jan 2027 | confirmed via the handbook; primary report not read
+b137 lacquer from the lacquer tree under the paint; reds, greens, blues, white, black | BATHELT 2005; OGINSKI 2009, table 1; TUM PAGES | 1 Jan 2027 | confirmed
+b137 a man-made purple | Zhang, Ma, Berke 2019 (doi:10.1186/s40494-019-0340-4), title: "Man-made blue and purple barium copper silicate pigments ..." | 1 Jan 2027 | confirmed from title and a search excerpt; paper not read in full
+b138 water-saturated lacquer shrinks, curls and takes the paint with it; irreversible | BATHELT 2005: "dem irreversiblen Verlust der polychromen Farbfassung"; TUM 2015: "The lacquer shrinks and the paint flakes off." | 1 Jan 2027 | confirmed
+b139 "curls after fifteen seconds, flakes off in four minutes": a magazine of 2012, one unnamed study, later the museum | NATGEO 2012: "begins to curl after 15 seconds and flake off in just four minutes"; XINHUA 2017; PD 2024 (Xia Yin) | 1 Jan 2027 | press only; the study: NOT FOUND - said so in the film
+b140 below roughly 84 per cent humidity the lacquer curls at its edges within a few minutes | OGINSKI 2009: "Sinkt die Luftfeuchtigkeit bei der Ausgrabung unter 84%"; "innerhalb weniger Minuten an den Kanten"; TUM PAGES: 92 per cent; ICOMOS III (Zhang Zhijun): 93 per cent | 1 Jan 2027 | confirmed; variant thresholds: 84 / 92 / 93 per cent
+b140 a conservator of the project: without treatment the paint is lost in about a week | MP 2004, p. 19 (C. Blaensdorf quoted) | 1 Jan 2027 | confirmed, trade press only - given in the film as a conservator's statement
+b142 pits burned, collapsed, flooded; most of the paint was gone before 1974 | ICOMOS III: Zhang Zhijun p. 19, Zhou Tie p. 23, Emmerling p. 16 ("in a very fragmented state"); XINHUA 2017 (Yuan Zhongyi) | 1 Jan 2027 | confirmed (scan read as image)
+b143 from around 1990: the Bavarian State Office with the museum in Lintong | TUM PAGES | 1 Jan 2027 | confirmed
+b144 method 1: polyethylene glycol in place of the water, with an adhesive | OGINSKI 2009; TUM 2015 | 1 Jan 2027 | confirmed
+b145 method 2: soaked in a liquid plastic, hardened by an electron beam | OGINSKI 2009; ICOMOS III, Rogner p. 46; Langhals & Bathelt 2003 (doi:10.1002/anie.200301633), abstract | 1 Jan 2027 | confirmed
+b146 drawbacks: darker, damp look; shiny patches, brittle, needs an accelerator | TUM 2015: "the figures become darker than they were originally"; OGINSKI 2009 | 1 Jan 2027 | confirmed
+b147 April-July 1999 six kneeling archers treated; March 2000 stable; October 2000 severe problems | TUM JB 1999/2000: "all the figures showed severe problems of micro-cracks and detaching" | 1 Jan 2027 | confirmed
+b148 electron beam: by the 1999 conference, three original fragments | ICOMOS III, Rogner p. 46 | 1 Jan 2027 | confirmed
+b149 2017 the museum's director: basically solved; 2015 Munich: the challenges that lie ahead | XINHUA 2017 (Hou Ningbin); TUM 2015: "challenges that lie ahead" | 1 Jan 2027 | confirmed; the first is press, the second a press release
+b150 the chamber would hold wood, lacquer, textiles | - | 1 Jan 2027 | our inference, marked by "if the texts are even partly right"
+b151 a German conservator, 2001: most attempts failed or had minimal success; the mercury hard to keep in place | ICOMOS III, E. Emmerling p. 17 | 1 Jan 2027 | confirmed as a paraphrase (scan read as image); not a verbatim quotation; "German" is our description and is not in the source
+b153 the Ming tombs lie north of Beijing | english.beijing.gov.cn (Ming Tombs, Changping District) | 1 Jan 2027 | confirmed; general reference
+b153 1955: scholars petitioned to excavate one tomb; objections; Dingling chosen as a trial | BJ NEWS 2022; UNESCO 1004 for the identity of the tomb | 1 Jan 2027 | confirmed, press only - said so in b154
+b154 rests on press and the excavator's later account; report of 1990 not seen | BJ NEWS 2022 | 1 Jan 2027 | a statement about our own reading
+b155 began May 1956; a year later the sealed wall; summer 1958 essentially finished | BJ NEWS 2022: 17 May 1956, 19 May 1957, July 1958; CD 2017: "May 1957" | 1 Jan 2027 | confirmed, press only; a variant date for the start
+b156 emperor and two empresses; 2,648 objects without coins and buttons; 644 textiles | BJ NEWS 2022; PAPER 2019: 2,600+; other press: 3,000+ | 1 Jan 2027 | confirmed, press only; variant figures; "by one count" in the film
+b158 acrylic solution; black, hard and brittle; ordinary rooms for decades | BJ NEWS 2022; CD 2017 | 1 Jan 2027 | confirmed, press only
+b159 nanmu coffins replaced by replicas; originals thrown into a ravine on an official's order | BJ NEWS 2022 | 1 Jan 2027 | confirmed, press only; no date in the source read
+b160 1966: the bones publicly smashed and burned at the museum | BJ NEWS 2022 | 1 Jan 2027 | confirmed, press only; the day is unverified, and one snippet says 1969
+b161 destroyed by aftercare and politics, not by air | b157-b160 | 1 Jan 2027 | our reading of the excavator's account as the press gives it
+b163 a ban of 1961 is asserted in the press; the regulations we read contain no such clause | BJ NEWS 2022; SC 1961 | 1 Jan 2027 | confirmed for the texts read
+b163 1987: generally not excavated while conservation technology is inadequate; no emperors | SC 1987: "在当前出土文物保护技术还没有完全过关的情况下，一般不进行发掘" | 1 Jan 2027 | confirmed; our translation
+b164 one sentence in a State Council notice of 30 March 1997 | SC 1997, Guofa [1997] no. 13, read in two copies | 1 Jan 2027 | confirmed
+b165 the sentence | SC 1997: "目前，由于文物保护方面的科学技术、手段等条件尚不具备，对大型帝王陵寝暂不进行主动发掘。" | 1 Jan 2027 | our translation
+b166 names no tomb; "for the time being"; "actively" - a rescue excavation remains possible | SC 1997 (暂, 主动); LAW 2024: rescue excavation is a separate category; the law names no imperial tombs | 1 Jan 2027 | confirmed; the last clause is our reading of the wording
+b167 2000: Shaanxi told its heritage offices to prepare for the excavation of an imperial tomb | BJ NEWS 2009: "做好发掘一座帝王陵的前期准备工作" | 1 Jan 2027 | confirmed, press only - said so in the film
+b168 2009: an unnamed provincial official: impossible within a hundred years | BJ NEWS 2009: "发掘秦陵在100年内都没可能" | 1 Jan 2027 | confirmed, press only; that the popular "hundred years" goes back to this is our inference
+b169 2024, Wu Yongqi: unless it is a rescue, do not dig; imperial tombs not in future either | STDAILY 2026: "特别是皇帝陵，以后也不要动，没必要动"; SCMP 2026 | 1 Jan 2027 | confirmed, press only; our translation
+b170 his condition: a technology that shows the inside from the surface | STDAILY 2026: "能够在地面不打开陵墓的条件下，了解里面的东西" | 1 Jan 2027 | confirmed, press only
+b171 muons: cosmic-ray particles, stopped more often by dense material; a shadow picture from below | review article, Journal of Imaging 7 (2021) 253 (doi:10.3390/jimaging7120253) | 1 Jan 2027 | confirmed from a search excerpt; general physics
+b172 one paper, 2022, a simulation | SU 2022 (doi:10.7498/aps.71.20211582): "本文使用蒙特卡罗 GEANT4 程序" | 1 Jan 2027 | confirmed
+b173 physicists in Beijing; simplified model; two ideal detectors; a year of simulated muons | SU 2022 (doi:10.7498/aps.71.20211582): "模拟了等效于实际测量一年的µ子量" | 1 Jan 2027 | confirmed
+b174 about 86 by 53 metres given back against 80 by 50 put in; "only a preliminary study" | SU 2022 (doi:10.7498/aps.71.20211582): "墓室东西方向长度为 85.82 m" (and 53.35 m); "we conduct only a preliminary study" | 1 Jan 2027 | confirmed
+b175 detectors eighty to ninety metres underground, one directly beneath the chamber; shafts would be needed | SU 2022 (doi:10.7498/aps.71.20211582): "探测器水平放置, 埋深 80 m"; the second at 89.5 m | 1 Jan 2027 | set-up confirmed; the shafts are our reading - marked as such in the film
+b176 no real muon measurement found up to the end of 2026; a 2024 paper describes the simulation as a measurement | PKU 2024 (arXiv:2402.13483): "employed muography to measure the Mausoleum of Qin Shihuang" | 1 Jan 2027 | confirmed; NOT FOUND after a search in Chinese and English - said so in the film
+b178 a structure thirty metres or more down; a dam that still holds | b01, b89-b91 | 1 Jan 2027 | summary
+b179 probably not collapsed completely, probably not flooded | b93-b95 | 1 Jan 2027 | summary; "probably" is ours
+b180 mercury tiny in the air, unknown below | b55, b62 | 1 Jan 2027 | summary
+b181 much of what lies around it reads like a court; much of it looted and burned | b119, b121 | 1 Jan 2027 | our reading (see b119)
+b182 the seven sentences held up in part: springs, officials, perhaps quicksilver | b89-b91, b110-b111, b44-b59 | 1 Jan 2027 | our reading
+b183 the books say yes, the instruments suggest no | b30-b32 against b93-b98 | 1 Jan 2027 | summary
+b184 not traps: no one we found on record has named them; not, in anything we found, poisoning | by absence in SC 1997, STDAILY 2026, ZHAO 2020 (doi:10.1038/s41598-020-67305-x), BJ NEWS 2009 | 1 Jan 2027 | confirmed by absence; limited to the sources read
+b185 the people responsible say the means to preserve what is inside do not yet exist | SC 1997; STDAILY 2026 (Wu Yongqi); ZHAO 2020 (doi:10.1038/s41598-020-67305-x): "postponed awaiting improved methods to safeguard artifacts from air exposure" | 1 Jan 2027 | confirmed
+b185 because of the paint, and of Dingling | - | 1 Jan 2027 | our reading - marked as such in the film; that officials cite Dingling is asserted only in the press
+b186 the builders planted grass and trees; pomegranates grow on it now | SHIJI 6 as b23; ZHAO 2020 (doi:10.1038/s41598-020-67305-x) as b08 | 1 Jan 2027 | confirmed
+b188 "for the time being" | SC 1997: 暂 | 1 Jan 2027 | our translation
+
+THUMBNAIL TEXTS (three drafts)
+TEXT | BLOCKS | CHECKED ON | RESULT
+"NOT TRAPS. IT'S THE PAINT." | b138-b151, b184-b185 | 1 Jan 2027 | traps: confirmed by absence in the sources read; "the paint" as the reason is our reading, marked as such in the film
+"UNSEEN FOR 2,200 YEARS" | b01, b183 | 1 Jan 2027 | holds for anyone alive; whether anyone entered in antiquity the film leaves open (b183)
+"100 TONS OF MERCURY?" | b61-b62 | 1 Jan 2027 | a question; the film answers it: an assumption in one paper, with no source given
+
+CORRECTIONS MADE BEFORE RECORDING
+An independent check of the script against the research file, sentence by
+sentence, led to 38 corrections in 37 blocks. In groups:
+- "We could find" (two blocks). Two absolute statements now say what we actually know:
+  "no archaeologist on record" became "no archaeologist we could find on
+  record" (b03), "No one on record has named them" became "No one we found
+  on record" (b184). In the same block "Not because of poison" became "not,
+  in anything we found, because the mercury would poison whoever went in":
+  a conservator did name the mercury as an obstacle (b151).
+- Press and summaries named as such (six blocks). "The team's own summary"
+  was a popular-science article and is now called that (b48); the geologist's
+  remark of 2003 is now "a Beijing newspaper reported" (b49); the Shaanxi
+  instruction of 2000 is "according to a later newspaper report" (b167); the
+  week in which the paint is lost is a conservator's statement in the trade
+  press, not "the conservation literature" (b140); the maximum of 2,204 is
+  given "as the same authors report it" (b45); and the list of sources for
+  the survey gained its fifth item, the popular-science article (b75).
+- Translation brought closer to the Chinese (five blocks). Crossbows shoot
+  anyone who "dug near", not who "dug their way in" (b18); the "middle"
+  passage, not the "inner" (b22); "for the heavens, the text names no
+  material", not "no material at all" (b24); "after the year 221 BC" (b25);
+  the dynasty that "replaced" Qin, not "had overthrown" (b27).
+- Numbers, places, dates (ten corrections). "East of Xi'an" became "about
+  thirty kilometres north-east" (b07); "56" became "about 56" square
+  kilometres (b11); "on a windy night" became "in a wind of more than
+  five metres a second", since night is not documented for that position (b56); "the
+  two-thousand-year-old record" became the paper's "2,200-year-old records"
+  (b58); "up to that time" became the source's "so far" (b74); "another
+  paper" became "a later paper" (b77); the chamber lies "inside" the pit,
+  not "in the middle of it" (b78); the armour count is "by the most recent
+  count", because the handbook has another (b117); "roof tile" became
+  "tile" (b126); "in the spring of 1999" became "between April and July
+  1999" (b147).
+- Stronger than the source (ten blocks). "That remark became a headline"
+  became "a version of that idea now circulates as fact" (b50); hot spots
+  "correlate with", not "coincide with the highest" soil values (b57); the
+  two one-ton estimates each got their own caveat instead of one shared
+  "extremely uncertain" (b62); mercury "in that hill and in the air above
+  it", not "under that hill" (b69); "no complete collapse", not "no
+  collapse" (b98); "many" pits were burned, not "most" (b121); a diet that
+  "may point to an origin in southern China", not "diets that point to
+  different home regions" (b129); the paint "flakes off", not "is gone", in
+  four minutes (b139); "much of what lies around it reads like" a court, not
+  "everything ... was laid out like" one (b181); Sima Qian "was not there",
+  not "never saw the place" (b182).
+- Taken out or marked as ours, because no source carried it (five
+  corrections). "Armour of stone is no use in a fight. It was made for a
+  tomb" became "It is hard to see how anyone could have fought in armour of
+  stone" (b117); "chariots beside the ramp" became "beside the mound"
+  (b118); "an interpretation, though a common one" became "a reading, not a
+  finding" (b119); "Leading archaeologists objected" became "There were
+  objections" (b153); and the closing reason - that those responsible "have
+  watched colour peel off clay within minutes, and know what became of
+  another emperor's silk" - was split into what they say and what is "our
+  reading" (b185).
+Two proposals of the check were not adopted. "Plenty of videos say so" (b02)
+stays, because we recorded such titles ourselves on YouTube on 1 January
+2027. "The Yangtze, the Yellow River" (b19) stays as our own equation of the
+text's Jiang and He; it rests on a dictionary, not on a scholarly source.
+
+WHAT WE COULD NOT CHECK
+- "About a century after the funeral" and "a historian at the court of the
+  Han" rest on two encyclopaedias, not on a sinological reference work.
+- That the mound itself is rammed earth: one general statement about tomb
+  mounds; no source read describes the make-up of this mound.
+- "A state institute" (b42): "state" is our word.
+- The wind at the first two lidar positions (b56): 5.4 m/s at the third is in
+  our notes; the other two are not, so the film does not compare them.
+- "A German conservator" (b151): his nationality is not in the source.
+- The day of the discovery in March 1974; the day in 1966 at Dingling.
+- The radon, resistance and water readings themselves: we have the
+  handbook's and the popular summary's word for them, not the reports.
+If any of these turns out to be wrong, it will be corrected out loud.
+
+WHAT THE FILM DOES NOT CLAIM
+- That anyone has entered or seen the chamber - or that nobody ever did.
+  The early texts say it was dug up and burned; the instruments suggest it
+  was not. The film leaves that open.
+- The size of the chamber. 80 x 50 x 15 m and 50 x 40 x 10 m are two models
+  from the same survey, fitted to signals read at the surface.
+- Its depth. Four figures are in print: 30, 31, 35 and 43 metres.
+- That it is intact. "Not completely collapsed" is the handbook's sentence
+  and an inference from radon and electrical resistance; "no water" is an
+  inference from soundings. Low radon was read as few cracks, and the
+  lidar team explains its mercury by cracks: the room is not claimed to be
+  sealed.
+- That the stone wall around the chamber exists. The handbook says "may".
+- What the stepped wall inside the mound was. "A nine-storey building" is
+  the popular version.
+- That rivers of mercury exist or ever flowed. Mercury has been measured in
+  soil and in air, nowhere else.
+- How much mercury there is. "100 tons" is an assumption in one paper with
+  no source given; the two figures of about one ton are the authors' own
+  rough estimates for what escaped and what sits in the mound soil.
+- A background value for the soil mercury. We found none we could read.
+- That the mercury pattern maps rivers or seas. The lidar paper calls such
+  claims unwarranted.
+- That the mercury is dangerous, or harmless, to anyone entering. Nobody
+  has measured the air inside, and the film compares nothing with a health
+  limit.
+- Where the mercury came from. The mines of Xunyang are a lead.
+- That 700,000 people built the tomb for 38 years.
+- That the pits around the mound are a model of the emperor's world. The
+  film offers it as a reading.
+- Who the dead at Shangjiao were, or where the women of the harem and the
+  shut-in craftsmen lie.
+- That paint vanishes in fifteen seconds, or that the conservation problem
+  is solved, or that it is unsolved. Both verdicts are on record.
+- That Dingling crumbled at the touch of air. What is told comes from the
+  press and from the excavator's later account.
+- That a law forbids opening imperial tombs, or that the government has set
+  a date. The rule we could document is one sentence of 1997.
+- That muon detectors have measured the mound.
+- That the people responsible give Dingling or the paint as their reason.
+  They give the lack of means of preservation. The rest is our reading.
