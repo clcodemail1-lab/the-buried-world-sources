@@ -1,0 +1,289 @@
+THE BURIED WORLD - SOURCES
+Dispatch 27 - Ice Age Hunters Dug a Mine and Set the Rock on Fire
+
+--------------------------------------------------------------------------
+THE SOURCES
+--------------------------------------------------------------------------
+
+One short report carries this film; three earlier papers by the same group
+supply the background. dispatch-27-method.txt holds the complete,
+block-by-block fact-check table.
+
+1. Kerneder-Gubala, K., Bienias, D., Bulawka, N., Bulawka, S.,
+   Kosciuk-Zalupka, J., Makowiecki, D. and Osipowicz, G. (2026).
+   Palaeolithic underground flint mining and fire-setting at Oronsko 2,
+   Poland. Antiquity, First View, 1-9 (Project Gallery). Open access,
+   CC BY 4.0. Online 17 December 2026.
+   https://doi.org/10.15184/aqy.2026.10500
+  -- Source of: the excavation since 2016; the three layers; shafts 1-3
+  and shaft 6 with their depths and widths; the niches; the tools of
+  flint, antler and bone; the fourteen radiocarbon dates; the charcoal
+  (Scots pine) and the phrase "deliberate fuel selection"; the soot and
+  the heat-affected rock; the reading as fire-setting and the words
+  "unequivocal evidence"; the carbon marks on the wall of shaft 6 and on a
+  bone tool, and the suggestion that fire also served "for marking the
+  working space"; the statement that a longer study is in press.
+  -- Source of the photographs: 27 shots in this film are panels from the
+  report's figures 2, 4, 5 and 6, used under CC BY 4.0, cropped. The
+  researchers' own arrows, letters and scale bars are left in.
+
+2. Kerneder-Gubala, K. (2019). In search of the chocolate flint mine in
+   Oronsko (PL1, southern Poland). Anthropologica et Praehistorica 128:
+   199-208. Open access.
+  -- Source of: Stefan Krukowski's work in the 1920s and 1930s, his trench
+  of 1935 and what it cut; the loss of a secure date; the new project's
+  methods.
+
+3. Kerneder-Gubala, K., Kosciuk-Zalupka, J., Gurba, D. and Sloniewski, M.
+   (2025). Social networks around the Oronsko flint mining area: the first
+   results of the SEM-EDS analysis of flints and pigments. Archeologicke
+   rozhledy 77(1): 63-87. Open access, CC BY 4.0.
+   https://doi.org/10.35686/AR.2025.261
+  -- Source of: the comparison with a camp 80 km to the north and an ochre
+  mine 25 km to the south; the ten samples; "first results"; the red
+  material in the shafts as local iron-rich clay.
+
+4. Werra, D. H. and Kerneder-Gubala, K. (2021). "Chocolate" flint mining
+   from Final Palaeolithic up to Early Iron Age - a review. In: From Mine
+   to User (UISPP XVIII, vol. 10), Archaeopress, 42-56. Open access.
+   https://doi.org/10.2307/jj.15136049.9
+  -- Source of: the belt of outcrops, the 26 known extraction sites, and
+  that Oronsko is the only one with shafts of this age.
+
+5. Osipowicz, G., Kerneder-Gubala, K., Bosiak, M., Makowiecki, D. and
+   Orlowska, J. (2019). The oldest osseous mining tools in Europe? New
+   discoveries from the chocolate flint mine in Oronsko, site 2 (southern
+   Poland). Quaternary International 512: 82-98.
+   https://doi.org/10.1016/j.quaint.2019.02.005
+  -- Closed access; only the abstract was read. Source of the title quoted
+  on screen.
+
+For the comparisons (abstracts or official pages only):
+   Vermeersch, P. M. et al. (1984), Nature 309: 342-344 (Nazlet Khater 4,
+   Egypt); MacDonald, B. L. et al. (2024), Nature Communications,
+   https://doi.org/10.1038/s41467-024-53050-6 (Lion Cavern, Eswatini);
+   Stoellner, Th. (2026), Seances de la Societe prehistorique francaise
+   26: 33-56 (fire-setting in the Balkans); Engel, F. and Siegmund, F.,
+   Antiquity Project Gallery (Kleinkems, Upper Rhine); zabytek.pl on
+   Krzemionki; English Heritage on Grime's Graves; Rasmussen, S. O. et al.
+   (2014), Quaternary Science Reviews 106: 14-28 (the cold phase of about
+   12,900 to 11,700 years ago), seen in a secondary compilation.
+
+Not obtained: Krukowski's own publications (1939-1948); the book chapter
+and the monograph "in press" that the report cites; the full text of
+Osipowicz et al. 2019. The method page says where that matters.
+
+--------------------------------------------------------------------------
+WHAT THIS FILM DOES NOT CLAIM
+--------------------------------------------------------------------------
+
+- That this is the oldest mine in the world. It is not; the film names two
+  that are far older. The authors do not call it the oldest of anything.
+- That fire-setting is proven. The evidence is charcoal, soot and rock the
+  team describes as heat-affected, at a depth where the limestone is hard.
+  The report gives no temperature and no experiment, and does not weigh
+  other reasons for a fire in a pit. The film says so.
+- That the marks on the wall are signs. That is one sentence of
+  interpretation in the report, and the film presents it as that.
+- That the comparison "nearly six thousand years before the earliest
+  fire-setting known in Europe" is the report's. It is this film's own
+  arithmetic from the dates given by others, and the film says so.
+  The same holds for "seven thousand years older than Krzemionki".
+- That the dating is without loose ends. One bone sample plots more than a
+  thousand years after the rest; the report shows it and does not discuss
+  it.
+- That the flint is traced. The provenance study rests on ten samples and
+  calls itself first results.
+- That the drawings are measured. Sections and plans are schematic and
+  drawn from the figures given in the text; maps show places only; the
+  belt of outcrops is approximate.
+- That the generated images show the real site, real people or real finds.
+  They show the TYPE of thing described and are labelled on screen.
+
+
+--------------------------------------------------------------------------
+EVERY SHOT IN THE FILM, IN ORDER
+--------------------------------------------------------------------------
+
+PHOTOGRAPH     = panel from a figure of the report (Kerneder-Gubala et al.
+                 2026, CC BY 4.0), cropped; no AI label on screen.
+RECONSTRUCTION = generated image, labelled on screen, no real find depicted.
+DIAGRAM        = drawn in code from the sources' text; schematic.
+
+[01]  0:00   RECONSTRUCTION  A fire glowing in a pit on an Ice Age plain at night - painting
+[02]  0:08   RECONSTRUCTION  Looking down into a pit with a fire at the bottom - painting
+[03]  0:11   RECONSTRUCTION  A farming village of the New Stone Age - painting
+[04]  0:15   RECONSTRUCTION  A pick made from a red deer antler
+[05]  0:20   DIAGRAM         Not farmers: hunters
+[06]  0:27   PHOTOGRAPH      A shaft wall with charcoal and soot, arrows by the authors (fig. 5A)
+[07]  0:31   PHOTOGRAPH      3D model of the south-west wall of shaft 6 (fig. 6)
+[08]  0:35   PHOTOGRAPH      Black dots on the wall of shaft 6 (fig. 5B)
+[09]  0:38   DIAGRAM         What this film covers
+[10]  0:42   DIAGRAM         What nine pages cannot yet show
+      0:46   INTRO           the channel intro
+[11]  0:56   RECONSTRUCTION  Hands holding a broken nodule of chocolate flint
+[12]  0:59   RECONSTRUCTION  A hunter laying out stone points - painting
+[13]  1:06   RECONSTRUCTION  A fresh flake of dark brown flint
+[14]  1:09   RECONSTRUCTION  Blades and a blade core of chocolate flint
+[15]  1:16   DIAGRAM         Chocolate flint
+[16]  1:19   DIAGRAM         Map of Poland: the places
+[17]  1:22   DIAGRAM         Map: the Holy Cross Mountains and the belt of outcrops (approximate)
+[18]  1:28   DIAGRAM         Map: Oronsko
+[19]  1:32   DIAGRAM         Map: carried several hundred kilometres
+[20]  1:42   RECONSTRUCTION  Hunters crossing open country - painting
+[21]  1:45   DIAGRAM         The question: how did they get it out?
+[22]  1:48   DIAGRAM         Stefan Krukowski
+[23]  1:55   RECONSTRUCTION  Two men walking a field in the 1920s - painting
+[24]  2:05   RECONSTRUCTION  An excavation trench in a field, 1935 - painting
+[25]  2:07   DIAGRAM         Plan: Krukowski's trench of 1935, 10 by 2 metres
+[26]  2:10   DIAGRAM         Plan: several shafts, each one to two metres across
+[27]  2:15   DIAGRAM         Section: shafts in clay, a little over three metres deep
+[28]  2:18   DIAGRAM         Section: they stopped above the bedrock
+[29]  2:21   RECONSTRUCTION  Flint flakes in old museum trays
+[30]  2:25   DIAGRAM         Krukowski's judgement: Ice Age hunters
+[31]  2:28   DIAGRAM         Section: a mixture of periods
+[32]  2:36   DIAGRAM         Timeline 1935-2016: a mine without a secure date
+[33]  2:40   RECONSTRUCTION  A flat ploughed field
+[34]  2:45   DIAGRAM         Katarzyna Kerneder-Gubala and the project since 2016
+[35]  2:53   RECONSTRUCTION  Old excavation records on an archive table
+[36]  2:56   DIAGRAM         The methods of the new project
+[37]  3:01   RECONSTRUCTION  Archaeologists field-walking in a line
+[38]  3:03   DIAGRAM         Scheme: mining fields, workshops, camps
+[39]  3:08   PHOTOGRAPH      A shaft in the trench, with scale (fig. 2A)
+[40]  3:15   DIAGRAM         Plan: the new trench, shafts cutting one another (schematic)
+[41]  3:19   RECONSTRUCTION  The mouth of a pit on an Ice Age plain - painting
+[42]  3:22   PHOTOGRAPH      Shafts 1-3 with stone rubble (fig. 2A)
+[43]  3:26   DIAGRAM         Section: three layers
+[44]  3:30   DIAGRAM         Section: glacial till
+[45]  3:37   DIAGRAM         Section: weathered clay and broken limestone
+[46]  3:42   DIAGRAM         Section: hard limestone with bands of flint
+[47]  3:49   DIAGRAM         Section: shafts 1 to 3, about two metres wide
+[48]  3:54   DIAGRAM         Section: the deepest reaches 3.8 metres
+[49]  3:56   PHOTOGRAPH      The flint-bearing layer, shafts 1-3 (fig. 2C)
+[50]  4:00   DIAGRAM         Section: forty centimetres into the bedrock
+[51]  4:03   PHOTOGRAPH      The flint-bearing layer, second view (fig. 2C)
+[52]  4:05   PHOTOGRAPH      Shaft 6 from above (fig. 2B)
+[53]  4:07   DIAGRAM         Section: shaft 6, its depth and width
+[54]  4:11   DIAGRAM         Section: shaft 6, the niches
+[55]  4:14   PHOTOGRAPH      3D model of shaft 6: the bands of flint (fig. 6)
+[56]  4:21   PHOTOGRAPH      Dark bands of flint in the limestone (fig. 2D)
+[57]  4:27   RECONSTRUCTION  Flint nodules in a bank of clay
+[58]  4:30   RECONSTRUCTION  The broken edge of a flint nodule
+[59]  4:34   PHOTOGRAPH      The wall of shaft 6 (fig. 2D)
+[60]  4:40   PHOTOGRAPH      A mining tool of flint (fig. 4B)
+[61]  4:43   PHOTOGRAPH      The antler tool, three views (fig. 4C)
+[62]  4:48   PHOTOGRAPH      Antler as found (fig. 4D)
+[63]  4:55   DIAGRAM         The title of the 2019 study, quoted
+[64]  4:59   PHOTOGRAPH      The antler tool: tip and surface (fig. 4C)
+[65]  5:02   DIAGRAM         The question: how old?
+[66]  5:04   DIAGRAM         Fourteen samples
+[67]  5:11   RECONSTRUCTION  Animal bone and antler on a laboratory table
+[68]  5:15   RECONSTRUCTION  A stereo microscope
+[69]  5:17   RECONSTRUCTION  Vials of charcoal samples
+[70]  5:23   DIAGRAM         The dates: eleven from charcoal
+[71]  5:28   DIAGRAM         The dates: roughly 12,900 to 12,600 years ago
+[72]  5:31   DIAGRAM         The dates: shaft 6
+[73]  5:42   DIAGRAM         The dates: the antler
+[74]  5:46   DIAGRAM         The dates: one bone sample, measured in Oxford
+[75]  5:53   DIAGRAM         The dates: shown in a figure, not discussed
+[76]  5:58   DIAGRAM         Climate bar: where the dates fall
+[77]  6:01   DIAGRAM         Climate bar: two thousand milder years
+[78]  6:06   DIAGRAM         Climate bar: the cold comes back
+[79]  6:10   DIAGRAM         Climate bar: until 11,700 years ago
+[80]  6:17   RECONSTRUCTION  An elk in open Ice Age country - painting
+[81]  6:21   RECONSTRUCTION  An empty Ice Age landscape - painting
+[82]  6:24   RECONSTRUCTION  Stemmed points of flint
+[83]  6:32   PHOTOGRAPH      A section with charcoal, arrows by the authors (fig. 5A)
+[84]  6:39   PHOTOGRAPH      A concentration of charcoal in shaft 6 (fig. 5B)
+[85]  6:43   PHOTOGRAPH      Limestone with a dark band (fig. 5A)
+[86]  6:49   RECONSTRUCTION  Charcoal fragments in glass dishes
+[87]  6:54   RECONSTRUCTION  A stand of Scots pine
+[88]  6:57   RECONSTRUCTION  Pine logs burning
+[89]  7:00   DIAGRAM         The report's words: deliberate fuel selection
+[90]  7:03   DIAGRAM         Section: the argument - hard limestone at this depth
+[91]  7:05   RECONSTRUCTION  A miner working hard limestone in a pit - painting
+[92]  7:12   DIAGRAM         Fire-setting
+[93]  7:15   DIAGRAM         Scheme of fire-setting: fire against the wall
+[94]  7:20   DIAGRAM         Scheme of fire-setting: levering out the loosened rock
+[95]  7:25   RECONSTRUCTION  Fire-setting in a Roman mine - painting
+[96]  7:27   RECONSTRUCTION  Fire-setting in a sixteenth-century mine - painting
+[97]  7:32   DIAGRAM         The report's words: unequivocal evidence
+[98]  7:35   DIAGRAM         What the evidence is, and is not
+[99]  7:39   DIAGRAM         What it is: charcoal, soot, heat-affected rock
+[100]  7:44   DIAGRAM         What it is not: no temperature, no experiment, no alternative
+[101]  7:47   RECONSTRUCTION  A single flame at the bottom of a dark pit - painting
+[102]  7:53   RECONSTRUCTION  Smoke rising from a pit on the plain - painting
+[103]  7:59   PHOTOGRAPH      The bands of flint, again (fig. 2D)
+[104]  8:03   DIAGRAM         A longer study is in press
+[105]  8:07   PHOTOGRAPH      3D model of shaft 6, lower part (fig. 6)
+[106]  8:09   PHOTOGRAPH      The dots on the wall (fig. 5B)
+[107]  8:14   PHOTOGRAPH      A dark band and black marks (fig. 5B)
+[108]  8:16   PHOTOGRAPH      A bone tool with black dots (fig. 4E)
+[109]  8:23   DIAGRAM         Two purposes: to weaken the limestone
+[110]  8:27   DIAGRAM         Two purposes: to mark the working space
+[111]  8:30   RECONSTRUCTION  A miner marking the wall by firelight - painting
+[112]  8:35   DIAGRAM         The report's words: for marking the working space
+[113]  8:39   PHOTOGRAPH      The bone tool: the dots, closer (fig. 4E)
+[114]  8:43   DIAGRAM         The question: how unusual is this?
+[115]  8:45   DIAGRAM         Not the oldest mine in the world
+[116]  8:49   DIAGRAM         Map: Nazlet Khater, Egypt
+[117]  8:56   DIAGRAM         Map: ochre mining in southern Africa
+[118]  9:02   DIAGRAM         The authors do not say "oldest"
+[119]  9:06   DIAGRAM         The report's words: a significant Late Palaeolithic mining complex
+[120]  9:11   RECONSTRUCTION  A gallery of a Neolithic flint mine in chalk
+[121]  9:16   DIAGRAM         Map: Krzemionki
+[122]  9:25   DIAGRAM         Map: Grime's Graves
+[123]  9:29   DIAGRAM         The 26 known extraction sites
+[124]  9:35   DIAGRAM         Only one with shafts of this age
+[125]  9:39   RECONSTRUCTION  Farmers at the mouth of a flint shaft - painting
+[126]  9:41   DIAGRAM         Timeline: Oronsko, Krzemionki, Grime's Graves
+[127]  9:48   DIAGRAM         Map: the earliest fire-setting so far - the Balkans
+[128]  9:58   DIAGRAM         Map: the Upper Rhine
+[129]  10:03  DIAGRAM         Timeline: nearly six thousand years earlier
+[130]  10:09  DIAGRAM         Timeline: the film's comparison, not the report's
+[131]  10:13  RECONSTRUCTION  A wide view over Ice Age country - painting
+[132]  10:17  DIAGRAM         Scheme: a landscape of work
+[133]  10:20  DIAGRAM         Scheme: Oronsko 2 and at least two more fields
+[134]  10:25  RECONSTRUCTION  A flint workshop in the open - painting
+[135]  10:29  RECONSTRUCTION  A hunting camp at dusk - painting
+[136]  10:31  RECONSTRUCTION  A heap of flint flakes
+[137]  10:35  RECONSTRUCTION  Hunters coming down to the pits with antlers and firewood - painting
+[138]  10:40  DIAGRAM         Map: a camp 80 km to the north
+[139]  10:46  DIAGRAM         Map: an ochre mine 25 km to the south
+[140]  10:50  DIAGRAM         The study's words: may have been transported
+[141]  10:56  DIAGRAM         Ten samples: first results
+[142]  11:02  RECONSTRUCTION  Red earthy powder in a glass dish
+[143]  11:08  DIAGRAM         Not ochre from the south: local iron-rich clay
+[144]  11:11  RECONSTRUCTION  A lump of clay, one side reddened
+[145]  11:17  DIAGRAM         The question: what do we have?
+[146]  11:19  DIAGRAM         The balance: four shafts; the size of the field unpublished
+[147]  11:24  DIAGRAM         The dates again: fourteen, one unexplained
+[148]  11:27  PHOTOGRAPH      The shaft wall with charcoal, again (fig. 5A)
+[149]  11:34  DIAGRAM         An argument, not yet a test
+[150]  11:38  RECONSTRUCTION  A block of limestone darkened by heat
+[151]  11:42  RECONSTRUCTION  An experiment: a fire against a quarry face
+[152]  11:46  PHOTOGRAPH      Shaft 6 from above, again (fig. 2B)
+[153]  11:50  DIAGRAM         Section: shaft 6 - dated, deep, cut into rock
+[154]  11:55  RECONSTRUCTION  Dusk over the plain - painting
+[155]  11:57  RECONSTRUCTION  Hunters walking away - painting
+[156]  12:01  RECONSTRUCTION  Looking up from the bottom of a pit - painting
+[157]  12:07  PHOTOGRAPH      The dots on the wall, again (fig. 5B)
+
+--------------------------------------------------------------------------
+HOW THIS FILM WAS MADE
+--------------------------------------------------------------------------
+
+The narration is synthetic speech. Twenty-seven shots are real: panels from
+figures 2, 4, 5 and 6 of the report (CC BY 4.0, cropped, the authors' own
+markings left in); these carry no AI label. Every other still is generated
+or drawn; none of the generated images reproduces the real site, a real
+person or a real find, and each is labelled on screen. Maps show places
+only, without coastlines; sections and plans are schematic.
+
+The short intro after the opening is a generated film sequence
+(Higgsfield, Happy Wan) with composed music and set lettering.
+
+The opening seconds are built to work without sound, and on-screen text is
+set large for viewers watching on a television.
+
+Corrections and questions: the comment thread under the video.

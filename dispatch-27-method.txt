@@ -1,0 +1,228 @@
+THE BURIED WORLD
+Dispatch 27 - Ice Age hunters dug a mine and set the rock on fire
+How this film was made, and what the fact check found
+
+
+WHY THIS STORY
+
+On 17 December 2026 the journal Antiquity published a short report on
+Oronsko 2, a mine for "chocolate" flint in central Poland. Hunters of the
+late Ice Age sank shafts up to four and a half metres deep there, into
+limestone bedrock, about 12,800 years ago. The new claim is that they used
+fire to break the rock - a technique otherwise known from farmers and metal
+miners thousands of years later. It is one find and one question: is that
+what the charcoal means? The report is nine pages long. The film says what
+it shows, what it only asserts, and which comparisons are the film's own.
+
+
+WHAT WAS READ
+
+[P] Kerneder-Gubala, K., Bienias, D., Bulawka, N., Bulawka, S.,
+    Kosciuk-Zalupka, J., Makowiecki, D. and Osipowicz, G. (2026):
+    "Palaeolithic underground flint mining and fire-setting at Oronsko 2,
+    Poland." Antiquity, First View, pp. 1-9 (Project Gallery).
+    doi:10.15184/aqy.2026.10500. Open access, CC BY 4.0. Read in full
+    (publisher's HTML: abstract, all sections, all six figure captions,
+    reference list) and all six figures looked at, on 2 January 2027.
+    Crossref, queried 2 January 2027, each date field separately:
+    published-online 2026-12-17 - created 2026-12-17 - published-print not
+    set (First View, pages 1-9). Type journal-article. Seven authors as
+    above. Matches the article.
+
+[K19] Kerneder-Gubala, K. (2019): "In search of the chocolate flint mine in
+    Oronsko (PL1, southern Poland)." Anthropologica et Praehistorica 128:
+    199-208. Open access. Read in full.
+[K25] Kerneder-Gubala, K., Kosciuk-Zalupka, J., Gurba, D. and Sloniewski,
+    M. (2025): "Social networks around the Oronsko flint mining area ...
+    the first results of the SEM-EDS analysis of flints and pigments."
+    Archeologicke rozhledy 77(1): 63-87. doi:10.35686/AR.2025.261. Open
+    access, CC BY 4.0. Crossref: published-online 2025-03-28. Read in full.
+[W21] Werra, D. H. and Kerneder-Gubala, K. (2021): "'Chocolate' flint
+    mining from Final Palaeolithic up to Early Iron Age - a review." In:
+    From Mine to User (UISPP XVIII, vol. 10), Archaeopress, pp. 42-56.
+    doi:10.2307/jj.15136049.9. Open access. Read in full.
+[O19] Osipowicz, G., Kerneder-Gubala, K., Bosiak, M., Makowiecki, D. and
+    Orlowska, J. (2019): "The oldest osseous mining tools in Europe? New
+    discoveries from the chocolate flint mine in Oronsko, site 2 (southern
+    Poland)." Quaternary International 512: 82-98.
+    doi:10.1016/j.quaint.2019.02.005. Closed access: ABSTRACT ONLY.
+    Crossref: print 2019-04, record created 2019-02-10.
+
+For the comparisons (abstracts or official pages only, 2 January 2027):
+[V]  Vermeersch, P. M. et al. (1984), Nature 309: 342-344, and Vermeersch,
+     Paulissen and Van Peer (1995), Archaeologia Polona 33: 11-30 (Nazlet
+     Khater 4, Egypt: underground chert mining, about 33,000 years).
+[M]  MacDonald, B. L. et al. (2024), Nature Communications,
+     doi:10.1038/s41467-024-53050-6 (Lion Cavern, Eswatini: ochre mining,
+     about 48,000 years).
+[S]  Stoellner, Th. (2026), Seances de la Societe prehistorique francaise
+     26: 33-56, p. 34 (oldest fire-setting in ore mining: end of the 6th
+     and beginning of the 5th millennium BC, Middle Balkans).
+[E]  Engel, F. and Siegmund, F., Antiquity Project Gallery (Kleinkems,
+     Upper Rhine: waste layers dated 4250-4050 BC, "some of the earliest
+     evidence for the employment of firesetting").
+[Z]  zabytek.pl (National Institute of Cultural Heritage, Poland) on
+     Krzemionki: c. 3900-1600 BC. [EH] English Heritage on Grime's Graves:
+     mining c. 2600-2100 BC.
+[R]  Rasmussen, S. O. et al. (2014), Quaternary Science Reviews 106: 14-28
+     (Greenland stadial 1, the Younger Dryas: about 12,900 to 11,700 years
+     ago; the preceding interstadial begins about 14,700 years ago). Seen in
+     a secondary compilation, not the original table.
+
+Not obtained: Krukowski 1939-1948; the 2026 book chapter and the monograph
+"in press" that the report cites; the full text of Osipowicz et al. 2019.
+
+
+THE FACT CHECK, BLOCK BY BLOCK
+
+Claim in the film | Source | Checked | Result
+------------------------------------------------------------------------
+About 12,800 years ago; a pit four metres deep | [P] Results ("c. 12 800
+  cal BP"), shaft 6 "4-4.5m deep" | 2 Jan 2027 | holds
+Cut through solid limestone | [P] "hard limestone bedrock"; [K19] p. 205
+  | 2 Jan | holds
+The miners were hunters, not farmers | [P] "European hunter-gatherers",
+  "hunting camps", Tanged Point Technocomplex | 2 Jan | holds
+Rows of black dots, in charcoal, on the wall | [P] "linear and dotted
+  carbon markings" in shaft 6, fig. 6 | 2 Jan | holds; "rows" is the
+  film's word for "linear and dotted"
+A report of nine pages | [P] pp. 1-9 | 2 Jan | holds
+Chocolate flint: dark brown, fine, prized | [K25] p. 64 ("waxy-
+  chocolate", "brownish"), [W21] abstract | 2 Jan | holds
+A belt of outcrops on the north-eastern edge of the Holy Cross Mountains;
+  Oronsko at its north-western end | [W21] abstract; [K19] title and
+  p. 200 | 2 Jan | holds. CORRECTED: a first draft gave the belt a length
+  of "almost ninety kilometres"; the figure could not be found in the
+  texts read and was removed
+Carried several hundred kilometres in the late Ice Age | [K25] p. 64,
+  after Sulgostowska 2005, 2008 | 2 Jan | holds; secondary citation
+Krukowski and Samsonowicz, 1920s; Krukowski dug in 1935 | [K19] p. 200;
+  [K25] p. 64 | 2 Jan | holds
+Trench 10 by 2 m; several shafts 1.2-2 m across; a little over 3 m deep,
+  in clay, not reaching bedrock | [K19] pp. 200-201 (3.2 m); [K25] p. 71
+  (3.4 m, "did not reach the limestone bedrock") | 2 Jan | holds; the two
+  papers differ by 0.2 m, the film says "a little over three metres"
+More than 5,000 pieces of flint | [K19] p. 201 | 2 Jan | holds
+He believed them Ice Age; finds mixed, Bronze Age in upper levels |
+  [K19] abstract and p. 201 | 2 Jan | holds. CORRECTED: a first draft
+  said he "could not say how old the shafts were"; he did have an opinion
+Fields ploughed flat, no relief | [K19] p. 201 | 2 Jan | holds
+New project 2016, Kerneder-Gubala, Polish Academy of Sciences; archives,
+  lidar, geophysics, drilling, survey | [P] Methods, affiliation | 2 Jan
+  | holds
+New trench a few hundred metres from Krukowski's probable trench |
+  [K19] p. 202 | 2 Jan | holds
+Shafts cut into each other; the miners came back | [K19] p. 205 ("five
+  extraction shafts were sunk into each other") | 2 Jan | holds; "came
+  back again and again" is the film's reading
+Four shafts described; three layers: till 1.5-2 m, weathered clay and
+  limestone, bedrock | [P] | 2 Jan | holds
+Shafts 1-3: cylinders, about 2 m wide, to 3.8 m, one flint band | [P]
+  | 2 Jan | holds
+One shaft only about 40 cm into the bedrock | [W21] p. 47 (shaft 2)
+  | 2 Jan | holds
+Shaft 6: 4-4.5 m deep, "more than five metres across" (5-5.5 m), niches
+  | [P] | 2 Jan | holds
+Four flint bands in the text, three in the caption of fig. 6 | [P]
+  | 2 Jan | holds; the discrepancy is in the report and is said aloud
+Nodules keep their natural crust; the team takes the bedrock flint as the
+  main source | [P] ("suggest") | 2 Jan | holds
+Tools of flint, bone and antler, mostly elk; polish and fractures |
+  [P] Results, fig. 4 | 2 Jan | holds. "Picks and wedges": [O19]
+  abstract ("chisels/picks"). Older papers say "elk or deer"
+"The oldest mining tools of bone known in Europe", with a question mark
+  | [O19] title; abstract: "some of the oldest known" | 2 Jan | holds as
+  worded
+Fourteen dates: twelve charcoal, one elk antler, one bone; Poznan and
+  Oxford | [P] caption of fig. 3 | 2 Jan | holds
+Specialists for bones, charcoal, use-wear | [P] Methods | 2 Jan | holds
+Eleven charcoal dates cluster at roughly 12,900-12,600 years ago |
+  [W21] Table 1 (10930 +/- 50 to 10760 +/- 60 BP; 10984-10636 cal BC as
+  printed); [P] fig. 3 | 2 Jan | holds. The conversion to years before
+  present is the film's (about 12,930-12,590)
+The shaft 6 date overlaps their younger end | [P] fig. 3 (read off the
+  figure: about 12,720-12,480) and text ("c. 12 800 cal BP", "confirms
+  its contemporaneity") | 2 Jan | holds; read off a figure
+Antler a few centuries later; one bone sample more than a thousand years
+  later; not discussed | [P] fig. 3 (samples 12 and 13, read off the
+  figure: about 12,650-12,100 and about 11,250-11,100) | 2 Jan | holds;
+  read off a figure. The report's text does not mention sample 13's age
+Cold returned about 12,900 years ago, until 11,700; nearly two thousand
+  milder years before | [R] | 2 Jan | holds, rounded
+Open ground, pine and birch, elk | Sommer et al. 2014 (J. Biogeography
+  41: 298-306, abstract); [P] (pine charcoal, elk bone) | 2 Jan | holds
+  in general terms; the report gives no environmental reconstruction
+Stemmed points | [P] "tanged points" | 2 Jan | holds
+Charcoal and soot in all four shafts; charcoal on floor and walls of
+  shaft 6; rock "strongly heat-affected" | [P], figs 5 and 6 | 2 Jan
+  | holds
+Mostly Scots pine; flammable, high heat value; read as a choice | [P]
+  ("suggests deliberate fuel selection") | 2 Jan | holds
+Hard limestone at that depth: tools alone inefficient | [P] | 2 Jan
+  | holds; it is an argument, and the film calls it one
+How fire-setting works; Roman writers; in use until gunpowder |
+  Weisgerber, G. and Willies, L. (2000), "The use of fire in prehistoric
+  and ancient mining: firesetting", Paleorient 26(2): 131-149 (first page
+  only); Pliny, Natural History 33.71 | 2 Jan | general knowledge of
+  mining history, not from the report
+"Unequivocal" | [P] Conclusions | 2 Jan | holds
+No temperature, no experiment, no alternative weighed | [P], read in
+  full | 2 Jan | holds: none is reported
+A longer study is in press | [P] reference list | 2 Jan | holds
+Dots also on a bone tool, in charcoal | [P] fig. 4E | 2 Jan | holds
+Fire "for marking the working space" | [P] | 2 Jan | holds; one sentence
+Nazlet Khater about 33,000 years, underground; ochre about 48,000 years
+  | [V], [M] | 2 Jan | holds; abstracts only
+The authors do not say "oldest"; "a significant Late Palaeolithic mining
+  complex in Europe" | [P] | 2 Jan | holds
+Krzemionki from about 3900 BC; Grime's Graves from about 2600 BC |
+  [Z], [EH] | 2 Jan | holds
+Krzemionki some fifty kilometres away | distance between the two
+  villages on the map, about 50 km | 2 Jan | the film's measurement
+Seven thousand and more than eight thousand years older | arithmetic:
+  12,800 years ago is about 10,850 BC; 10,850 - 3,900 = 6,950 (some
+  7,000 years); 10,850 - 2,600 = 8,250 (more than 8,000 years) | 2 Jan
+  | the film's calculation
+Twenty-six places where chocolate flint was dug; only Oronsko has
+  Palaeolithic shafts | [W21] pp. 42, 47 | 2 Jan | holds
+Earliest fire-setting in Europe so far: Balkan copper miners around
+  5000 BC; Upper Rhine a little before 4000 BC | [S], [E] | 2 Jan
+  | holds as "until now ... was placed"; not an exhaustive search
+Nearly six thousand years earlier | arithmetic: 10,850 - 5,000 = 5,850
+  (nearly 6,000 years) | 2 Jan | THE FILM'S COMPARISON, said so in the
+  film
+Other mining fields, workshops, camps; no imported stone | [P]
+  Conclusions; [K19] p. 202 | 2 Jan | holds
+Camp 80 km north, ochre mine 25 km south; "may have been transported";
+  ten flint samples; "first results" | [K25] pp. 64, 69, 84 and title
+  | 2 Jan | holds
+Red powder: not the ochre from the south; local iron-rich clay, some
+  reddened by fire | [K25] pp. 74, 84 | 2 Jan | holds; the authors call
+  it a preliminary hypothesis
+Size of the field not published | none of the texts read gives it
+  | 2 Jan | holds for what was read
+
+
+WHAT IS THE FILM'S OWN, AND NOT THE AUTHORS'
+
+- The comparison with the earliest fire-setting known so far ("nearly six
+  thousand years"). The report makes no such claim and never uses the
+  word "oldest" for its own find.
+- The questions the report leaves open: how a fire was kept burning and
+  survivable at the bottom of a shaft, how close it came to the flint,
+  whether the fire could also have been for light. The authors do not
+  raise them; the film does.
+- That a test is possible (laboratory study of the heated limestone, an
+  experimental fire). This is a suggestion, not a report of planned work.
+- The reading of the ages of samples 12, 13 and 14 from figure 3.
+
+
+PICTURES
+
+Every picture that shows the shafts, the charcoal, the marks or the tools
+of Oronsko is a real photograph or model from the report (figures 2, 4, 5
+and 6, CC BY 4.0), shown without an AI label. Figure 1 is not used (third-
+party base map). Maps, sections, timelines and the date chart are drawn
+for this film and are marked as schematic. Everything else - landscape,
+hunters, fire, laboratory - is generated and carries the AI label; no
+generated picture claims to show the site.
