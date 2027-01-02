@@ -93,6 +93,7 @@ version cannot quietly become more certain than the original.
 | 24 | This 1,200-Year-Old Stone Angel Has Glass Eyes | [sources](dispatch-24-sources.txt) | [method](dispatch-24-method.txt) |
 | 25 | The 6,000-Year-Old Boomerang From Denmark That Nobody Can Find | [sources](dispatch-25-sources.txt) | [method](dispatch-25-method.txt) |
 | 26 | The Sunken Bronze Age Town That Never Sank | [sources](dispatch-26-sources.txt) | [method](dispatch-26-method.txt) |
+| 27 | Ice Age Hunters Dug a Mine and Set the Rock on Fire | [sources](dispatch-27-sources.txt) | [method](dispatch-27-method.txt) |
 
 ## Marking
 
