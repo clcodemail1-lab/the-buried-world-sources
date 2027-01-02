@@ -393,11 +393,9 @@ b185 because of the paint, and of Dingling | - | 1 Jan 2027 | our reading - mark
 b186 the builders planted grass and trees; pomegranates grow on it now | SHIJI 6 as b23; ZHAO 2020 (doi:10.1038/s41598-020-67305-x) as b08 | 1 Jan 2027 | confirmed
 b188 "for the time being" | SC 1997: 暂 | 1 Jan 2027 | our translation
 
-THUMBNAIL TEXTS (three drafts)
+THUMBNAIL TEXT
 TEXT | BLOCKS | CHECKED ON | RESULT
 "NOT TRAPS. IT'S THE PAINT." | b138-b151, b184-b185 | 1 Jan 2027 | traps: confirmed by absence in the sources read; "the paint" as the reason is our reading, marked as such in the film
-"UNSEEN FOR 2,200 YEARS" | b01, b183 | 1 Jan 2027 | holds for anyone alive; whether anyone entered in antiquity the film leaves open (b183)
-"100 TONS OF MERCURY?" | b61-b62 | 1 Jan 2027 | a question; the film answers it: an assumption in one paper, with no source given
 
 CORRECTIONS MADE BEFORE RECORDING
 An independent check of the script against the research file, sentence by
